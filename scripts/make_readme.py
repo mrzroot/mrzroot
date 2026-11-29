@@ -1,168 +1,79 @@
-#!/usr/bin/env python3
-"""Generate README.md from the PROJECTS table in build_profile.py (run by hand: python scripts/make_readme.py).
-
-Project text is real markdown/HTML, never an image, so the profile stays readable even if an image is slow or blocked.
-Only the banner, one small particle emblem per project and the stats strip are images (self-hosted SVG).
-"""
-import importlib.util
+"""Generate the profile README.md (run by hand: python scripts/make_readme.py). Images come from build_profile.py output in assets/gen."""
 import html
-from pathlib import Path
-
-HERE = Path(__file__).resolve().parent
-spec = importlib.util.spec_from_file_location("bp", HERE / "build_profile.py")
-bp = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(bp)
-
-G = "./assets/gen"
-SITE = "https://mrzroot.github.io"
-
-
-def pic(name, alt, extra="", mobile=False):
-    ms = ""
-    if mobile:      # phones get a narrow re-layout instead of a 31%-scaled desktop card
-        ms = (f'<source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="{G}/{name}-m-dark.svg">'
-              f'<source media="(max-width: 700px)" srcset="{G}/{name}-m-light.svg">')
-    return (f'<picture>{ms}<source media="(prefers-color-scheme: dark)" srcset="{G}/{name}-dark.svg">'
-            f'<source media="(prefers-color-scheme: light)" srcset="{G}/{name}-light.svg">'
-            f'<img alt="{html.escape(alt)}" src="{G}/{name}-light.svg"{extra}></picture>')
-
-
-def row(p):
-    slug, name, fa, en, fap, _ = p
-    title = f"{name} · {fa}" if fa else name
-    repo, page = f"https://github.com/mrzroot/{slug}", f"{SITE}/{slug}/"
-    return (f'<tr>\n<td valign="top" width="88">'
-            f'<a href="{repo}">{pic("emblem-" + slug, name + " particle emblem", " width=\"72\" height=\"72\"")}</a></td>\n'
-            f'<td valign="top"><b><a href="{repo}">{title}</a></b> · <a href="{page}">site</a><br>\n'
-            f'{pic("meta-" + slug, name + ": stars, language and latest release", " width=\"320\"")}<br>\n'
-            f'{html.escape(en, quote=False)}\n'
-            f'<div dir="rtl">{html.escape(fap, quote=False)}</div></td>\n</tr>')
-
-
-rows = [row(p) for p in bp.PROJECTS]
-
-MORE = [
-    ("AgentForge", "agentforge", "one source of AI coding-agent rules, synced to Cursor, Claude Code, Windsurf, Copilot, Roo and Aider."),
-    ("Awesome Persian Developer Resources", "awesome-persian-developer-resources", "curated hub of tools Iranian developers rely on."),
-    ("Universal Video Downloader", "universal-video-downloader", "Super Video Downloader, a Chromium (Chrome/Edge) extension that saves direct MP4 videos client-side; for HLS/DASH streams it saves the playlist, not the video."),
-    ("Page Smash", "page-smash", "jetpack physics toy that smashes any webpage; v1.0.0 for Chrome and Firefox."),
-    ("Jenkins Pipeline Examples", "jenkins", "small, readable declarative pipelines."),
+G="./assets/gen"; S="https://mrzroot.github.io"; R="https://github.com/mrzroot"
+def pic(n,alt,extra="",m=False):
+    ms=(f'<source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="{G}/{n}-m-dark.svg"><source media="(max-width: 700px)" srcset="{G}/{n}-m-light.svg">') if m else ""
+    return f'<picture>{ms}<source media="(prefers-color-scheme: dark)" srcset="{G}/{n}-dark.svg"><source media="(prefers-color-scheme: light)" srcset="{G}/{n}-light.svg"><img alt="{html.escape(alt)}" src="{G}/{n}-light.svg"{extra}></picture>'
+FEAT=[ # slug, title, one line, stack
+ ("hamyad","hamyad · هم‌یاد","One shared, git-backed project memory for every AI assistant on a codebase (Claude, ChatGPT, Codex, Cursor, Copilot…), over MCP and REST.","TypeScript · MCP · Cloudflare Workers"),
+ ("dibs","dibs","Stops AI coding agents from silently reverting the edits you made by hand: briefs, a revert guard, surgical restore.","Python · git · CLI"),
+ ("mihanstack","MihanStack · میهن‌استک","LocalStack for Iranian APIs: emulates Zarinpal, Zibal, Kavenegar and SMS.ir with failure scenarios, chaos and record/replay.","TypeScript · Node.js · Docker"),
+ ("flowpilot","FlowPilot","Self-hosted, code-first workflow engine: YAML workflows in Git, cron/webhook/RSS triggers, live run dashboard, Telegram steps.","Python · FastAPI · SQLite"),
+ ("paknevis","paknevis · پاک‌نویس","Prettier/ESLint for Persian text: half-spaces, Arabic letters, punctuation and digits; Markdown/HTML/LaTeX aware.","Python · pre-commit · GitHub Action"),
+ ("marz","marz · مرز","Will your app work in Iran, China and Russia? Scans code for blocked and sanctioned services, with live OONI evidence.","Go · single binary"),
 ]
-more = "\n".join(f"- [**{n}**](https://github.com/mrzroot/{s}) · {d}" for n, s, d in MORE)
-more += "\n- [**PrintBridge**](https://github.com/mrzroot/printbridge) · fork of [AnouarSbia/printbridge](https://github.com/AnouarSbia/printbridge), a local agent for silent PDF and label printing."
-
-def link_pill(href, name, alt):
-    return f'<a href="{href}">{pic("pill-" + name, alt)}</a>'
-
-
-pills = "\n".join([
-    link_pill(f"{SITE}/", "portfolio", "Portfolio"),
-    link_pill(f"{SITE}/?lang=fa", "fa", "Persian portfolio"),
-    link_pill(f"{SITE}/resume/", "resume", "Resume"),
-    link_pill("https://t.me/mrzroot", "telegram", "Telegram"),
-    link_pill("https://linkedin.com/in/mrzroot", "linkedin", "LinkedIn"),
-])
-
-readme = f'''<p align="center">
-<a href="{SITE}/">{pic("banner", "M-R-Z drawn with warm particles: move along, it's particles all the way down", ' width="100%"')}</a>
+def card(s,t,d,st):
+    return (f'<td valign="top" width="50%">\n<a href="{R}/{s}">{pic("emblem-"+s,t+" emblem",' width="44" height="44" align="left"')}</a>'
+            f'<b><a href="{R}/{s}">{t}</a></b><br><sub>{st}</sub>\n<br clear="left">\n{html.escape(d,quote=False)}<br>\n'
+            f'<a href="{S}/{s}/">Live site</a> · <a href="{R}/{s}">Code</a> · <a href="{S}/projects/guide/{s}/">Interactive intro</a>\n</td>')
+rows="\n".join("<tr>\n"+card(*FEAT[i])+"\n"+card(*FEAT[i+1])+"\n</tr>" for i in range(0,6,2))
+GROUPS=[
+ ("AI coding-agent tooling",[("agentforge","one rule source synced to Cursor, Claude Code, Windsurf, Copilot, Aider"),("tokenxray","context-window profiler and context-rot detector"),("mcptape","record/replay and chaos proxy for MCP servers"),("agentcontract","tool-schema linter, fuzzer and breaking-change diff"),("agentfence","dry-run capability firewall with a hash-chained audit log"),("skilltrace","linter for CLAUDE.md / AGENTS.md / Cursor rules"),("slopguard","catches hallucinated packages and APIs"),("promptbisect","binary-search the prompt revision that broke behaviour"),("ganjineh","a shared notebook AI helpers read and write in your repo")]),
+ ("Diagnostics that explain why",[("whystuck","why a command hangs, and the non-interactive fix"),("whystale","what is stale when new code behaves the old way"),("whycached","which cache layer serves the old deploy"),("whyenv","which env source wins and which edit is ignored"),("shellparity","your shell vs the agent's shell, with the rc fix")]),
+ ("Persian language & RAG",[("parsieval","Persian LLM-output evaluator"),("ragxray","chunk-boundary and retrieval debugger"),("persianprobe","how each language runtime really handles Persian"),("payanlint","Word thesis linter"),("vazhgun","bidi fixes for Persian .docx"),("arjaa","cross-reference and citation checks"),("neveshtar","spoken→written thesis prose aid")]),
+ ("Reliable networking in Iran",[("netdoctor-ir","connectivity doctor and mirror switcher"),("sabr","resumable git clone / docker pull (Go)"),("dokhaneh","publish releases to GitHub and Iranian hosts, Ed25519-signed"),("routefall","outage-resilient OpenAI-compatible LLM router")]),
+ ("Web apps & design demos",[("planroom","React + FastAPI + PostgreSQL financial-planning demo"),("gharardad-khan","offline Persian contract-risk reader"),("darooyar","drug-interaction checker and daily planner"),("kare-badi","Persian notices → tasks and reminders"),("image-boutique-papeterie","bilingual stationery storefront"),("naghsh-demo","paper-boutique site, two design directions")]),
+]
+groups="\n".join(f"<details{' open' if i==0 else ''}>\n<summary><b>{g}</b> · {len(it)} projects</summary>\n\n"+"\n".join(f"- [**{s}**]({R}/{s}) — {d}" for s,d in it)+"\n\n</details>" for i,(g,it) in enumerate(GROUPS))
+pills="\n".join(f'<a href="{h}">{pic("pill-"+n,a)}</a>' for h,n,a in [(f"{S}/","portfolio","Portfolio"),(f"{S}/resume/","resume","Resume"),("https://linkedin.com/in/mrzroot","linkedin","LinkedIn"),("https://t.me/mrzroot","telegram","Telegram"),(f"{S}/?lang=fa","fa","Persian portfolio")])
+out=f'''<p align="center">
+<a href="{S}/">{pic("studio-banner","MRZ three-letter metal monogram",' width="100%"')}</a>
 </p>
 
-<p align="center">
-{pic("tagline", "mrzroot: Software Engineer, Python and TypeScript, AI coding agents, Persian-first tools", ' width="100%"', mobile=True)}
-</p>
+<h1 align="center">Mohammadreza Zare</h1>
 
-<h1 align="center">Mohammadreza Zare · محمدرضا زارع</h1>
-
-### Selected work · نمونه‌کارهای منتخب
-
-- **[Planroom](https://github.com/mrzroot/planroom)** · Financial planning workspace demo. React dashboard and questionnaire, FastAPI and PostgreSQL, session-based login, and a Docker Compose stack with GitHub Actions checks and a Linux staging runbook.
-- **[FlowPilot](https://github.com/mrzroot/flowpilot)** · Self-hosted Python workflow engine. FastAPI, SQLite, a dashboard with live run logs, Docker Compose, and GitHub Actions.
-
-<div dir="rtl">
-<p><b>پلن‌روم</b> از ورود مشتری و تکمیل پرسش‌نامه تا ذخیرهٔ برنامهٔ پس‌انداز را پوشش می‌دهد. <b>فلوپایلوت</b> اجرای گردش‌کارها و نمایش زندهٔ گزارش اجرای آن‌ها را در یک سرویس خودمیزبان نشان می‌دهد.</p>
-</div>
-
-<p align="center">
-Software that <i>explains why</i> · نرم‌افزاری که می‌گوید <i>چرا</i>
-</p>
+<p align="center"><b>Software engineer · Python & TypeScript · developer tools for AI coding agents</b><br>
+Mashhad, Iran · open to remote roles and collaboration</p>
 
 <p align="center">
 {pills}
 </p>
 
+I build **small, well-tested developer tools that explain _why_ something broke**, mostly for teams working with **AI coding agents** and for developers dealing with Iran's network realities. Every flagship ships with a versioned release, documentation, CI and its own interactive website.
+
+- **Backend & tooling:** Python (FastAPI, pytest), TypeScript/Node.js, Go, SQLite/PostgreSQL, Docker, GitHub Actions
+- **AI agents:** MCP servers, Claude Code / Codex / Cursor workflows, context and prompt diagnostics
+- **Product side:** bilingual (English/Persian, RTL) interfaces, accessible UI, offline-first apps
+
+## Featured work
+
+<table>
+{rows}
+</table>
+
+## All projects
+
+{groups}
+
+## Stack
+
 <p align="center">
-{pic("status", "Open to collaboration · Mashhad, Iran · M.Sc. Computer Engineering · Khorasan Razavi Chamber of Commerce", ' width="100%"', mobile=True)}
+{pic("stack","Python, TypeScript, Go, FastAPI, Node.js, SQLite, Docker, GitHub Actions, pytest, WebGL, MCP, Git, Linux",' width="100%"',True)}
 </p>
 
-I'm a software engineer in Mashhad, Iran. I build **open-source developer tools** in Python and TypeScript, mostly for **AI coding agents** and for **developers in Iran**: small, well-tested tools that tell you *why* something broke. Each one has a release, docs and its own website.
+<p align="center">
+{pic("dashboard","Live GitHub numbers for mrzroot: repositories, releases, contributions, pull requests, stars and language mix",' width="100%"',True)}
+</p>
 
 <div dir="rtl">
-مهندس نرم‌افزارم و در مشهد زندگی می‌کنم. ابزارهای متن‌باز توسعه می‌دهم، بیشتر با پایتون و تایپ‌اسکریپت و برای <b>ایجنت‌های کدنویسی هوش مصنوعی</b> و <b>برنامه‌نویس‌های ایرانی</b>: ابزارهای کوچک و تست‌شده که می‌گویند <b>چرا</b> چیزی خراب شده. هر کدام نسخهٔ منتشرشده، مستندات و وب‌سایت خودش را دارد.
+
+### به فارسی
+
+مهندس نرم‌افزار در مشهد هستم. ابزارهای متن‌باز و تست‌شده با پایتون، تایپ‌اسکریپت و Go می‌سازم؛ بیشتر برای کار با ایجنت‌های کدنویسی هوش مصنوعی و برای برنامه‌نویس‌های ایرانی. هر پروژهٔ شاخص نسخهٔ منتشرشده، مستندات و وب‌سایت تعاملی خودش را دارد. برای همکاری از <a href="https://t.me/mrzroot">تلگرام</a> یا <a href="https://linkedin.com/in/mrzroot">لینکدین</a> پیام بدهید.
+
 </div>
 
-> [!TIP]
-> **Open to collaboration.** Every flagship below has issues labelled [`good first issue`](https://github.com/search?q=user%3Amrzroot+label%3A%22good+first+issue%22+state%3Aopen&type=issues), and a pull request is the fastest way to say hello.
->
-> <div dir="rtl"><b>آمادهٔ همکاری‌ام.</b> هر پروژهٔ شاخص issue با برچسب <code>good first issue</code> دارد و ارسال pull request بهترین شروع آشناییست.</div>
-
-### Now · اکنون
-
-<table>
-<tr>
-<td valign="top" width="50%"><b>Building</b><br>
-<a href="https://github.com/mrzroot/vazhgun">vazhgun</a>, <a href="https://github.com/mrzroot/payanlint">payanlint</a>, <a href="https://github.com/mrzroot/arjaa">arjaa</a> and <a href="https://github.com/mrzroot/neveshtar">neveshtar</a>: offline tools for a Persian Word thesis (flipped numerals, typing and format lint, figure and citation cross-references, written register).
-<div dir="rtl"><b>در حال ساخت</b><br>
-vazhgun، payanlint، arjaa و neveshtar: ابزارهای آفلاین برای پایان‌نامهٔ فارسی در ورد (اعداد وارونه، لینت تایپ و قالب‌بندی، ارجاع شکل و منبع، لحن نوشتاری).</div></td>
-<td valign="top" width="50%"><b>Working at</b><br>
-Programmer at the Khorasan Razavi Chamber of Commerce, Mashhad (<a href="{SITE}/resume/">resume</a>).
-<div dir="rtl"><b>محل کار</b><br>
-برنامه‌نویس در اتاق بازرگانی خراسان رضوی، مشهد.</div></td>
-</tr>
-</table>
-
-### Flagship projects · پروژه‌های شاخص
-
-<table>
-{chr(10).join(rows)}
-</table>
-
-<sub>Stars, language and version beside each project are read from the GitHub API and refreshed daily.</sub>
-
-### Stack · ابزارها
-
-<p align="center">
-{pic("stack", "Python, TypeScript, Go, FastAPI, Node.js, SQLite, Docker, GitHub Actions, pytest, WebGL, MCP, Git, Linux", ' width="100%"', mobile=True)}
-</p>
-
-### Live from GitHub · زنده از گیت‌هاب
-
-<p align="center">
-{pic("dashboard", "Live GitHub numbers for mrzroot: repositories, releases, contributions, pull requests, streaks, stars and language mix", ' width="100%"', mobile=True)}
-</p>
-
-<p align="center">
-{pic("heatmap", "Contribution heat map for the last 52 weeks", ' width="100%"', mobile=True)}
-</p>
-
-<p align="center">
-{pic("feed", "Latest releases and recent commits", ' width="100%"', mobile=True)}
-</p>
-
-### More projects · پروژه‌های بیشتر
-
-{more}
-
-<p align="center">
-{link_pill(f"{SITE}/", "portfolio", "Portfolio")}
-{link_pill("https://t.me/mrzroot", "telegram", "Telegram")}
-{link_pill("https://linkedin.com/in/mrzroot", "linkedin", "LinkedIn")}
-</p>
-
-<p align="center">
-{pic("footer", "move along, it's particles all the way down", ' width="100%"')}
-</p>
-
-<sub>Every picture here is a small self-hosted SVG in one warm palette, with light and dark variants; there is no external image service or counter. Text is outlined from open fonts so Persian shapes correctly everywhere, and the motion switches off when your system asks for reduced motion. The numbers are rebuilt daily by <a href="./.github/workflows/profile-cards.yml">a GitHub Action</a> running <a href="./scripts/build_profile.py">scripts/build_profile.py</a>. Language shares are by bytes across my public non-fork repositories, excluding generated site output.</sub>
+<sub>Images are self-hosted SVGs rebuilt daily by <a href="./.github/workflows/profile-cards.yml">a GitHub Action</a>; motion switches off when your system asks for reduced motion.</sub>
 '''
-(HERE.parent / "README.md").write_text(readme, encoding="utf-8")
-print("README.md", len(readme), "bytes")
+open(__import__("pathlib").Path(__file__).resolve().parent.parent / "README.md","w",encoding="utf-8",newline="\n").write(out)
+print(len(out.encode()),"bytes")

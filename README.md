@@ -8,6 +8,12 @@
 
 <h1 align="center">Mohammadreza Zare · محمدرضا زارع</h1>
 
+### Everyday Persian tools · ابزارهای روزمرهٔ فارسی
+
+- **[Gharardad Khan · قراردادخوان هوشمند](https://github.com/mrzroot/gharardad-khan)** · [site](https://mrzroot.github.io/gharardad-khan/) — Offline Persian contract risk analyzer (leases, employment, sales, promissory notes) with balanced replacement clauses and optional Gemini vision.
+- **[Darooyar · دارویار خانواده](https://github.com/mrzroot/darooyar)** · [site](https://mrzroot.github.io/darooyar/) — Offline Iranian drug interaction checker (29 common meds, 25 clinical/absorption rules) and printable 5-slot daily schedule for families.
+- **[Kare Badi · کارِ بعدی](https://github.com/mrzroot/kare-badi)** · [site](https://mrzroot.github.io/kare-badi/) — Turns everyday Persian SMS and notices into actionable tasks, Jalali deadlines, and calendar reminders in the browser.
+
 ### Selected work · نمونه‌کارهای منتخب
 
 - **[Planroom](https://github.com/mrzroot/planroom)** · Financial planning workspace demo. React dashboard and questionnaire, FastAPI and PostgreSQL, session-based login, and a Docker Compose stack with GitHub Actions checks and a Linux staging runbook. [Try the browser demo](https://mrzroot.github.io/planroom/).

@@ -1,3 +1,5 @@
+<h1 align="center">Mohammadreza Zare · محمدرضا زارع (@mrzroot)</h1>
+
 <p align="center">
   <a href="https://mrzroot.github.io/">
     <picture>
@@ -7,6 +9,8 @@
     </picture>
   </a>
 </p>
+
+<h1 align="center">Mohammadreza Zare · محمدرضا زارع (@mrzroot)</h1>
 
 <p align="center">
   <a href="https://mrzroot.github.io/">
@@ -258,14 +262,6 @@ Plus **[Gharardad Khan · قراردادخوان](https://mrzroot.github.io/ghar
     <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
     <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season.svg">
     <img alt="3D Isometric Contribution Cityscape" src="./profile-3d-contrib/profile-season.svg" width="100%">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrzroot/mrzroot/output/snake-turquoise-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mrzroot/mrzroot/output/snake-turquoise-light.svg">
-    <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/mrzroot/mrzroot/output/snake-turquoise-light.svg" width="100%">
   </picture>
 </p>
 

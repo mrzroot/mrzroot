@@ -71,10 +71,10 @@ Will your app work in Iran, China and Russia? Scans code for blocked and sanctio
 ## Browse by goal
 
 - **Diagnose a dev environment:** [ShellParity](https://mrzroot.github.io/shellparity/) compares a terminal with an agent’s shell; [WhyCached](https://mrzroot.github.io/whycached/) explains stale web responses.
-- **Test an AI integration:** [MCPTape](https://mrzroot.github.io/showcase/mcptape/) walks through synthetic record, replay and schema changes; [TokenXRay](https://mrzroot.github.io/showcase/tokenxray/) profiles a fictional session. The browser labs do not run the CLI tools.
+- **Test an AI integration:** [MCPTape](https://mrzroot.github.io/mcptape/) walks through synthetic record, replay and schema changes; [TokenXRay](https://mrzroot.github.io/tokenxray/) profiles a fictional session. The guided examples use sample data.
 - **Turn a Persian notice into an actionable reminder:** [Kare Badi](https://mrzroot.github.io/kare-badi/) finds candidate actions, dates and locations. Check them against the source before exporting a reminder.
 
-## Recent projects
+## Recent additions
 
 | Project | What to try | Links |
 | --- | --- | --- |
@@ -85,65 +85,86 @@ Will your app work in Iran, China and Russia? Scans code for blocked and sanctio
 | **Dadehsaz · داده‌ساز** | Create reproducible synthetic Persian test data with seeded relational templates. | [Project site](https://mrzroot.github.io/dadesaz/) · [Code](https://github.com/mrzroot/dadesaz) |
 | **RTLGuard · گارد راست‌به‌چپ** | Check a Persian or RTL interface for layout, typography, and overflow issues. | [Project site](https://mrzroot.github.io/rtlguard/) · [Code](https://github.com/mrzroot/rtlguard) |
 
-## More projects
+## Project directory
 
-See the [project atlas](https://mrzroot.github.io/projects/) for introductions and the [public repository list](https://github.com/mrzroot?tab=repositories) for source.
+Browse live project sites and source by topic, or use the [searchable project atlas](https://mrzroot.github.io/projects/).
 
+<details>
+<summary><b>AI agents and workflows</b> · 12 projects</summary>
 
-<details open>
-<summary><b>AI coding-agent tooling</b> · 9 projects</summary>
-
-- [**agentforge**](https://github.com/mrzroot/agentforge) — one rule source synced to Cursor, Claude Code, Windsurf, Copilot, Aider
-- [**tokenxray**](https://github.com/mrzroot/tokenxray) — context-window profiler and context-rot detector
-- [**mcptape**](https://github.com/mrzroot/mcptape) — record/replay and chaos proxy for MCP servers
-- [**agentcontract**](https://github.com/mrzroot/agentcontract) — tool-schema linter, fuzzer and breaking-change diff
-- [**agentfence**](https://github.com/mrzroot/agentfence) — dry-run capability firewall with a hash-chained audit log
-- [**skilltrace**](https://github.com/mrzroot/skilltrace) — linter for CLAUDE.md / AGENTS.md / Cursor rules
-- [**slopguard**](https://github.com/mrzroot/slopguard) — catches hallucinated packages and APIs
-- [**promptbisect**](https://github.com/mrzroot/promptbisect) — narrow down a regression by comparing prompt revisions
-- [**ganjineh**](https://github.com/mrzroot/ganjineh) — a shared notebook AI helpers read and write in your repo
+- **agentforge** — Sync one set of agent rules across supported editors and assistants. [Website](https://mrzroot.github.io/agentforge/) · [Source](https://github.com/mrzroot/agentforge)
+- **hamyad** — Share Git-backed project memory with coding agents over MCP. [Website](https://mrzroot.github.io/hamyad/) · [Source](https://github.com/mrzroot/hamyad)
+- **ganjineh** — Record project decisions and history in a notebook agents can read. [Website](https://mrzroot.github.io/ganjineh/) · [Source](https://github.com/mrzroot/ganjineh)
+- **dibs** — Protect hand edits during agent turns and selectively recover changes. [Website](https://mrzroot.github.io/dibs/) · [Source](https://github.com/mrzroot/dibs)
+- **flowpilot** — Run YAML workflows with scheduled, webhook and file triggers. [Website](https://mrzroot.github.io/flowpilot/) · [Source](https://github.com/mrzroot/flowpilot)
+- **agentcontract** — Validate tool schemas and compare their compatibility. [Website](https://mrzroot.github.io/agentcontract/) · [Source](https://github.com/mrzroot/agentcontract)
+- **agentfence** — Review proposed tool capabilities and inspect the dry-run audit log. [Website](https://mrzroot.github.io/agentfence/) · [Source](https://github.com/mrzroot/agentfence)
+- **mcptape** — Record and replay a local MCP stdio conversation. [Website](https://mrzroot.github.io/mcptape/) · [Source](https://github.com/mrzroot/mcptape)
+- **promptbisect** — Find the prompt revision that introduced a regression. [Website](https://mrzroot.github.io/promptbisect/) · [Source](https://github.com/mrzroot/promptbisect)
+- **skilltrace** — Lint agent instructions for contradictions and permission risks. [Website](https://mrzroot.github.io/skilltrace/) · [Source](https://github.com/mrzroot/skilltrace)
+- **slopguard** — Check generated code for unsupported packages and interfaces. [Website](https://mrzroot.github.io/slopguard/) · [Source](https://github.com/mrzroot/slopguard)
+- **tokenxray** — Inspect context use in coding-agent transcripts. [Website](https://mrzroot.github.io/tokenxray/) · [Source](https://github.com/mrzroot/tokenxray)
 
 </details>
-<details>
-<summary><b>Diagnostics that explain why</b> · 5 projects</summary>
 
-- [**whystuck**](https://github.com/mrzroot/whystuck) — why a command hangs, and the non-interactive fix
-- [**whystale**](https://github.com/mrzroot/whystale) — what is stale when new code behaves the old way
-- [**whycached**](https://github.com/mrzroot/whycached) — which cache layer serves the old deploy
-- [**whyenv**](https://github.com/mrzroot/whyenv) — which env source wins and which edit is ignored
-- [**shellparity**](https://github.com/mrzroot/shellparity) — your shell vs the agent's shell, with the rc fix
+<details>
+<summary><b>Infrastructure and troubleshooting</b> · 13 projects</summary>
+
+- **dokhaneh** — Ship a release to two destinations with a signed manifest. [Website](https://mrzroot.github.io/dokhaneh/) · [Source](https://github.com/mrzroot/dokhaneh)
+- **mihanstack** — Test Iranian payment and SMS workflows against local emulators. [Website](https://mrzroot.github.io/mihanstack/) · [Source](https://github.com/mrzroot/mihanstack)
+- **sabr** — Resume interrupted downloads, clones and image pulls. [Website](https://mrzroot.github.io/sabr/) · [Source](https://github.com/mrzroot/sabr)
+- **hamcache** — Cache package downloads and export portable offline bundles. [Website](https://mrzroot.github.io/hamcache/) · [Source](https://github.com/mrzroot/hamcache)
+- **marz** — Scan dependencies for regional availability constraints. [Website](https://mrzroot.github.io/marz/) · [Source](https://github.com/mrzroot/marz)
+- **netdoctor-ir** — Diagnose connectivity and switch development mirrors. [Website](https://mrzroot.github.io/netdoctor-ir/) · [Source](https://github.com/mrzroot/netdoctor-ir)
+- **routefall** — Exercise fallback routing for OpenAI-compatible endpoints. [Website](https://mrzroot.github.io/routefall/) · [Source](https://github.com/mrzroot/routefall)
+- **shellparity** — Compare an interactive shell with an agent’s shell. [Website](https://mrzroot.github.io/shellparity/) · [Source](https://github.com/mrzroot/shellparity)
+- **whycached** — Find the cache layer serving a stale response. [Website](https://mrzroot.github.io/whycached/) · [Source](https://github.com/mrzroot/whycached)
+- **whyenv** — Trace which environment-variable source controls a tool. [Website](https://mrzroot.github.io/whyenv/) · [Source](https://github.com/mrzroot/whyenv)
+- **whystale** — Find processes and artifacts older than their inputs. [Website](https://mrzroot.github.io/whystale/) · [Source](https://github.com/mrzroot/whystale)
+- **whystuck** — Identify commands stalled on prompts, pagers or connections. [Website](https://mrzroot.github.io/whystuck/) · [Source](https://github.com/mrzroot/whystuck)
+- **jenkins** — Read short declarative pipeline and SCM polling examples. [Website](https://mrzroot.github.io/jenkins/) · [Source](https://github.com/mrzroot/jenkins)
 
 </details>
-<details>
-<summary><b>Persian language & RAG</b> · 7 projects</summary>
 
-- [**parsieval**](https://github.com/mrzroot/parsieval) — Persian LLM-output evaluator
-- [**ragxray**](https://github.com/mrzroot/ragxray) — chunk-boundary and retrieval debugger
-- [**persianprobe**](https://github.com/mrzroot/persianprobe) — how each language runtime really handles Persian
-- [**payanlint**](https://github.com/mrzroot/payanlint) — Word thesis linter
-- [**vazhgun**](https://github.com/mrzroot/vazhgun) — bidi fixes for Persian .docx
-- [**arjaa**](https://github.com/mrzroot/arjaa) — cross-reference and citation checks
-- [**neveshtar**](https://github.com/mrzroot/neveshtar) — spoken→written thesis prose aid
+<details>
+<summary><b>Data, Persian text and interface quality</b> · 11 projects</summary>
+
+- **dadesaz** — Generate deterministic synthetic data from Persian relational templates. [Website](https://mrzroot.github.io/dadesaz/) · [Source](https://github.com/mrzroot/dadesaz)
+- **datapak** — Clean and review CSV or JSON in the browser. [Website](https://mrzroot.github.io/datapak/) · [Source](https://github.com/mrzroot/datapak)
+- **rtlguard** — Audit an RTL layout at browser viewport sizes. [Website](https://mrzroot.github.io/rtlguard/) · [Source](https://github.com/mrzroot/rtlguard)
+- **ragxray** — Inspect document chunk boundaries and compare retrieval rankings. [Website](https://mrzroot.github.io/ragxray/) · [Source](https://github.com/mrzroot/ragxray)
+- **parsieval** — Evaluate bilingual LLM output for Persian writing conventions. [Website](https://mrzroot.github.io/parsieval/) · [Source](https://github.com/mrzroot/parsieval)
+- **paknevis** — Lint ZWNJ, punctuation, letters and digits in Persian text. [Website](https://mrzroot.github.io/paknevis/) · [Source](https://github.com/mrzroot/paknevis)
+- **persianprobe** — Compare Persian text processing across runtimes. [Website](https://mrzroot.github.io/persianprobe/) · [Source](https://github.com/mrzroot/persianprobe)
+- **arjaa** — Check figure, table and citation references in a thesis. [Website](https://mrzroot.github.io/arjaa/) · [Source](https://github.com/mrzroot/arjaa)
+- **neveshtar** — Review spoken-to-written Persian prose edits in Word. [Website](https://mrzroot.github.io/neveshtar/) · [Source](https://github.com/mrzroot/neveshtar)
+- **payanlint** — Check Persian thesis typography and formatting. [Website](https://mrzroot.github.io/payanlint/) · [Source](https://github.com/mrzroot/payanlint)
+- **vazhgun** — Inspect and fix bidirectional Word document formatting. [Website](https://mrzroot.github.io/vazhgun/) · [Source](https://github.com/mrzroot/vazhgun)
 
 </details>
-<details>
-<summary><b>Reliable networking in Iran</b> · 4 projects</summary>
 
-- [**netdoctor-ir**](https://github.com/mrzroot/netdoctor-ir) — connectivity doctor and mirror switcher
-- [**sabr**](https://github.com/mrzroot/sabr) — resumable git clone / docker pull (Go)
-- [**dokhaneh**](https://github.com/mrzroot/dokhaneh) — publish releases to GitHub and Iranian hosts, Ed25519-signed
-- [**routefall**](https://github.com/mrzroot/routefall) — outage-resilient OpenAI-compatible LLM router
+<details>
+<summary><b>Web applications and design studies</b> · 9 projects</summary>
+
+- **faktoryar** — Manage inventory, invoices and expenses in a Persian workspace. [Website](https://mrzroot.github.io/faktoryar/) · [Source](https://github.com/mrzroot/faktoryar)
+- **madarekban** — Organize documents and export expiration reminders. [Website](https://mrzroot.github.io/madarekban/) · [Source](https://github.com/mrzroot/madarekban)
+- **kare-badi** — Extract candidate actions and dates from Persian notices. [Website](https://mrzroot.github.io/kare-badi/) · [Source](https://github.com/mrzroot/kare-badi)
+- **gharardad-khan** — Flag wording in Persian contracts for manual review. [Website](https://mrzroot.github.io/gharardad-khan/) · [Source](https://github.com/mrzroot/gharardad-khan)
+- **darooyar** — Explore a medication-schedule and interaction prototype. [Website](https://mrzroot.github.io/darooyar/) · [Source](https://github.com/mrzroot/darooyar)
+- **planroom** — Explore a financial-planning workspace demo. [Website](https://mrzroot.github.io/planroom/) · [Source](https://github.com/mrzroot/planroom)
+- **image-boutique-papeterie** — Explore the bilingual stationery storefront. [Website](https://mrzroot.github.io/image-boutique-papeterie/) · [Source](https://github.com/mrzroot/image-boutique-papeterie)
+- **naghsh-demo** — Compare two designs for a paper boutique. [Website](https://mrzroot.github.io/naghsh-demo/) · [Source](https://github.com/mrzroot/naghsh-demo)
+- **website-portfolio-demos** — Explore an earlier terminal-inspired portfolio. [Website](https://mrzroot.github.io/website-portfolio-demos/) · [Source](https://github.com/mrzroot/website-portfolio-demos)
 
 </details>
-<details>
-<summary><b>Web apps & design demos</b> · 6 projects</summary>
 
-- [**planroom**](https://github.com/mrzroot/planroom) — React + FastAPI + PostgreSQL financial-planning demo
-- [**gharardad-khan**](https://github.com/mrzroot/gharardad-khan) — offline Persian contract-risk reader
-- [**darooyar**](https://github.com/mrzroot/darooyar) — medication routine and interaction-checking prototype (not medical advice)
-- [**kare-badi**](https://github.com/mrzroot/kare-badi) — Persian notices → tasks and reminders
-- [**image-boutique-papeterie**](https://github.com/mrzroot/image-boutique-papeterie) — bilingual stationery storefront
-- [**naghsh-demo**](https://github.com/mrzroot/naghsh-demo) — paper-boutique site, two design directions
+<details>
+<summary><b>Browser extensions and community resources</b> · 4 projects</summary>
+
+- **gosast** — Interact with a webpage as movable paper strips. [Website](https://mrzroot.github.io/gosast/) · [Source](https://github.com/mrzroot/gosast)
+- **page-smash** — Explore a page-smashing browser extension. [Website](https://mrzroot.github.io/page-smash/) · [Source](https://github.com/mrzroot/page-smash)
+- **universal-video-downloader** — Inspect supported media requests visible to the browser. [Website](https://mrzroot.github.io/universal-video-downloader/) · [Source](https://github.com/mrzroot/universal-video-downloader)
+- **awesome-persian-developer-resources** — Browse a curated directory for Persian developers. [Website](https://mrzroot.github.io/awesome-persian-developer-resources/) · [Source](https://github.com/mrzroot/awesome-persian-developer-resources)
 
 </details>
 
@@ -154,7 +175,7 @@ See the [project atlas](https://mrzroot.github.io/projects/) for introductions a
 </p>
 
 <p align="center">
-<picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/gen/dashboard-m-dark.svg"><source media="(max-width: 700px)" srcset="./assets/gen/dashboard-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/dashboard-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/dashboard-light.svg"><img alt="Live GitHub numbers for mrzroot: repositories, releases, contributions, pull requests, stars and language mix" src="./assets/gen/dashboard-light.svg" width="100%"></picture>
+<picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/gen/dashboard-m-dark.svg"><source media="(max-width: 700px)" srcset="./assets/gen/dashboard-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/dashboard-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/dashboard-light.svg"><img alt="GitHub activity snapshot for mrzroot: repositories, releases, contributions, pull requests, stars and language mix" src="./assets/gen/dashboard-light.svg" width="100%"></picture>
 </p>
 
 <div dir="rtl">

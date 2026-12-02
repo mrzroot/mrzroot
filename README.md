@@ -1,189 +1,259 @@
 <p align="center">
-<a href="https://mrzroot.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/studio-banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/studio-banner-light.svg"><img alt="MRZ three-letter metal monogram" src="./assets/gen/studio-banner-light.svg" width="100%"></picture></a>
-</p>
-
-<h1 align="center">Mohammadreza Zare</h1>
-
-<p align="center"><b>Software engineer · Python & TypeScript · developer tools for AI coding agents</b><br>
-Mashhad, Iran · open to remote roles and collaboration</p>
-
-<p align="center">
-<a href="https://mrzroot.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/pill-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/pill-portfolio-light.svg"><img alt="Portfolio" src="./assets/gen/pill-portfolio-light.svg"></picture></a>
-<a href="https://mrzroot.github.io/resume/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/pill-resume-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/pill-resume-light.svg"><img alt="Resume" src="./assets/gen/pill-resume-light.svg"></picture></a>
-<a href="https://linkedin.com/in/mrzroot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/pill-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/pill-linkedin-light.svg"><img alt="LinkedIn" src="./assets/gen/pill-linkedin-light.svg"></picture></a>
-<a href="https://t.me/mrzroot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/pill-telegram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/pill-telegram-light.svg"><img alt="Telegram" src="./assets/gen/pill-telegram-light.svg"></picture></a>
-<a href="https://mrzroot.github.io/?lang=fa"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/pill-fa-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/pill-fa-light.svg"><img alt="Persian portfolio" src="./assets/gen/pill-fa-light.svg"></picture></a>
-</p>
-
-I build **small, well-tested developer tools that explain _why_ something broke**, mostly for teams working with **AI coding agents** and for developers dealing with Iran's network realities. Start with a live project site below, or inspect its source to see what’s shipped, documented, and tested.
-
-- **Backend & tooling:** Python (FastAPI, pytest), TypeScript/Node.js, Go, SQLite/PostgreSQL, Docker, GitHub Actions
-- **AI agents:** MCP servers, Claude Code / Codex / Cursor workflows, context and prompt diagnostics
-- **Product side:** bilingual (English/Persian, RTL) interfaces, accessible UI, offline-first apps
-
-## Featured work
-
-<table>
-<tr>
-<td valign="top" width="50%">
-<a href="https://github.com/mrzroot/hamyad"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-hamyad-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-hamyad-light.svg"><img alt="hamyad · هم‌یاد emblem" src="./assets/gen/emblem-hamyad-light.svg" width="44" height="44" align="left"></picture></a><b><a href="https://github.com/mrzroot/hamyad">hamyad · هم‌یاد</a></b><br><sub>TypeScript · MCP · Cloudflare Workers</sub>
-<br clear="left">
-One shared, git-backed project memory for every AI assistant on a codebase (Claude, ChatGPT, Codex, Cursor, Copilot…), over MCP and REST.<br>
-<a href="https://mrzroot.github.io/hamyad/">Live site</a> · <a href="https://github.com/mrzroot/hamyad">Code</a> · <a href="https://mrzroot.github.io/projects/guide/hamyad/">First steps</a>
-</td>
-<td valign="top" width="50%">
-<a href="https://github.com/mrzroot/dibs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-dibs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-dibs-light.svg"><img alt="dibs emblem" src="./assets/gen/emblem-dibs-light.svg" width="44" height="44" align="left"></picture></a><b><a href="https://github.com/mrzroot/dibs">dibs</a></b><br><sub>Python · git · CLI</sub>
-<br clear="left">
-Stops AI coding agents from silently reverting the edits you made by hand: briefs, a revert guard, surgical restore.<br>
-<a href="https://mrzroot.github.io/dibs/">Live site</a> · <a href="https://github.com/mrzroot/dibs">Code</a> · <a href="https://mrzroot.github.io/projects/guide/dibs/">First steps</a>
-</td>
-</tr>
-<tr>
-<td valign="top" width="50%">
-<a href="https://github.com/mrzroot/mihanstack"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-mihanstack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-mihanstack-light.svg"><img alt="MihanStack · میهن‌استک emblem" src="./assets/gen/emblem-mihanstack-light.svg" width="44" height="44" align="left"></picture></a><b><a href="https://github.com/mrzroot/mihanstack">MihanStack · میهن‌استک</a></b><br><sub>TypeScript · Node.js · Docker</sub>
-<br clear="left">
-LocalStack for Iranian APIs: emulates Zarinpal, Zibal, Kavenegar and SMS.ir with failure scenarios, chaos and record/replay.<br>
-<a href="https://mrzroot.github.io/mihanstack/">Live site</a> · <a href="https://github.com/mrzroot/mihanstack">Code</a> · <a href="https://mrzroot.github.io/projects/guide/mihanstack/">First steps</a>
-</td>
-<td valign="top" width="50%">
-<a href="https://github.com/mrzroot/flowpilot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-flowpilot-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-flowpilot-light.svg"><img alt="FlowPilot emblem" src="./assets/gen/emblem-flowpilot-light.svg" width="44" height="44" align="left"></picture></a><b><a href="https://github.com/mrzroot/flowpilot">FlowPilot</a></b><br><sub>Python · FastAPI · SQLite</sub>
-<br clear="left">
-Self-hosted, code-first workflow engine: YAML workflows in Git, cron/webhook/RSS triggers, live run dashboard, Telegram steps.<br>
-<a href="https://mrzroot.github.io/flowpilot/">Live site</a> · <a href="https://github.com/mrzroot/flowpilot">Code</a> · <a href="https://mrzroot.github.io/projects/guide/flowpilot/">First steps</a>
-</td>
-</tr>
-<tr>
-<td valign="top" width="50%">
-<a href="https://github.com/mrzroot/paknevis"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-paknevis-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-paknevis-light.svg"><img alt="paknevis · پاک‌نویس emblem" src="./assets/gen/emblem-paknevis-light.svg" width="44" height="44" align="left"></picture></a><b><a href="https://github.com/mrzroot/paknevis">paknevis · پاک‌نویس</a></b><br><sub>Python · pre-commit · GitHub Action</sub>
-<br clear="left">
-Prettier/ESLint for Persian text: half-spaces, Arabic letters, punctuation and digits; Markdown/HTML/LaTeX aware.<br>
-<a href="https://mrzroot.github.io/paknevis/">Live site</a> · <a href="https://github.com/mrzroot/paknevis">Code</a> · <a href="https://mrzroot.github.io/projects/guide/paknevis/">First steps</a>
-</td>
-<td valign="top" width="50%">
-<a href="https://github.com/mrzroot/marz"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-marz-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-marz-light.svg"><img alt="marz · مرز emblem" src="./assets/gen/emblem-marz-light.svg" width="44" height="44" align="left"></picture></a><b><a href="https://github.com/mrzroot/marz">marz · مرز</a></b><br><sub>Go · single binary</sub>
-<br clear="left">
-Will your app work in Iran, China and Russia? Scans code for blocked and sanctioned services, with live OONI evidence.<br>
-<a href="https://mrzroot.github.io/marz/">Live site</a> · <a href="https://github.com/mrzroot/marz">Code</a> · <a href="https://mrzroot.github.io/projects/guide/marz/">First steps</a>
-</td>
-</tr>
-</table>
-
-## Browse by goal
-
-- **Diagnose a dev environment:** [ShellParity](https://mrzroot.github.io/shellparity/) compares a terminal with an agent’s shell; [WhyCached](https://mrzroot.github.io/whycached/) explains stale web responses.
-- **Test an AI integration:** [MCPTape](https://mrzroot.github.io/mcptape/) walks through synthetic record, replay and schema changes; [TokenXRay](https://mrzroot.github.io/tokenxray/) profiles a fictional session. The guided examples use sample data.
-- **Turn a Persian notice into an actionable reminder:** [Kare Badi](https://mrzroot.github.io/kare-badi/) finds candidate actions, dates and locations. Check them against the source before exporting a reminder.
-
-## Recent additions
-
-| Project | What to try | Links |
-| --- | --- | --- |
-| **FaktorYar · فاکتوریار** | Explore a Persian-first workspace for inventory, invoices, and profit and loss. | [Project site](https://mrzroot.github.io/faktoryar/) · [Code](https://github.com/mrzroot/faktoryar) |
-| **MadarekBan · مدارک‌بان** | Track local document-expiry dates and export calendar reminders. | [Project site](https://mrzroot.github.io/madarekban/) · [Code](https://github.com/mrzroot/madarekban) |
-| **DataPak · دیتاپاک** | Inspect, clean and mask patterns in CSV/JSON inside the browser; review the output before sharing. | [Project site](https://mrzroot.github.io/datapak/) · [Code](https://github.com/mrzroot/datapak) |
-| **Hamcache · هم‌کش** | Reuse package downloads and bundle dependencies for offline builds. | [Project site](https://mrzroot.github.io/hamcache/) · [Code](https://github.com/mrzroot/hamcache) |
-| **Dadehsaz · داده‌ساز** | Create reproducible synthetic Persian test data with seeded relational templates. | [Project site](https://mrzroot.github.io/dadesaz/) · [Code](https://github.com/mrzroot/dadesaz) |
-| **RTLGuard · گارد راست‌به‌چپ** | Check a Persian or RTL interface for layout, typography, and overflow issues. | [Project site](https://mrzroot.github.io/rtlguard/) · [Code](https://github.com/mrzroot/rtlguard) |
-
-## Project directory
-
-Browse live project sites and source by topic, or use the [searchable project atlas](https://mrzroot.github.io/projects/).
-
-<details>
-<summary><b>AI agents and workflows</b> · 12 projects</summary>
-
-- **agentforge** — Sync one set of agent rules across supported editors and assistants. [Website](https://mrzroot.github.io/agentforge/) · [Source](https://github.com/mrzroot/agentforge)
-- **hamyad** — Share Git-backed project memory with coding agents over MCP. [Website](https://mrzroot.github.io/hamyad/) · [Source](https://github.com/mrzroot/hamyad)
-- **ganjineh** — Record project decisions and history in a notebook agents can read. [Website](https://mrzroot.github.io/ganjineh/) · [Source](https://github.com/mrzroot/ganjineh)
-- **dibs** — Protect hand edits during agent turns and selectively recover changes. [Website](https://mrzroot.github.io/dibs/) · [Source](https://github.com/mrzroot/dibs)
-- **flowpilot** — Run YAML workflows with scheduled, webhook and file triggers. [Website](https://mrzroot.github.io/flowpilot/) · [Source](https://github.com/mrzroot/flowpilot)
-- **agentcontract** — Validate tool schemas and compare their compatibility. [Website](https://mrzroot.github.io/agentcontract/) · [Source](https://github.com/mrzroot/agentcontract)
-- **agentfence** — Review proposed tool capabilities and inspect the dry-run audit log. [Website](https://mrzroot.github.io/agentfence/) · [Source](https://github.com/mrzroot/agentfence)
-- **mcptape** — Record and replay a local MCP stdio conversation. [Website](https://mrzroot.github.io/mcptape/) · [Source](https://github.com/mrzroot/mcptape)
-- **promptbisect** — Find the prompt revision that introduced a regression. [Website](https://mrzroot.github.io/promptbisect/) · [Source](https://github.com/mrzroot/promptbisect)
-- **skilltrace** — Lint agent instructions for contradictions and permission risks. [Website](https://mrzroot.github.io/skilltrace/) · [Source](https://github.com/mrzroot/skilltrace)
-- **slopguard** — Check generated code for unsupported packages and interfaces. [Website](https://mrzroot.github.io/slopguard/) · [Source](https://github.com/mrzroot/slopguard)
-- **tokenxray** — Inspect context use in coding-agent transcripts. [Website](https://mrzroot.github.io/tokenxray/) · [Source](https://github.com/mrzroot/tokenxray)
-
-</details>
-
-<details>
-<summary><b>Infrastructure and troubleshooting</b> · 13 projects</summary>
-
-- **dokhaneh** — Ship a release to two destinations with a signed manifest. [Website](https://mrzroot.github.io/dokhaneh/) · [Source](https://github.com/mrzroot/dokhaneh)
-- **mihanstack** — Test Iranian payment and SMS workflows against local emulators. [Website](https://mrzroot.github.io/mihanstack/) · [Source](https://github.com/mrzroot/mihanstack)
-- **sabr** — Resume interrupted downloads, clones and image pulls. [Website](https://mrzroot.github.io/sabr/) · [Source](https://github.com/mrzroot/sabr)
-- **hamcache** — Cache package downloads and export portable offline bundles. [Website](https://mrzroot.github.io/hamcache/) · [Source](https://github.com/mrzroot/hamcache)
-- **marz** — Scan dependencies for regional availability constraints. [Website](https://mrzroot.github.io/marz/) · [Source](https://github.com/mrzroot/marz)
-- **netdoctor-ir** — Diagnose connectivity and switch development mirrors. [Website](https://mrzroot.github.io/netdoctor-ir/) · [Source](https://github.com/mrzroot/netdoctor-ir)
-- **routefall** — Exercise fallback routing for OpenAI-compatible endpoints. [Website](https://mrzroot.github.io/routefall/) · [Source](https://github.com/mrzroot/routefall)
-- **shellparity** — Compare an interactive shell with an agent’s shell. [Website](https://mrzroot.github.io/shellparity/) · [Source](https://github.com/mrzroot/shellparity)
-- **whycached** — Find the cache layer serving a stale response. [Website](https://mrzroot.github.io/whycached/) · [Source](https://github.com/mrzroot/whycached)
-- **whyenv** — Trace which environment-variable source controls a tool. [Website](https://mrzroot.github.io/whyenv/) · [Source](https://github.com/mrzroot/whyenv)
-- **whystale** — Find processes and artifacts older than their inputs. [Website](https://mrzroot.github.io/whystale/) · [Source](https://github.com/mrzroot/whystale)
-- **whystuck** — Identify commands stalled on prompts, pagers or connections. [Website](https://mrzroot.github.io/whystuck/) · [Source](https://github.com/mrzroot/whystuck)
-- **jenkins** — Read short declarative pipeline and SCM polling examples. [Website](https://mrzroot.github.io/jenkins/) · [Source](https://github.com/mrzroot/jenkins)
-
-</details>
-
-<details>
-<summary><b>Data, Persian text and interface quality</b> · 11 projects</summary>
-
-- **dadesaz** — Generate deterministic synthetic data from Persian relational templates. [Website](https://mrzroot.github.io/dadesaz/) · [Source](https://github.com/mrzroot/dadesaz)
-- **datapak** — Clean and review CSV or JSON in the browser. [Website](https://mrzroot.github.io/datapak/) · [Source](https://github.com/mrzroot/datapak)
-- **rtlguard** — Audit an RTL layout at browser viewport sizes. [Website](https://mrzroot.github.io/rtlguard/) · [Source](https://github.com/mrzroot/rtlguard)
-- **ragxray** — Inspect document chunk boundaries and compare retrieval rankings. [Website](https://mrzroot.github.io/ragxray/) · [Source](https://github.com/mrzroot/ragxray)
-- **parsieval** — Evaluate bilingual LLM output for Persian writing conventions. [Website](https://mrzroot.github.io/parsieval/) · [Source](https://github.com/mrzroot/parsieval)
-- **paknevis** — Lint ZWNJ, punctuation, letters and digits in Persian text. [Website](https://mrzroot.github.io/paknevis/) · [Source](https://github.com/mrzroot/paknevis)
-- **persianprobe** — Compare Persian text processing across runtimes. [Website](https://mrzroot.github.io/persianprobe/) · [Source](https://github.com/mrzroot/persianprobe)
-- **arjaa** — Check figure, table and citation references in a thesis. [Website](https://mrzroot.github.io/arjaa/) · [Source](https://github.com/mrzroot/arjaa)
-- **neveshtar** — Review spoken-to-written Persian prose edits in Word. [Website](https://mrzroot.github.io/neveshtar/) · [Source](https://github.com/mrzroot/neveshtar)
-- **payanlint** — Check Persian thesis typography and formatting. [Website](https://mrzroot.github.io/payanlint/) · [Source](https://github.com/mrzroot/payanlint)
-- **vazhgun** — Inspect and fix bidirectional Word document formatting. [Website](https://mrzroot.github.io/vazhgun/) · [Source](https://github.com/mrzroot/vazhgun)
-
-</details>
-
-<details>
-<summary><b>Web applications and design studies</b> · 9 projects</summary>
-
-- **faktoryar** — Manage inventory, invoices and expenses in a Persian workspace. [Website](https://mrzroot.github.io/faktoryar/) · [Source](https://github.com/mrzroot/faktoryar)
-- **madarekban** — Organize documents and export expiration reminders. [Website](https://mrzroot.github.io/madarekban/) · [Source](https://github.com/mrzroot/madarekban)
-- **kare-badi** — Extract candidate actions and dates from Persian notices. [Website](https://mrzroot.github.io/kare-badi/) · [Source](https://github.com/mrzroot/kare-badi)
-- **gharardad-khan** — Flag wording in Persian contracts for manual review. [Website](https://mrzroot.github.io/gharardad-khan/) · [Source](https://github.com/mrzroot/gharardad-khan)
-- **darooyar** — Explore a medication-schedule and interaction prototype. [Website](https://mrzroot.github.io/darooyar/) · [Source](https://github.com/mrzroot/darooyar)
-- **planroom** — Explore a financial-planning workspace demo. [Website](https://mrzroot.github.io/planroom/) · [Source](https://github.com/mrzroot/planroom)
-- **image-boutique-papeterie** — Explore the bilingual stationery storefront. [Website](https://mrzroot.github.io/image-boutique-papeterie/) · [Source](https://github.com/mrzroot/image-boutique-papeterie)
-- **naghsh-demo** — Compare two designs for a paper boutique. [Website](https://mrzroot.github.io/naghsh-demo/) · [Source](https://github.com/mrzroot/naghsh-demo)
-- **website-portfolio-demos** — Explore an earlier terminal-inspired portfolio. [Website](https://mrzroot.github.io/website-portfolio-demos/) · [Source](https://github.com/mrzroot/website-portfolio-demos)
-
-</details>
-
-<details>
-<summary><b>Browser extensions and community resources</b> · 4 projects</summary>
-
-- **gosast** — Interact with a webpage as movable paper strips. [Website](https://mrzroot.github.io/gosast/) · [Source](https://github.com/mrzroot/gosast)
-- **page-smash** — Explore a page-smashing browser extension. [Website](https://mrzroot.github.io/page-smash/) · [Source](https://github.com/mrzroot/page-smash)
-- **universal-video-downloader** — Inspect supported media requests visible to the browser. [Website](https://mrzroot.github.io/universal-video-downloader/) · [Source](https://github.com/mrzroot/universal-video-downloader)
-- **awesome-persian-developer-resources** — Browse a curated directory for Persian developers. [Website](https://mrzroot.github.io/awesome-persian-developer-resources/) · [Source](https://github.com/mrzroot/awesome-persian-developer-resources)
-
-</details>
-
-## Stack
-
-<p align="center">
-<picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/gen/stack-m-dark.svg"><source media="(max-width: 700px)" srcset="./assets/gen/stack-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/stack-light.svg"><img alt="Python, TypeScript, Go, FastAPI, Node.js, SQLite, Docker, GitHub Actions, pytest, WebGL, MCP, Git, Linux" src="./assets/gen/stack-light.svg" width="100%"></picture>
+  <a href="https://mrzroot.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/gen/observatory-hero-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/gen/observatory-hero-light.svg">
+      <img alt="Mohammadreza Zare · M-R-Z Astronomical Observatory Studio" src="./assets/gen/observatory-hero-light.svg" width="100%">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
-<picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/gen/dashboard-m-dark.svg"><source media="(max-width: 700px)" srcset="./assets/gen/dashboard-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/dashboard-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/dashboard-light.svg"><img alt="GitHub activity snapshot for mrzroot: repositories, releases, contributions, pull requests, stars and language mix" src="./assets/gen/dashboard-light.svg" width="100%"></picture>
+  <a href="https://mrzroot.github.io/">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/pill-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/pill-portfolio-light.svg"><img alt="Portfolio" src="./assets/gen/pill-portfolio-light.svg"></picture>
+  </a>
+  <a href="https://mrzroot.github.io/?lang=fa">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/pill-fa-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/pill-fa-light.svg"><img alt="نسخه فارسی" src="./assets/gen/pill-fa-light.svg"></picture>
+  </a>
+  <a href="https://mrzroot.github.io/resume/">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/pill-resume-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/pill-resume-light.svg"><img alt="Resume" src="./assets/gen/pill-resume-light.svg"></picture>
+  </a>
+  <a href="https://t.me/mrzroot">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/pill-telegram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/pill-telegram-light.svg"><img alt="Telegram" src="./assets/gen/pill-telegram-light.svg"></picture>
+  </a>
+  <a href="https://linkedin.com/in/mrzroot">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/pill-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/pill-linkedin-light.svg"><img alt="LinkedIn" src="./assets/gen/pill-linkedin-light.svg"></picture>
+  </a>
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/gen/status-m-dark.svg">
+    <source media="(max-width: 700px)" srcset="./assets/gen/status-m-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/gen/status-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/gen/status-light.svg">
+    <img alt="Open to collaboration · Mashhad, Iran · M.Sc. Computer Engineering" src="./assets/gen/status-light.svg" width="100%">
+  </picture>
+</p>
+
+I'm **Mohammadreza Zare** (`@mrzroot`), a software engineer in Mashhad, Iran (M.Sc. Computer Engineering). I build **open-source systems, AI coding-agent tooling, and Persian-first developer applications** — practical tools with real workflows, bilingual interfaces, and dedicated interactive websites.
 
 <div dir="rtl">
-
-### به فارسی
-
-مهندس نرم‌افزار در مشهد هستم. ابزارهای متن‌باز و تست‌شده با پایتون، تایپ‌اسکریپت و Go می‌سازم؛ بیشتر برای کار با ایجنت‌های کدنویسی هوش مصنوعی و برای برنامه‌نویس‌های ایرانی. از <a href="https://mrzroot.github.io/projects/?lang=fa">فهرست پروژه‌ها</a> می‌توانید معرفی‌ها، دموهای تعاملی و پیوند مخزن هر پروژه را ببینید. برای بررسی داده، دیتاپاک و گارد راست‌به‌چپ؛ برای زیرساخت و تست، هم‌کش و داده‌ساز را ببینید. برای همکاری از <a href="https://t.me/mrzroot">تلگرام</a> یا <a href="https://linkedin.com/in/mrzroot">لینکدین</a> پیام بدهید.
-
+من <b>محمدرضا زارع</b> (<bdi>@mrzroot</bdi>) هستم؛ مهندس نرم‌افزار و کارشناس ارشد مهندسی کامپیوتر در مشهد. ابزارهای متن‌باز و کاربردی در حوزه‌های <b>سامانه‌های آفلاین، ابزارهای قابل‌اعتماد برای ایجنت‌های هوش مصنوعی و زیست‌بوم فارسی</b> می‌سازم — هر پروژه با هویت مستقل، وب‌سایت معرفی تعاملی، پوستهٔ روشن/تیره و مستندات دوزبانه.
 </div>
 
-<sub>Images are self-hosted SVGs rebuilt daily by <a href="./.github/workflows/profile-cards.yml">a GitHub Action</a>; motion switches off when your system asks for reduced motion.</sub>
+<br>
+
+## Flagship Offline-First & Infrastructure Suite · مجموعهٔ شاخص جدید
+
+<table>
+  <tr>
+    <td valign="top" width="33%">
+      <a href="https://mrzroot.github.io/faktoryar/"><img src="https://mrzroot.github.io/assets/thumbs/faktoryar-preview.webp" alt="FaktorYar" width="100%"></a><br>
+      <b><a href="https://github.com/mrzroot/faktoryar">FaktorYar · فاکتوریار</a></b> · <a href="https://mrzroot.github.io/faktoryar/">site</a><br>
+      Offline-first Persian business, inventory, printable Jalali invoice, and P&amp;L ledger in IndexedDB.<br>
+      <small dir="rtl">حسابداری، انبارداری و صدور فاکتور چاپی با تاریخ شمسی و ریال/تومان.</small>
+    </td>
+    <td valign="top" width="33%">
+      <a href="https://mrzroot.github.io/hamcache/"><img src="https://mrzroot.github.io/assets/thumbs/hamcache-preview.webp" alt="HamCache" width="100%"></a><br>
+      <b><a href="https://github.com/mrzroot/hamcache">HamCache · هم‌کش</a></b> · <a href="https://mrzroot.github.io/hamcache/">site</a><br>
+      Single-binary Go caching proxy &amp; air-gapped <code>.hcb</code> bunker for npm, PyPI, Go &amp; Docker V2.<br>
+      <small dir="rtl">پروکسی کش تک‌فایلی Go و بانکر بسته‌های آفلاین برای شبکهٔ ناپایدار.</small>
+    </td>
+    <td valign="top" width="33%">
+      <a href="https://mrzroot.github.io/dadesaz/"><img src="https://mrzroot.github.io/assets/thumbs/dadesaz-preview.webp" alt="DadeSaz" width="100%"></a><br>
+      <b><a href="https://github.com/mrzroot/dadesaz">DadeSaz · داده‌ساز</a></b> · <a href="https://mrzroot.github.io/dadesaz/">site</a><br>
+      Deterministic relational Persian synthetic data factory (National ID, Sheba, Jalali, FastAPI/SQLite).<br>
+      <small dir="rtl">مولد قطعی داده مصنوعی فارسی با کد ملی، شبا و تاریخ شمسی معتبر.</small>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="33%">
+      <a href="https://mrzroot.github.io/rtlguard/"><img src="https://mrzroot.github.io/assets/thumbs/rtlguard-preview.webp" alt="RTLGuard" width="100%"></a><br>
+      <b><a href="https://github.com/mrzroot/rtlguard">RTLGuard · آرتی‌ال‌گارد</a></b> · <a href="https://mrzroot.github.io/rtlguard/">site</a><br>
+      Browser-measured Playwright RTL regression, bidi, shaping &amp; logical-CSS quality engine.<br>
+      <small dir="rtl">موتور تست رگرسیون چیدمان راست‌به‌چپ و ویژگی‌های منطقی CSS.</small>
+    </td>
+    <td valign="top" width="33%">
+      <a href="https://mrzroot.github.io/datapak/"><img src="https://mrzroot.github.io/assets/thumbs/datapak-preview.webp" alt="DataPak" width="100%"></a><br>
+      <b><a href="https://github.com/mrzroot/datapak">DataPak · دیتاپاک</a></b> · <a href="https://mrzroot.github.io/datapak/">site</a><br>
+      Zero-upload client-side CSV/JSON cleaner, Persian normalizer &amp; algorithmic PII redactor.<br>
+      <small dir="rtl">آزمایشگاه پاک‌سازی CSV/JSON و سانسور آفلاین داده‌های حساس در مرورگر.</small>
+    </td>
+    <td valign="top" width="33%">
+      <a href="https://mrzroot.github.io/madarekban/"><img src="https://mrzroot.github.io/assets/thumbs/madarekban-preview.webp" alt="MadarekBan" width="100%"></a><br>
+      <b><a href="https://github.com/mrzroot/madarekban">MadarekBan · مدارک‌بان</a></b> · <a href="https://mrzroot.github.io/madarekban/">site</a><br>
+      Encrypted expiry &amp; document vault with Jalali timeline radar, <code>.ics</code> &amp; AES-GCM backup.<br>
+      <small dir="rtl">گاوصندوق آفلاین مدارک و سررسیدها با تقویم شمسی و پشتیبان رمزنگاری‌شده.</small>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Observatory Atlas & Ecosystem Catalog · اطلس و زیست‌بوم پروژه‌ها
+
+> [**Open Interactive Lighthouse Atlas ↗**](https://mrzroot.github.io/#project-signal) · [**مشاهدهٔ اطلس فانوس ↗**](https://mrzroot.github.io/?lang=fa#project-signal) · [**Browse All 50+ Projects ↗**](https://mrzroot.github.io/projects/)
+
+<details open>
+<summary><b>1. AI Coding Agents, Guardrails &amp; Memory · هوش مصنوعی و ایجنت‌های کدنویسی (13 tools)</b></summary>
+
+<table>
+  <tr>
+    <td valign="top" width="80"><a href="https://github.com/mrzroot/hamyad"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-hamyad-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-hamyad-light.svg"><img alt="hamyad" src="./assets/gen/emblem-hamyad-light.svg" width="64" height="64"></picture></a></td>
+    <td valign="top"><b><a href="https://github.com/mrzroot/hamyad">hamyad · هم‌یاد</a></b> · <a href="https://mrzroot.github.io/hamyad/">site</a><br>One shared project brain across ChatGPT, Claude, Codex, Gemini, Cursor &amp; Copilot via MCP/REST.<br><small dir="rtl">یک حافظهٔ مشترک پروژه برای همهٔ ابزارهای هوش مصنوعی از طریق MCP و REST.</small></td>
+    <td valign="top" width="80"><a href="https://github.com/mrzroot/dibs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-dibs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-dibs-light.svg"><img alt="dibs" src="./assets/gen/emblem-dibs-light.svg" width="64" height="64"></picture></a></td>
+    <td valign="top"><b><a href="https://github.com/mrzroot/dibs">dibs</a></b> · <a href="https://mrzroot.github.io/dibs/">site</a><br>Stops AI coding agents from reverting manual edits you made by hand.<br><small dir="rtl">مانع از بازنویسی یا برگرداندن ویرایش‌های دستی شما توسط ایجنت‌ها می‌شود.</small></td>
+  </tr>
+  <tr>
+    <td valign="top" width="80"><a href="https://github.com/mrzroot/ganjineh"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-ganjineh-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-ganjineh-light.svg"><img alt="ganjineh" src="./assets/gen/emblem-ganjineh-light.svg" width="64" height="64"></picture></a></td>
+    <td valign="top"><b><a href="https://github.com/mrzroot/ganjineh">ganjineh · گنجینه</a></b> · <a href="https://mrzroot.github.io/ganjineh/">site</a><br>Zero-server shared git notebook where each AI coding session hands off structured context safely.<br><small dir="rtl">دفترچهٔ مشترک بدون سرور برای انتقال امن زمینه بین نشست‌های ایجنت‌های تیم.</small></td>
+    <td valign="top" width="80"><a href="https://github.com/mrzroot/agentforge"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-agentforge-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-agentforge-light.svg"><img alt="agentforge" src="./assets/gen/emblem-agentforge-light.svg" width="64" height="64"></picture></a></td>
+    <td valign="top"><b><a href="https://github.com/mrzroot/agentforge">AgentForge · ایجنت‌فورج</a></b> · <a href="https://mrzroot.github.io/agentforge/">site</a><br>Single-source compiler for Cursor, Claude Code, Codex (<code>AGENTS.md</code>), Gemini (<code>GEMINI.md</code>) &amp; Copilot rules.<br><small dir="rtl">یک منبع واحد برای تولید خودکار فایل قواعد همهٔ ویرایشگرها و ایجنت‌های AI.</small></td>
+  </tr>
+  <tr>
+    <td valign="top" width="80"><a href="https://github.com/mrzroot/mcptape"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-mcptape-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-mcptape-light.svg"><img alt="mcptape" src="./assets/gen/emblem-mcptape-light.svg" width="64" height="64"></picture></a></td>
+    <td valign="top"><b><a href="https://github.com/mrzroot/mcptape">mcptape · ام‌سی‌پی‌تیپ</a></b> · <a href="https://mrzroot.github.io/mcptape/">site</a><br>Deterministic VCR recorder, offline replay proxy &amp; chaos injector for MCP stdio servers.<br><small dir="rtl">ضبط، بازپخش آفلاین، تزریق خطا و کنترل تغییر اسکیما برای سرورهای MCP.</small></td>
+    <td valign="top" width="80"><a href="https://github.com/mrzroot/tokenxray"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-tokenxray-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-tokenxray-light.svg"><img alt="tokenxray" src="./assets/gen/emblem-tokenxray-light.svg" width="64" height="64"></picture></a></td>
+    <td valign="top"><b><a href="https://github.com/mrzroot/tokenxray">tokenxray · توکن‌اکس‌ری</a></b> · <a href="https://mrzroot.github.io/tokenxray/">site</a><br>Context-window profiler, duplicate-read waste analyzer &amp; context-rot detector.<br><small dir="rtl">پروفایلر پنجره کانتکست، تحلیل‌گر اتلاف توکن و تشخیص فرسودگی زمینه.</small></td>
+  </tr>
+  <tr>
+    <td valign="top" width="80"><a href="https://github.com/mrzroot/agentfence"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-agentfence-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-agentfence-light.svg"><img alt="agentfence" src="./assets/gen/emblem-agentfence-light.svg" width="64" height="64"></picture></a></td>
+    <td valign="top"><b><a href="https://github.com/mrzroot/agentfence">agentfence · ایجنت‌فنس</a></b> · <a href="https://mrzroot.github.io/agentfence/">site</a><br>Dry-run capability firewall &amp; SHA-256 hash-chained audit ledger for AI coding agents.<br><small dir="rtl">فایروال دسترسی، شبیه‌ساز شعاع تغییر و دفتر کل ثبت ممیزی SHA-256.</small></td>
+    <td valign="top" width="80"><a href="https://github.com/mrzroot/slopguard"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-slopguard-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-slopguard-light.svg"><img alt="slopguard" src="./assets/gen/emblem-slopguard-light.svg" width="64" height="64"></picture></a></td>
+    <td valign="top"><b><a href="https://github.com/mrzroot/slopguard">slopguard · اسلاپ‌گارد</a></b> · <a href="https://mrzroot.github.io/slopguard/">site</a><br>Offline guard against slopsquatting, hallucinated packages, fake symbols &amp; invented CLI flags.<br><small dir="rtl">نگهبان آفلاین در برابر پکیج‌های توهمی، متدهای نامعتبر و فلگ‌های اشتباه.</small></td>
+  </tr>
+  <tr>
+    <td valign="top" width="80"><a href="https://github.com/mrzroot/agentcontract"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-agentcontract-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-agentcontract-light.svg"><img alt="agentcontract" src="./assets/gen/emblem-agentcontract-light.svg" width="64" height="64"></picture></a></td>
+    <td valign="top"><b><a href="https://github.com/mrzroot/agentcontract">agentcontract · ایجنت‌کانترکت</a></b> · <a href="https://mrzroot.github.io/agentcontract/">site</a><br>OpenAI/MCP tool-schema validator, boundary fuzzer &amp; CI breaking-change detector.<br><small dir="rtl">اعتبارسنج اسکیمای ابزار، تست فازی و گیت تشخیص تغییر شکننده در CI.</small></td>
+    <td valign="top" width="80"><a href="https://github.com/mrzroot/routefall"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-routefall-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-routefall-light.svg"><img alt="routefall" src="./assets/gen/emblem-routefall-light.svg" width="64" height="64"></picture></a></td>
+    <td valign="top"><b><a href="https://github.com/mrzroot/routefall">routefall · روت‌فال</a></b> · <a href="https://mrzroot.github.io/routefall/">site</a><br>OpenAI-compatible failover router with circuit breakers, TTL cache &amp; hard budget caps.<br><small dir="rtl">روتر مقاوم LLM با مدارشکن، کش TTL و سقف بودجه قطعی.</small></td>
+  </tr>
+  <tr>
+    <td valign="top" width="80"><a href="https://github.com/mrzroot/skilltrace"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-skilltrace-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-skilltrace-light.svg"><img alt="skilltrace" src="./assets/gen/emblem-skilltrace-light.svg" width="64" height="64"></picture></a></td>
+    <td valign="top"><b><a href="https://github.com/mrzroot/skilltrace">skilltrace · اسکیل‌تریس</a></b> · <a href="https://mrzroot.github.io/skilltrace/">site</a><br>Static linter, contradiction detector &amp; secret auditor for <code>AGENTS.md</code> / <code>SKILL.md</code> files.<br><small dir="rtl">کشف تعارض دستورها، ممیزی رمزها و تحلیل بودجه توکن در راهنماهای ایجنت.</small></td>
+    <td valign="top" width="80"><a href="https://github.com/mrzroot/promptbisect"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-promptbisect-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-promptbisect-light.svg"><img alt="promptbisect" src="./assets/gen/emblem-promptbisect-light.svg" width="64" height="64"></picture></a></td>
+    <td valign="top"><b><a href="https://github.com/mrzroot/promptbisect">promptbisect · پرامپت‌بایسکت</a></b> · <a href="https://mrzroot.github.io/promptbisect/">site</a><br>Deterministic O(log N) binary-search regression finder for prompts &amp; rule revisions.<br><small dir="rtl">جست‌وجوی دودویی قطعی در تاریخچه پرامپت‌ها برای یافتن کامیت شکننده.</small></td>
+  </tr>
+</table>
+
+Also in this pillar: **[RagXRay](https://github.com/mrzroot/ragxray)** ([site](https://mrzroot.github.io/ragxray/)) for RAG chunk-boundary & BM25 diagnostics, and **[Parsieval](https://github.com/mrzroot/parsieval)** ([site](https://mrzroot.github.io/parsieval/)) for bilingual Persian LLM evaluation.
+
+</details>
+
+<details>
+<summary><b>2. Iranian Infrastructure, Resilience &amp; Diagnostics · زیرساخت بومی و عیب‌یابی سیستم‌ها (10 tools)</b></summary>
+
+<table>
+  <tr>
+    <td valign="top" width="80"><a href="https://github.com/mrzroot/mihanstack"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-mihanstack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-mihanstack-light.svg"><img alt="MihanStack" src="./assets/gen/emblem-mihanstack-light.svg" width="64" height="64"></picture></a></td>
+    <td valign="top"><b><a href="https://github.com/mrzroot/mihanstack">MihanStack · میهن‌استک</a></b> · <a href="https://mrzroot.github.io/mihanstack/">site</a><br>Local development cloud for Zarinpal, Zibal, Kavenegar &amp; SMS.ir with chaos &amp; failure simulation.</td>
+    <td valign="top" width="80"><a href="https://github.com/mrzroot/dokhaneh"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-dokhaneh-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-dokhaneh-light.svg"><img alt="dokhaneh" src="./assets/gen/emblem-dokhaneh-light.svg" width="64" height="64"></picture></a></td>
+    <td valign="top"><b><a href="https://github.com/mrzroot/dokhaneh">dokhaneh · دوخانه</a></b> · <a href="https://mrzroot.github.io/dokhaneh/">site</a><br>Dual-origin release publisher (GitHub + Iranian mirrors) with Ed25519-signed manifests.</td>
+  </tr>
+  <tr>
+    <td valign="top" width="80"><a href="https://github.com/mrzroot/sabr"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-sabr-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-sabr-light.svg"><img alt="sabr" src="./assets/gen/emblem-sabr-light.svg" width="64" height="64"></picture></a></td>
+    <td valign="top"><b><a href="https://github.com/mrzroot/sabr">sabr · صبر</a></b> · <a href="https://mrzroot.github.io/sabr/">site</a><br>Resumable <code>git clone</code>, <code>docker pull</code> &amp; downloads engineered for dropping links.</td>
+    <td valign="top" width="80"><a href="https://github.com/mrzroot/marz"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-marz-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-marz-light.svg"><img alt="marz" src="./assets/gen/emblem-marz-light.svg" width="64" height="64"></picture></a></td>
+    <td valign="top"><b><a href="https://github.com/mrzroot/marz">marz · مرز</a></b> · <a href="https://mrzroot.github.io/marz/">site</a><br>Checks whether your app works under regional blocks &amp; sanctions with OONI data and fixes.</td>
+  </tr>
+  <tr>
+    <td valign="top" width="80"><a href="https://github.com/mrzroot/whystuck"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-whystuck-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-whystuck-light.svg"><img alt="whystuck" src="./assets/gen/emblem-whystuck-light.svg" width="64" height="64"></picture></a></td>
+    <td valign="top"><b><a href="https://github.com/mrzroot/whystuck">whystuck</a></b> · <a href="https://mrzroot.github.io/whystuck/">site</a><br>Idle-watchdog PTY wrapper identifying hung commands (pager, y/N, lock, editor) with fixes.</td>
+    <td valign="top" width="80"><a href="https://github.com/mrzroot/shellparity"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-shellparity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-shellparity-light.svg"><img alt="shellparity" src="./assets/gen/emblem-shellparity-light.svg" width="64" height="64"></picture></a></td>
+    <td valign="top"><b><a href="https://github.com/mrzroot/shellparity">shellparity</a></b> · <a href="https://mrzroot.github.io/shellparity/">site</a><br>Diffs your interactive shell against AI agent shells (PATH, proxies, UTF-8, SSH) + fixes.</td>
+  </tr>
+  <tr>
+    <td valign="top" width="80"><a href="https://github.com/mrzroot/netdoctor-ir"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-netdoctor-ir-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-netdoctor-ir-light.svg"><img alt="netdoctor-ir" src="./assets/gen/emblem-netdoctor-ir-light.svg" width="64" height="64"></picture></a></td>
+    <td valign="top"><b><a href="https://github.com/mrzroot/netdoctor-ir">netdoctor-ir</a></b> · <a href="https://mrzroot.github.io/netdoctor-ir/">site</a><br>Connectivity doctor, DNS ranker &amp; pip/npm/Docker mirror switcher for Iranian developers.</td>
+    <td valign="top" width="80"><a href="https://github.com/mrzroot/flowpilot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-flowpilot-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-flowpilot-light.svg"><img alt="flowpilot" src="./assets/gen/emblem-flowpilot-light.svg" width="64" height="64"></picture></a></td>
+    <td valign="top"><b><a href="https://github.com/mrzroot/flowpilot">flowpilot</a></b> · <a href="https://mrzroot.github.io/flowpilot/">site</a><br>Self-hosted Python workflow engine with YAML Git config, Telegram steps &amp; Jalali dates.</td>
+  </tr>
+</table>
+
+Plus **[whystale](https://github.com/mrzroot/whystale)** ([site](https://mrzroot.github.io/whystale/)), **[whycached](https://github.com/mrzroot/whycached)** ([site](https://mrzroot.github.io/whycached/)), and **[whyenv](https://github.com/mrzroot/whyenv)** ([site](https://mrzroot.github.io/whyenv/)).
+
+</details>
+
+<details>
+<summary><b>3. Everyday Persian, Academic Thesis &amp; Interactive Web · ابزارهای فارسی، پایان‌نامه و وب (11 tools)</b></summary>
+
+- **[Gharardad Khan · قراردادخوان هوشمند](https://github.com/mrzroot/gharardad-khan)** · [site](https://mrzroot.github.io/gharardad-khan/) — Offline Persian contract risk analyzer & balanced clause drafter.
+- **[Darooyar · دارویار خانواده](https://github.com/mrzroot/darooyar)** · [site](https://mrzroot.github.io/darooyar/) — Offline Iranian medication interaction checker & printable 5-slot family schedule.
+- **[Kare Badi · کارِ بعدی](https://github.com/mrzroot/kare-badi)** · [site](https://mrzroot.github.io/kare-badi/) — Turns everyday Persian SMS & notices into Jalali reminders.
+- **[Paknevis · پاک‌نویس](https://github.com/mrzroot/paknevis)** · [site](https://mrzroot.github.io/paknevis/) — Persian typography & punctuation linter + auto-fixer (`pre-commit` & CLI).
+- **[PersianProbe](https://github.com/mrzroot/persianprobe)** · [site](https://mrzroot.github.io/persianprobe/) — Cross-runtime Persian Unicode, shaping & collation differential probe suite.
+- **[Payanlint · پایان‌لینت](https://github.com/mrzroot/payanlint)** ([site](https://mrzroot.github.io/payanlint/)), **[Arjaa · ارجاع](https://github.com/mrzroot/arjaa)** ([site](https://mrzroot.github.io/arjaa/)), **[Vazhgun · واژگون](https://github.com/mrzroot/vazhgun)** ([site](https://mrzroot.github.io/vazhgun/)), **[Neveshtar · نوشتار](https://github.com/mrzroot/neveshtar)** ([site](https://mrzroot.github.io/neveshtar/)) — Offline Persian Word `.docx` thesis suite.
+- **[Gosast · گسست](https://github.com/mrzroot/gosast)** ([site](https://mrzroot.github.io/gosast/)) & **[Page Smash](https://github.com/mrzroot/page-smash)** ([site](https://mrzroot.github.io/page-smash/)) — Interactive Chrome/Firefox browser extensions.
+
+</details>
+
+---
+
+## Engineering Telemetry · آمار و فعالیت زنده در گیت‌هاب
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/gen/stack-m-dark.svg">
+    <source media="(max-width: 700px)" srcset="./assets/gen/stack-m-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/gen/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/gen/stack-light.svg">
+    <img alt="Core engineering stack" src="./assets/gen/stack-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/gen/dashboard-m-dark.svg">
+    <source media="(max-width: 700px)" srcset="./assets/gen/dashboard-m-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/gen/dashboard-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/gen/dashboard-light.svg">
+    <img alt="Live GitHub dashboard" src="./assets/gen/dashboard-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/gen/heatmap-m-dark.svg">
+    <source media="(max-width: 700px)" srcset="./assets/gen/heatmap-m-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/gen/heatmap-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/gen/heatmap-light.svg">
+    <img alt="52-week contribution heatmap" src="./assets/gen/heatmap-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season.svg">
+    <img alt="3D Isometric Contribution Cityscape" src="./profile-3d-contrib/profile-season.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrzroot/mrzroot/output/snake-turquoise-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mrzroot/mrzroot/output/snake-turquoise-light.svg">
+    <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/mrzroot/mrzroot/output/snake-turquoise-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/gen/feed-m-dark.svg">
+    <source media="(max-width: 700px)" srcset="./assets/gen/feed-m-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/gen/feed-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/gen/feed-light.svg">
+    <img alt="Latest releases and recent commits" src="./assets/gen/feed-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/gen/footer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/gen/footer-light.svg">
+    <img alt="M-R-Z Observatory colophon" src="./assets/gen/footer-light.svg" width="100%">
+  </picture>
+</p>
+
+<sub>Self-hosted SVGs with light/dark theme adaptation and reduced-motion respect. Metrics refresh automatically via <a href="./.github/workflows/profile-cards.yml">profile-cards.yml</a>, <a href="./.github/workflows/profile-3d.yml">profile-3d.yml</a>, and <a href="./.github/workflows/snake.yml">snake.yml</a>.</sub>

@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Mohammadreza Zare · M-R-Z Astronomical Observatory Studio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f4ed"/>
+      <stop offset="100%" stop-color="#e3ecf4"/>
+    </linearGradient>
+    <radialGradient id="beaconGlow" cx="0.76" cy="0.48" r="0.48">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#0f4c81" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#f7f4ed" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweep" x1="0" y1="0.5" x2="1" y2="0.5">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0.42"/>
+      <stop offset="70%" stop-color="#d97706" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="transparent"/>
+      <stop offset="25%" stop-color="#c25114"/>
+      <stop offset="75%" stop-color="#0f4c81"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </linearGradient>
+    <pattern id="gridPat" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(15,76,129,0.08)" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clipHero"><rect x="1" y="1" width="1278" height="358" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .t-title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-weight: 800; letter-spacing: -0.03em; }
+    .t-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .orbit-spin { transform-origin: 966px 148px; animation: spin 38s linear infinite; }
+    .orbit-rev { transform-origin: 966px 148px; animation: spin-rev 26s linear infinite; }
+    .beam-sway { transform-origin: 1140px 148px; animation: sway 7.5s ease-in-out infinite alternate; }
+    .slide { animation: barMove 6s ease-in-out infinite alternate; }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spin-rev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes sway { 0% { transform: rotate(-14deg); opacity: .72; } 100% { transform: rotate(10deg); opacity: .98; } }
+    @keyframes barMove { 0% { transform: translateX(-28px); } 100% { transform: translateX(28px); } }
+    @media (prefers-reduced-motion: reduce) { .orbit-spin, .orbit-rev, .beam-sway, .slide { animation: none !important; } }
+  </style>
+  <g clip-path="url(#clipHero)">
+    <rect width="1280" height="360" fill="url(#bg)"/>
+    <rect width="1280" height="360" fill="url(#gridPat)"/>
+    <rect width="1280" height="360" fill="url(#beaconGlow)"/>
+
+    <!-- Engraved Astrolabe & Lighthouse Observatory Scene (Right Wing) -->
+    <g opacity="0.88">
+      <circle cx="966" cy="148" r="134" fill="none" stroke="rgba(15,76,129,0.28)" stroke-width="1"/>
+      <circle cx="966" cy="148" r="108" fill="none" stroke="rgba(15,76,129,0.24)" stroke-width="1" stroke-dasharray="4 6" class="orbit-spin"/>
+      <circle cx="966" cy="148" r="78" fill="none" stroke="#c25114" stroke-width="1" stroke-opacity="0.35" stroke-dasharray="10 6" class="orbit-rev"/>
+    </g>
+
+    <!-- Lighthouse Tower + Volumetric Fresnel Beam (Far Right) -->
+    <g class="beam-sway">
+      <polygon points="1140,148 760,42 760,252" fill="url(#sweep)"/>
+    </g>
+    <ellipse cx="1140" cy="286" rx="44" ry="10" fill="none" stroke="#0f4c81" stroke-opacity="0.35" stroke-width="1.2"/>
+    <ellipse cx="1140" cy="286" rx="28" ry="6" fill="none" stroke="#c25114" stroke-opacity="0.55" stroke-width="1"/>
+    <polygon points="1126,282 1132,168 1148,168 1154,282" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+    <polygon points="1129,226 1131,206 1149,206 1151,226" fill="#b93829"/>
+    <rect x="1126" y="164" width="28" height="4" rx="2" fill="#c25114"/>
+    <rect x="1132" y="144" width="16" height="20" fill="#d97706" fill-opacity="0.35" stroke="#c25114" stroke-width="1.2"/>
+    <path d="M1130 144 Q1140 130 1150 144 Z" fill="#0f4c81" stroke="#c25114" stroke-width="1"/>
+    <circle cx="1140" cy="153" r="6" fill="#d97706"/>
+    <circle cx="1140" cy="153" r="18" fill="#d97706" fill-opacity="0.32"/>
+
+    <!-- MRZ Geometric Dot-Matrix Emblem -->
+    <g>
+      <circle cx="860" cy="106" r="4.2" fill="#c25114" opacity="0.92"/>
+    <circle cx="916" cy="106" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="944" cy="106" r="4.2" fill="#c25114" opacity="0.92"/>
+    <circle cx="958" cy="106" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="972" cy="106" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="986" cy="106" r="4.2" fill="#c25114" opacity="0.92"/>
+    <circle cx="1014" cy="106" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="1028" cy="106" r="4.2" fill="#c25114" opacity="0.92"/>
+    <circle cx="1042" cy="106" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="1056" cy="106" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="1070" cy="106" r="4.2" fill="#c25114" opacity="0.92"/>
+    <circle cx="860" cy="120" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="874" cy="120" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="902" cy="120" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="916" cy="120" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="944" cy="120" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="986" cy="120" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="1056" cy="120" r="4.2" fill="#c25114" opacity="0.92"/>
+    <circle cx="860" cy="134" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="888" cy="134" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="916" cy="134" r="4.2" fill="#c25114" opacity="0.92"/>
+    <circle cx="944" cy="134" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="986" cy="134" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="1042" cy="134" r="4.2" fill="#c25114" opacity="0.92"/>
+    <circle cx="860" cy="148" r="4.2" fill="#c25114" opacity="0.92"/>
+    <circle cx="916" cy="148" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="944" cy="148" r="4.2" fill="#c25114" opacity="0.92"/>
+    <circle cx="958" cy="148" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="972" cy="148" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="1028" cy="148" r="4.2" fill="#c25114" opacity="0.92"/>
+    <circle cx="860" cy="162" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="916" cy="162" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="944" cy="162" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="972" cy="162" r="4.2" fill="#c25114" opacity="0.92"/>
+    <circle cx="1014" cy="162" r="4.2" fill="#c25114" opacity="0.92"/>
+    <circle cx="860" cy="176" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="916" cy="176" r="4.2" fill="#c25114" opacity="0.92"/>
+    <circle cx="944" cy="176" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="986" cy="176" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="1014" cy="176" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="1028" cy="176" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="1042" cy="176" r="4.2" fill="#c25114" opacity="0.92"/>
+    <circle cx="1056" cy="176" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    <circle cx="1070" cy="176" r="4.2" fill="#0f4c81" opacity="0.92"/>
+    </g>
+
+    <!-- Left Typography Block -->
+    <g transform="translate(64, 62)">
+      <rect x="0" y="0" width="292" height="30" rx="15" fill="#ffffff" stroke="rgba(15,76,129,0.24)" stroke-width="1"/>
+      <circle cx="18" cy="15" r="4.5" fill="#c25114"/>
+      <text x="32" y="19" fill="#334155" font-size="11.5" class="t-mono" letter-spacing="1.2">M-R-Z OBSERVATORY · @mrzroot</text>
+
+      <text x="0" y="90" fill="#0f172a" font-size="48" class="t-title">Mohammadreza Zare</text>
+      <text x="0" y="128" fill="#c25114" font-size="22" class="t-title">Open-Source Systems, AI Agent Guardrails &amp; Persian Craft</text>
+
+      <text x="0" y="168" fill="#64748b" font-size="14.5" class="t-mono">Python · TypeScript · Go · FastAPI · React · MCP · Persian NLP</text>
+
+      <!-- Clean Studio Badges -->
+      <g transform="translate(0, 198)">
+        <rect x="0" y="0" width="142" height="32" rx="16" fill="#ffffff" stroke="rgba(15,76,129,0.24)"/>
+        <text x="71" y="20" text-anchor="middle" fill="#0f172a" font-size="12" class="t-mono">50+ Projects</text>
+
+        <rect x="154" y="0" width="156" height="32" rx="16" fill="#ffffff" stroke="rgba(15,76,129,0.24)"/>
+        <text x="232" y="20" text-anchor="middle" fill="#0f4c81" font-size="12" class="t-mono">Mashhad · M.Sc.</text>
+
+        <rect x="322" y="0" width="190" height="32" rx="16" fill="#ffffff" stroke="rgba(15,76,129,0.28)"/>
+        <text x="417" y="20" text-anchor="middle" fill="#c25114" font-size="12" class="t-mono">mrzroot.github.io ↗</text>
+      </g>
+    </g>
+
+    <!-- Bottom Scanning Horizon Bar -->
+    <rect x="160" y="346" width="960" height="3" rx="1.5" fill="url(#barGrad)" class="slide"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1278.5" height="358.5" rx="20" fill="none" stroke="rgba(15,76,129,0.28)" stroke-width="1.5"/>
+</svg>

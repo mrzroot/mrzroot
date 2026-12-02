@@ -15,7 +15,7 @@ Mashhad, Iran · open to remote roles and collaboration</p>
 <a href="https://mrzroot.github.io/?lang=fa"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/pill-fa-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/pill-fa-light.svg"><img alt="Persian portfolio" src="./assets/gen/pill-fa-light.svg"></picture></a>
 </p>
 
-I build **small, well-tested developer tools that explain _why_ something broke**, mostly for teams working with **AI coding agents** and for developers dealing with Iran's network realities. Every flagship ships with a versioned release, documentation, CI and its own interactive website.
+I build **small, well-tested developer tools that explain _why_ something broke**, mostly for teams working with **AI coding agents** and for developers dealing with Iran's network realities. Start with a live project site below, or inspect its source to see what’s shipped, documented, and tested.
 
 - **Backend & tooling:** Python (FastAPI, pytest), TypeScript/Node.js, Go, SQLite/PostgreSQL, Docker, GitHub Actions
 - **AI agents:** MCP servers, Claude Code / Codex / Cursor workflows, context and prompt diagnostics
@@ -29,13 +29,13 @@ I build **small, well-tested developer tools that explain _why_ something broke*
 <a href="https://github.com/mrzroot/hamyad"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-hamyad-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-hamyad-light.svg"><img alt="hamyad · هم‌یاد emblem" src="./assets/gen/emblem-hamyad-light.svg" width="44" height="44" align="left"></picture></a><b><a href="https://github.com/mrzroot/hamyad">hamyad · هم‌یاد</a></b><br><sub>TypeScript · MCP · Cloudflare Workers</sub>
 <br clear="left">
 One shared, git-backed project memory for every AI assistant on a codebase (Claude, ChatGPT, Codex, Cursor, Copilot…), over MCP and REST.<br>
-<a href="https://mrzroot.github.io/hamyad/">Live site</a> · <a href="https://github.com/mrzroot/hamyad">Code</a> · <a href="https://mrzroot.github.io/projects/guide/hamyad/">Interactive intro</a>
+<a href="https://mrzroot.github.io/hamyad/">Live site</a> · <a href="https://github.com/mrzroot/hamyad">Code</a> · <a href="https://mrzroot.github.io/projects/guide/hamyad/">First steps</a>
 </td>
 <td valign="top" width="50%">
 <a href="https://github.com/mrzroot/dibs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-dibs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-dibs-light.svg"><img alt="dibs emblem" src="./assets/gen/emblem-dibs-light.svg" width="44" height="44" align="left"></picture></a><b><a href="https://github.com/mrzroot/dibs">dibs</a></b><br><sub>Python · git · CLI</sub>
 <br clear="left">
 Stops AI coding agents from silently reverting the edits you made by hand: briefs, a revert guard, surgical restore.<br>
-<a href="https://mrzroot.github.io/dibs/">Live site</a> · <a href="https://github.com/mrzroot/dibs">Code</a> · <a href="https://mrzroot.github.io/projects/guide/dibs/">Interactive intro</a>
+<a href="https://mrzroot.github.io/dibs/">Live site</a> · <a href="https://github.com/mrzroot/dibs">Code</a> · <a href="https://mrzroot.github.io/projects/guide/dibs/">First steps</a>
 </td>
 </tr>
 <tr>
@@ -43,13 +43,13 @@ Stops AI coding agents from silently reverting the edits you made by hand: brief
 <a href="https://github.com/mrzroot/mihanstack"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-mihanstack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-mihanstack-light.svg"><img alt="MihanStack · میهن‌استک emblem" src="./assets/gen/emblem-mihanstack-light.svg" width="44" height="44" align="left"></picture></a><b><a href="https://github.com/mrzroot/mihanstack">MihanStack · میهن‌استک</a></b><br><sub>TypeScript · Node.js · Docker</sub>
 <br clear="left">
 LocalStack for Iranian APIs: emulates Zarinpal, Zibal, Kavenegar and SMS.ir with failure scenarios, chaos and record/replay.<br>
-<a href="https://mrzroot.github.io/mihanstack/">Live site</a> · <a href="https://github.com/mrzroot/mihanstack">Code</a> · <a href="https://mrzroot.github.io/projects/guide/mihanstack/">Interactive intro</a>
+<a href="https://mrzroot.github.io/mihanstack/">Live site</a> · <a href="https://github.com/mrzroot/mihanstack">Code</a> · <a href="https://mrzroot.github.io/projects/guide/mihanstack/">First steps</a>
 </td>
 <td valign="top" width="50%">
 <a href="https://github.com/mrzroot/flowpilot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-flowpilot-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-flowpilot-light.svg"><img alt="FlowPilot emblem" src="./assets/gen/emblem-flowpilot-light.svg" width="44" height="44" align="left"></picture></a><b><a href="https://github.com/mrzroot/flowpilot">FlowPilot</a></b><br><sub>Python · FastAPI · SQLite</sub>
 <br clear="left">
 Self-hosted, code-first workflow engine: YAML workflows in Git, cron/webhook/RSS triggers, live run dashboard, Telegram steps.<br>
-<a href="https://mrzroot.github.io/flowpilot/">Live site</a> · <a href="https://github.com/mrzroot/flowpilot">Code</a> · <a href="https://mrzroot.github.io/projects/guide/flowpilot/">Interactive intro</a>
+<a href="https://mrzroot.github.io/flowpilot/">Live site</a> · <a href="https://github.com/mrzroot/flowpilot">Code</a> · <a href="https://mrzroot.github.io/projects/guide/flowpilot/">First steps</a>
 </td>
 </tr>
 <tr>
@@ -57,18 +57,38 @@ Self-hosted, code-first workflow engine: YAML workflows in Git, cron/webhook/RSS
 <a href="https://github.com/mrzroot/paknevis"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-paknevis-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-paknevis-light.svg"><img alt="paknevis · پاک‌نویس emblem" src="./assets/gen/emblem-paknevis-light.svg" width="44" height="44" align="left"></picture></a><b><a href="https://github.com/mrzroot/paknevis">paknevis · پاک‌نویس</a></b><br><sub>Python · pre-commit · GitHub Action</sub>
 <br clear="left">
 Prettier/ESLint for Persian text: half-spaces, Arabic letters, punctuation and digits; Markdown/HTML/LaTeX aware.<br>
-<a href="https://mrzroot.github.io/paknevis/">Live site</a> · <a href="https://github.com/mrzroot/paknevis">Code</a> · <a href="https://mrzroot.github.io/projects/guide/paknevis/">Interactive intro</a>
+<a href="https://mrzroot.github.io/paknevis/">Live site</a> · <a href="https://github.com/mrzroot/paknevis">Code</a> · <a href="https://mrzroot.github.io/projects/guide/paknevis/">First steps</a>
 </td>
 <td valign="top" width="50%">
 <a href="https://github.com/mrzroot/marz"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/emblem-marz-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/emblem-marz-light.svg"><img alt="marz · مرز emblem" src="./assets/gen/emblem-marz-light.svg" width="44" height="44" align="left"></picture></a><b><a href="https://github.com/mrzroot/marz">marz · مرز</a></b><br><sub>Go · single binary</sub>
 <br clear="left">
 Will your app work in Iran, China and Russia? Scans code for blocked and sanctioned services, with live OONI evidence.<br>
-<a href="https://mrzroot.github.io/marz/">Live site</a> · <a href="https://github.com/mrzroot/marz">Code</a> · <a href="https://mrzroot.github.io/projects/guide/marz/">Interactive intro</a>
+<a href="https://mrzroot.github.io/marz/">Live site</a> · <a href="https://github.com/mrzroot/marz">Code</a> · <a href="https://mrzroot.github.io/projects/guide/marz/">First steps</a>
 </td>
 </tr>
 </table>
 
-## All projects
+## Browse by goal
+
+- **Diagnose a dev environment:** [ShellParity](https://mrzroot.github.io/shellparity/) compares a terminal with an agent’s shell; [WhyCached](https://mrzroot.github.io/whycached/) explains stale web responses.
+- **Test an AI integration:** [MCPTape](https://mrzroot.github.io/showcase/mcptape/) walks through synthetic record, replay and schema changes; [TokenXRay](https://mrzroot.github.io/showcase/tokenxray/) profiles a fictional session. The browser labs do not run the CLI tools.
+- **Turn a Persian notice into an actionable reminder:** [Kare Badi](https://mrzroot.github.io/kare-badi/) finds candidate actions, dates and locations. Check them against the source before exporting a reminder.
+
+## Recent projects
+
+| Project | What to try | Links |
+| --- | --- | --- |
+| **FaktorYar · فاکتوریار** | Explore a Persian-first workspace for inventory, invoices, and profit and loss. | [Project site](https://mrzroot.github.io/faktoryar/) · [Code](https://github.com/mrzroot/faktoryar) |
+| **MadarekBan · مدارک‌بان** | Track local document-expiry dates and export calendar reminders. | [Project site](https://mrzroot.github.io/madarekban/) · [Code](https://github.com/mrzroot/madarekban) |
+| **DataPak · دیتاپاک** | Inspect, clean and mask patterns in CSV/JSON inside the browser; review the output before sharing. | [Project site](https://mrzroot.github.io/datapak/) · [Code](https://github.com/mrzroot/datapak) |
+| **Hamcache · هم‌کش** | Reuse package downloads and bundle dependencies for offline builds. | [Project site](https://mrzroot.github.io/hamcache/) · [Code](https://github.com/mrzroot/hamcache) |
+| **Dadehsaz · داده‌ساز** | Create reproducible synthetic Persian test data with seeded relational templates. | [Project site](https://mrzroot.github.io/dadesaz/) · [Code](https://github.com/mrzroot/dadesaz) |
+| **RTLGuard · گارد راست‌به‌چپ** | Check a Persian or RTL interface for layout, typography, and overflow issues. | [Project site](https://mrzroot.github.io/rtlguard/) · [Code](https://github.com/mrzroot/rtlguard) |
+
+## More projects
+
+See the [project atlas](https://mrzroot.github.io/projects/) for introductions and the [public repository list](https://github.com/mrzroot?tab=repositories) for source.
+
 
 <details open>
 <summary><b>AI coding-agent tooling</b> · 9 projects</summary>
@@ -80,7 +100,7 @@ Will your app work in Iran, China and Russia? Scans code for blocked and sanctio
 - [**agentfence**](https://github.com/mrzroot/agentfence) — dry-run capability firewall with a hash-chained audit log
 - [**skilltrace**](https://github.com/mrzroot/skilltrace) — linter for CLAUDE.md / AGENTS.md / Cursor rules
 - [**slopguard**](https://github.com/mrzroot/slopguard) — catches hallucinated packages and APIs
-- [**promptbisect**](https://github.com/mrzroot/promptbisect) — binary-search the prompt revision that broke behaviour
+- [**promptbisect**](https://github.com/mrzroot/promptbisect) — narrow down a regression by comparing prompt revisions
 - [**ganjineh**](https://github.com/mrzroot/ganjineh) — a shared notebook AI helpers read and write in your repo
 
 </details>
@@ -120,7 +140,7 @@ Will your app work in Iran, China and Russia? Scans code for blocked and sanctio
 
 - [**planroom**](https://github.com/mrzroot/planroom) — React + FastAPI + PostgreSQL financial-planning demo
 - [**gharardad-khan**](https://github.com/mrzroot/gharardad-khan) — offline Persian contract-risk reader
-- [**darooyar**](https://github.com/mrzroot/darooyar) — drug-interaction checker and daily planner
+- [**darooyar**](https://github.com/mrzroot/darooyar) — medication routine and interaction-checking prototype (not medical advice)
 - [**kare-badi**](https://github.com/mrzroot/kare-badi) — Persian notices → tasks and reminders
 - [**image-boutique-papeterie**](https://github.com/mrzroot/image-boutique-papeterie) — bilingual stationery storefront
 - [**naghsh-demo**](https://github.com/mrzroot/naghsh-demo) — paper-boutique site, two design directions
@@ -141,7 +161,7 @@ Will your app work in Iran, China and Russia? Scans code for blocked and sanctio
 
 ### به فارسی
 
-مهندس نرم‌افزار در مشهد هستم. ابزارهای متن‌باز و تست‌شده با پایتون، تایپ‌اسکریپت و Go می‌سازم؛ بیشتر برای کار با ایجنت‌های کدنویسی هوش مصنوعی و برای برنامه‌نویس‌های ایرانی. هر پروژهٔ شاخص نسخهٔ منتشرشده، مستندات و وب‌سایت تعاملی خودش را دارد. برای همکاری از <a href="https://t.me/mrzroot">تلگرام</a> یا <a href="https://linkedin.com/in/mrzroot">لینکدین</a> پیام بدهید.
+مهندس نرم‌افزار در مشهد هستم. ابزارهای متن‌باز و تست‌شده با پایتون، تایپ‌اسکریپت و Go می‌سازم؛ بیشتر برای کار با ایجنت‌های کدنویسی هوش مصنوعی و برای برنامه‌نویس‌های ایرانی. از <a href="https://mrzroot.github.io/projects/?lang=fa">فهرست پروژه‌ها</a> می‌توانید معرفی‌ها، دموهای تعاملی و پیوند مخزن هر پروژه را ببینید. برای بررسی داده، دیتاپاک و گارد راست‌به‌چپ؛ برای زیرساخت و تست، هم‌کش و داده‌ساز را ببینید. برای همکاری از <a href="https://t.me/mrzroot">تلگرام</a> یا <a href="https://linkedin.com/in/mrzroot">لینکدین</a> پیام بدهید.
 
 </div>
 

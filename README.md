@@ -43,7 +43,7 @@
 I'm **Mohammadreza Zare** (`@mrzroot`), a software engineer in Mashhad, Iran (M.Sc. Computer Engineering). I build **open-source developer tools, interactive visual products, and Persian-first software** — each with its own identity, live demonstration, bilingual UI, and automated test suite.
 
 <div dir="rtl">
-من <b>محمدرضا زارع</b> (<bdi>@mrzroot</bdi>) هستم؛ مهندس نرم‌افزار و کارشناس ارشد مهندسی کامپیوتر در مشهد. ابزارهای متن‌باز و محصولات وب تعاملی در حوزه‌های <b>ایجنت‌های هوش مصنوعی، زیرساخت توسعه‌دهندگان ایرانی و زبان فارسی</b> می‌سازم — هر پروژه با هویت مستقل، انیمیشن و نمایش تعاملی اختصاصی، پوستهٔ روشن/تیره و پشتیبانی کامل فارسی/انگلیسی.
+من <b>محمدرضا زارع</b> (<b>محمد رضا زارع</b> · <bdi>@mrzroot</bdi>) هستم؛ مهندس نرم‌افزار و کارشناس ارشد مهندسی کامپیوتر در مشهد. ابزارهای متن‌باز و محصولات وب تعاملی در حوزه‌های <b>ایجنت‌های هوش مصنوعی، زیرساخت توسعه‌دهندگان ایرانی و زبان فارسی</b> می‌سازم — <a href="https://mrzroot.github.io/fa/">وب‌سایت رسمی و رزومهٔ فارسی</a> و <a href="https://mrzroot.github.io/">پورتفولیوی تعاملی</a>.
 </div>
 
 <br>

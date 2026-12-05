@@ -567,6 +567,7 @@ def main():
     import sys
     sys.path.insert(0, str(HERE))
     import profile_extra
+    import lighthouse
     OUT.mkdir(parents=True, exist_ok=True)
     for old in OUT.glob("stats-*.svg"):          # replaced by dashboard-*.svg
         old.unlink()
@@ -576,6 +577,7 @@ def main():
         for spec in PROJECTS:
             (OUT / f"emblem-{spec[0]}-{theme}.svg").write_text(emblem(spec, t, theme))
     profile_extra.build(sys.modules[__name__], data)
+    lighthouse.build(sys.modules[__name__], data)
     print("wrote", sorted(p.name for p in OUT.iterdir()))
 
 

@@ -1,11 +1,11 @@
-<h1 align="center">Mohammadreza Zare · محمدرضا زارع (@mrzroot)</h1>
-
 <p align="center">
   <a href="https://mrzroot.github.io/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/gen/observatory-hero-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/gen/observatory-hero-light.svg">
-      <img alt="Mohammadreza Zare · M-R-Z Astronomical Observatory Studio" src="./assets/gen/observatory-hero-light.svg" width="100%">
+      <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/gen/lighthouse-m-dark.svg">
+      <source media="(max-width: 700px)" srcset="./assets/gen/lighthouse-m-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/gen/lighthouse-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/gen/lighthouse-light.svg">
+      <img alt="Mohammadreza Zare (محمدرضا زارع): a lighthouse sweeping its beam over the sea" src="./assets/gen/lighthouse-light.svg" width="100%">
     </picture>
   </a>
 </p>
@@ -58,19 +58,19 @@ I'm **Mohammadreza Zare** (`@mrzroot`), a software engineer in Mashhad, Iran (M.
       <a href="https://mrzroot.github.io/hamyad/"><img src="https://mrzroot.github.io/assets/thumbs/hamyad.webp" alt="hamyad" width="100%"></a><br>
       <b><a href="https://github.com/mrzroot/hamyad">hamyad · هم‌یاد</a></b> · <a href="https://mrzroot.github.io/hamyad/">site</a><br>
       One shared project brain across ChatGPT, Claude, Codex, Gemini, Cursor &amp; Copilot via MCP &amp; REST.<br>
-      <small dir="rtl">یک مغز مشترک پروژه برای همهٔ ابزارهای هوش مصنوعی از طریق MCP و REST.</small>
+      <sub dir="rtl">یک مغز مشترک پروژه برای همهٔ ابزارهای هوش مصنوعی از طریق MCP و REST.</sub>
     </td>
     <td valign="top" width="33%">
       <a href="https://mrzroot.github.io/dokhaneh/"><img src="https://mrzroot.github.io/assets/thumbs/dokhaneh.webp" alt="dokhaneh" width="100%"></a><br>
       <b><a href="https://github.com/mrzroot/dokhaneh">dokhaneh · دوخانه</a></b> · <a href="https://mrzroot.github.io/dokhaneh/">site</a><br>
       Publishes releases simultaneously to GitHub &amp; Iranian mirrors with Ed25519-signed manifests.<br>
-      <small dir="rtl">انتشار هم‌زمان در گیت‌هاب و آینه‌های داخلی با مانیفست امضاشدهٔ Ed25519.</small>
+      <sub dir="rtl">انتشار هم‌زمان در گیت‌هاب و آینه‌های داخلی با مانیفست امضاشدهٔ Ed25519.</sub>
     </td>
     <td valign="top" width="33%">
       <a href="https://mrzroot.github.io/mihanstack/"><img src="https://mrzroot.github.io/assets/thumbs/mihanstack.webp" alt="MihanStack" width="100%"></a><br>
       <b><a href="https://github.com/mrzroot/mihanstack">MihanStack · میهن‌استک</a></b> · <a href="https://mrzroot.github.io/mihanstack/">site</a><br>
       Local development cloud for Zarinpal, Zibal, Kavenegar &amp; SMS.ir with chaos &amp; failure scenarios.<br>
-      <small dir="rtl">ابر محلی پرداخت و پیامک ایران با شبیه‌ساز خطا، حالت آشوب و بازپخش.</small>
+      <sub dir="rtl">ابر محلی پرداخت و پیامک ایران با شبیه‌ساز خطا، حالت آشوب و بازپخش.</sub>
     </td>
   </tr>
   <tr>
@@ -78,19 +78,19 @@ I'm **Mohammadreza Zare** (`@mrzroot`), a software engineer in Mashhad, Iran (M.
       <a href="https://mrzroot.github.io/sabr/"><img src="https://mrzroot.github.io/assets/thumbs/sabr.webp" alt="sabr" width="100%"></a><br>
       <b><a href="https://github.com/mrzroot/sabr">sabr · صبر</a></b> · <a href="https://mrzroot.github.io/sabr/">site</a><br>
       Resumable <code>git clone</code>, <code>docker pull</code> &amp; downloads built in Go for unstable networks.<br>
-      <small dir="rtl">کلون و دانلودِ ازسرگرفتنی برای اینترنت ناپایدار؛ هر قطعی فقط یک گام را هدر می‌دهد.</small>
+      <sub dir="rtl">کلون و دانلودِ ازسرگرفتنی برای اینترنت ناپایدار؛ هر قطعی فقط یک گام را هدر می‌دهد.</sub>
     </td>
     <td valign="top" width="33%">
       <a href="https://mrzroot.github.io/marz/"><img src="https://mrzroot.github.io/assets/thumbs/marz.webp" alt="marz" width="100%"></a><br>
       <b><a href="https://github.com/mrzroot/marz">marz · مرز</a></b> · <a href="https://mrzroot.github.io/marz/">site</a><br>
       Checks whether your app works under regional blocks &amp; sanctions with OONI data and fixes.<br>
-      <small dir="rtl">بررسی سازگاری پروژه در برابر فیلترینگ و تحریم با داده‌های OONI و پیشنهاد اصلاح.</small>
+      <sub dir="rtl">بررسی سازگاری پروژه در برابر فیلترینگ و تحریم با داده‌های OONI و پیشنهاد اصلاح.</sub>
     </td>
     <td valign="top" width="33%">
       <a href="https://mrzroot.github.io/dibs/"><img src="https://mrzroot.github.io/assets/thumbs/dibs.webp" alt="dibs" width="100%"></a><br>
       <b><a href="https://github.com/mrzroot/dibs">dibs</a></b> · <a href="https://mrzroot.github.io/dibs/">site</a><br>
       Stops Claude Code, Codex, Cursor, Gemini CLI &amp; Copilot from reverting your manual edits.<br>
-      <small dir="rtl">نگهبان ویرایش‌های دستی در برابر بازنویسی ناخواسته توسط ایجنت‌های کدنویسی.</small>
+      <sub dir="rtl">نگهبان ویرایش‌های دستی در برابر بازنویسی ناخواسته توسط ایجنت‌های کدنویسی.</sub>
     </td>
   </tr>
   <tr>
@@ -98,19 +98,19 @@ I'm **Mohammadreza Zare** (`@mrzroot`), a software engineer in Mashhad, Iran (M.
       <a href="https://mrzroot.github.io/ganjineh/"><img src="https://mrzroot.github.io/assets/thumbs/ganjineh.webp" alt="ganjineh" width="100%"></a><br>
       <b><a href="https://github.com/mrzroot/ganjineh">ganjineh · گنجینه</a></b> · <a href="https://mrzroot.github.io/ganjineh/">site</a><br>
       Zero-server shared git notebook where each AI coding session hands off structured context safely.<br>
-      <small dir="rtl">دفترچهٔ مشترک بدون سرور برای انتقال امن زمینه بین نشست‌های ایجنت‌های تیم.</small>
+      <sub dir="rtl">دفترچهٔ مشترک بدون سرور برای انتقال امن زمینه بین نشست‌های ایجنت‌های تیم.</sub>
     </td>
     <td valign="top" width="33%">
       <a href="https://mrzroot.github.io/gosast/"><img src="https://mrzroot.github.io/assets/thumbs/gosast.webp" alt="gosast" width="100%"></a><br>
       <b><a href="https://github.com/mrzroot/gosast">Gosast · گسست</a></b> · <a href="https://mrzroot.github.io/gosast/">site</a><br>
       Tears any live webpage into physical paper strips you can sweep &amp; restore cleanly with <code>Esc</code>.<br>
-      <small dir="rtl">افزونهٔ مرورگر برای پاره‌کردن فیزیکی صفحه به نوارهای کاغذ و بازگردانی با Esc.</small>
+      <sub dir="rtl">افزونهٔ مرورگر برای پاره‌کردن فیزیکی صفحه به نوارهای کاغذ و بازگردانی با Esc.</sub>
     </td>
     <td valign="top" width="33%">
       <a href="https://mrzroot.github.io/paknevis/"><img src="https://mrzroot.github.io/assets/thumbs/paknevis.webp" alt="paknevis" width="100%"></a><br>
       <b><a href="https://github.com/mrzroot/paknevis">paknevis · پاک‌نویس</a></b> · <a href="https://mrzroot.github.io/paknevis/">site</a><br>
       Prettier/ESLint-grade Persian text linter &amp; auto-fixer for half-spaces, glyphs &amp; punctuation.<br>
-      <small dir="rtl">اصلاح‌گر و لینتر حرفه‌ای متن فارسی برای نیم‌فاصله، نویسه‌ها و نقطه‌گذاری.</small>
+      <sub dir="rtl">اصلاح‌گر و لینتر حرفه‌ای متن فارسی برای نیم‌فاصله، نویسه‌ها و نقطه‌گذاری.</sub>
     </td>
   </tr>
 </table>
@@ -259,14 +259,6 @@ Plus **[Gharardad Khan · قراردادخوان](https://mrzroot.github.io/ghar
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season.svg">
-    <img alt="3D Isometric Contribution Cityscape" src="./profile-3d-contrib/profile-season.svg" width="100%">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
     <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/gen/feed-m-dark.svg">
     <source media="(max-width: 700px)" srcset="./assets/gen/feed-m-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/gen/feed-dark.svg">
@@ -283,4 +275,4 @@ Plus **[Gharardad Khan · قراردادخوان](https://mrzroot.github.io/ghar
   </picture>
 </p>
 
-<sub>Self-hosted SVGs with light/dark theme adaptation and reduced-motion respect. Metrics refresh automatically via <a href="./.github/workflows/profile-cards.yml">profile-cards.yml</a>, <a href="./.github/workflows/profile-3d.yml">profile-3d.yml</a>, and <a href="./.github/workflows/snake.yml">snake.yml</a>.</sub>
+<sub>Self-hosted SVGs with light/dark theme adaptation and reduced-motion respect. Text is outlined from bundled fonts, so Persian renders the same everywhere. Metrics refresh daily via <a href="./.github/workflows/profile-cards.yml">profile-cards.yml</a>.</sub>

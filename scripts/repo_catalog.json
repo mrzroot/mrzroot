@@ -1,0 +1,902 @@
+{
+ "agentcontract": {
+  "name": "agentcontract",
+  "kicker": [
+   "Agent tool-schema contracts",
+   "اعتبارسنج و فازیِر ابزارهای ایجنت"
+  ],
+  "intro": [
+   "AI agent tool-schema contract validator, boundary & adversarial fuzzer, and breaking-change diff CLI.",
+   "اعتبارسنج اسکیمای ابزارهای OpenAI/MCP، تولیدکنندهٔ ورودی فازی/خصمانه و گیت تشخیص تغییر شکننده در CI."
+  ],
+  "hint": [
+   "Run `agentcontract check tools.json --strict` and `agentcontract fuzz tools.json --json`.",
+   "دستور `agentcontract check tools.json --strict` و `agentcontract fuzz tools.json --json` را اجرا کنید."
+  ],
+  "site": "/showcase/agentcontract/",
+  "source": "https://github.com/mrzroot/agentcontract",
+  "fa": "ایجنت‌کانترکت"
+ },
+ "agentfence": {
+  "name": "agentfence",
+  "kicker": [
+   "Capability firewall for agents",
+   "فایروال دسترسی ایجنت‌ها"
+  ],
+  "intro": [
+   "Dry-run capability firewall, filesystem blast-radius simulator, and tamper-evident SHA-256 hash-chained audit ledger for AI coding agents.",
+   "فایروال دسترسی و شبیه‌ساز شعاع انفجار فایل برای ایجنت‌های کدنویسی همراه با دفتر کل ممیزی مقاوم در برابر دستکاری (زنجیره SHA-256)."
+  ],
+  "hint": [
+   "Run `agentfence init && agentfence sim \"rm -rf .git\" --ledger audit.jsonl` to inspect risk scoring, blocked scope, and ledger verification offline.",
+   "با `agentfence init && agentfence sim \"rm -rf .git\" --ledger audit.jsonl` امتیاز ریسک، فایل‌های در خطر و دفتر کل ممیزی را آفلاین بررسی کنید."
+  ],
+  "site": "/showcase/agentfence/",
+  "source": "https://github.com/mrzroot/agentfence",
+  "fa": "ایجنت‌فنس"
+ },
+ "agentforge": {
+  "name": "AgentForge",
+  "kicker": [
+   "Developer toolkit",
+   "جعبه‌ابزار توسعه"
+  ],
+  "intro": [
+   "Keep editor and coding-agent rules in one source, then generate the formats for the clients your team actually uses.",
+   "قواعد ادیتورها و ایجنت‌ها را در یک منبع نگه دارید و قالب مشتری‌هایی را تولید کنید که تیم واقعاً استفاده می‌کند."
+  ],
+  "hint": [
+   "In a disposable checkout, generate rules for two editors and review the outputs before syncing your real project.",
+   "در یک نسخهٔ آزمایشی پروژه، قواعد دو ادیتور را تولید کنید و پیش از همگام‌سازی پروژهٔ واقعی، خروجی‌ها را بازبینی کنید."
+  ],
+  "site": "/agentforge/",
+  "source": "https://github.com/mrzroot/agentforge"
+ },
+ "arjaa": {
+  "name": "arjaa",
+  "kicker": [
+   "Persian thesis · references and citations",
+   "پایان‌نامهٔ فارسی · ارجاع و منبع"
+  ],
+  "intro": [
+   "Find mentions with no matching caption or bibliography entry. Arjaa reports inconsistencies without editing the thesis.",
+   "ارجاعِ بدون کپشن یا منبع متناظر را پیدا کنید. ارجاع گزارش می‌دهد و پایان‌نامه را ویرایش نمی‌کند."
+  ],
+  "hint": [
+   "Run the synthetic demo and find a mention without a matching caption. Open the map to see which caption numbers do exist.",
+   "دموی ساختگی را اجرا کنید، یک ارجاعِ بدون کپشن پیدا کنید و در نقشه ببینید کدام شماره‌ها واقعاً وجود دارند."
+  ],
+  "site": "/arjaa/",
+  "source": "https://github.com/mrzroot/arjaa",
+  "fa": "ارجاع"
+ },
+ "awesome-persian-developer-resources": {
+  "name": "Awesome Persian Developer Resources",
+  "kicker": [
+   "Curated list",
+   "فهرست گلچین"
+  ],
+  "intro": [
+   "A curated starting point for Persian-language learning and practical development resources. Check each resource before relying on it.",
+   "نقطهٔ شروع گردآوری‌شده برای آموزش فارسی و منابع کاربردی توسعه؛ قبل از اتکا، هر منبع را بررسی کنید."
+  ],
+  "hint": [
+   "Choose one topic and verify the maintenance status and terms of two resources before adopting either.",
+   "یک موضوع انتخاب کنید و قبل از استفاده، وضعیت نگهداری و شرایط دو منبع را بررسی کنید."
+  ],
+  "site": "/awesome-persian-developer-resources/",
+  "source": "https://github.com/mrzroot/awesome-persian-developer-resources",
+  "fa": "منابع فارسی توسعه‌دهندگان"
+ },
+ "darooyar": {
+  "name": "Darooyar",
+  "kicker": [
+   "Family medication checker & planner",
+   "دارویار خانواده"
+  ],
+  "intro": [
+   "Offline Iranian drug interaction checker (29 common meds, 25 clinical & absorption rules) and printable 5-slot refrigerator daily schedule, with optional Gemini photo scan.",
+   "تداخل‌سنج دارویی آفلاین ایران (۲۹ داروی پرمصرف و ۲۵ قانون تداخل) و برنامه‌ریز ۵ نوبتهٔ قابل چاپ برای درِ یخچال، با اتصال اختیاری به Gemini."
+  ],
+  "hint": [
+   "Search by Persian, English, or Iranian brand names like ژلوفن and پلاویکس, then print the daily schedule.",
+   "با نام فارسی، انگلیسی یا اسم تجاری (مثل ژلوفن و پلاویکس) جستجو کنید و جدول روزانه را چاپ کنید."
+  ],
+  "site": "/darooyar/",
+  "source": "https://github.com/mrzroot/darooyar",
+  "fa": "دارویار خانواده"
+ },
+ "dibs": {
+  "name": "dibs",
+  "kicker": [
+   "AI pair-coding safety",
+   "ایمنی کدنویسی با هوش مصنوعی"
+  ],
+  "intro": [
+   "Mark manual edits that a coding agent should keep, then review what changed with the guard and restore workflow.",
+   "ویرایش‌هایی را که ایجنت نباید برگرداند مشخص کنید و با محافظ و مسیر بازیابی بررسی کنید چه چیزی تغییر کرده است."
+  ],
+  "hint": [
+   "Use a disposable branch, mark one manual change, then compare what a restore would do before applying it.",
+   "در شاخهٔ آزمایشی یک ویرایش دستی را علامت بزنید و پیش از بازیابی، نتیجهٔ پیشنهادی را بررسی کنید."
+  ],
+  "site": "/dibs/",
+  "source": "https://github.com/mrzroot/dibs"
+ },
+ "dokhaneh": {
+  "name": "dokhaneh",
+  "kicker": [
+   "Release distribution",
+   "توزیع نسخه‌ها"
+  ],
+  "intro": [
+   "Plan a release across GitHub and a second host; the signed manifest lets installers verify what they fetch.",
+   "برای انتشار روی گیت‌هاب و میزبان دوم برنامه بچینید؛ مانیفست امضاشده برای اعتبارسنجی فایل دریافتی است."
+  ],
+  "hint": [
+   "Validate a sample artifact and its manifest locally before trying to publish anything to a host.",
+   "قبل از انتشار روی میزبان، یک فایل نمونه و مانیفستش را محلی اعتبارسنجی کنید."
+  ],
+  "site": "/dokhaneh/",
+  "source": "https://github.com/mrzroot/dokhaneh",
+  "fa": "دوخانه"
+ },
+ "flowpilot": {
+  "name": "flowpilot",
+  "kicker": [
+   "Workflow automation",
+   "خودکارسازی گردش‌کار"
+  ],
+  "intro": [
+   "Describe a workflow in YAML, run it in a self-hosted service and inspect the live logs when a step fails.",
+   "گردش‌کار را با YAML تعریف و خودمیزبان اجرا کنید؛ اگر مرحله‌ای شکست خورد گزارش زنده را ببینید."
+  ],
+  "hint": [
+   "Run a small workflow with a harmless failing step and inspect the run log to see exactly where it stopped.",
+   "یک گردش‌کار کوتاه با مرحله‌ای که عمداً و بی‌خطر خطا می‌دهد اجرا کنید و محل توقف را در گزارش ببینید."
+  ],
+  "site": "/flowpilot/",
+  "source": "https://github.com/mrzroot/flowpilot"
+ },
+ "ganjineh": {
+  "name": "ganjineh",
+  "kicker": [
+   "Team memory for AI agents",
+   "حافظهٔ تیمی برای ایجنت‌های هوش مصنوعی"
+  ],
+  "intro": [
+   "Keep decisions alongside code in a shared Git notebook that coding assistants can read. No hosted account is required.",
+   "تصمیم‌ها را کنار کد در یک دفترچهٔ Git نگه دارید تا دستیارهای کدنویسی بتوانند آن را بخوانند. نیازی به حساب میزبانی نیست."
+  ],
+  "hint": [
+   "Use a disposable Git repository and record one architectural decision. Check whether a new session can recover it from the notebook.",
+   "در یک مخزن آزمایشی Git یک تصمیم معماری ثبت کنید و ببینید نشست بعدی آن را از دفترچه پیدا می‌کند یا نه."
+  ],
+  "site": "/ganjineh/",
+  "source": "https://github.com/mrzroot/ganjineh",
+  "fa": "گنجینه"
+ },
+ "gharardad-khan": {
+  "name": "Gharardad Khan",
+  "kicker": [
+   "Persian contract risk analyzer",
+   "قراردادخوان هوشمند ایران"
+  ],
+  "intro": [
+   "Offline-first Persian analyzer for leases, employment contracts, sales agreements, and promissory notes—with copyable balanced fixes and optional Gemini vision.",
+   "تحلیلگر آفلاین قراردادهای روزمره ایران (اجاره‌نامه، قرارداد کار، قولنامه و سفته) با کشف بندهای پرخطر، بندهای جاافتاده، متن اصلاحی آماده و اتصال اختیاری به Gemini."
+  ],
+  "hint": [
+   "Paste any Persian lease or job contract in the browser—zero server upload, plus printable PDF report.",
+   "متن اجاره‌نامه یا قرارداد کار را در مرورگر بچسبانید؛ کاملاً آفلاین و با خروجی چاپی / PDF."
+  ],
+  "site": "/gharardad-khan/",
+  "source": "https://github.com/mrzroot/gharardad-khan",
+  "fa": "قراردادخوان هوشمند"
+ },
+ "gosast": {
+  "name": "gosast",
+  "kicker": [
+   "Browser extension, a calm toy",
+   "افزونهٔ مرورگر، یک اسباب‌بازی آرام"
+  ],
+  "intro": [
+   "A small browser toy: tear the visible page into paper strips, rearrange them, then return to the original page.",
+   "یک سرگرمی مرورگری: نمای صفحه را به تکه‌های کاغذ تبدیل کنید، جابه‌جایشان کنید و بعد به صفحهٔ اصلی برگردید."
+  ],
+  "hint": [
+   "Open a page you can safely experiment on, rearrange a few strips and use Esc to return to the original page.",
+   "در صفحه‌ای بی‌خطر چند نوار را جابه‌جا کنید و با Esc به نمای اصلی برگردید."
+  ],
+  "site": "/gosast/",
+  "source": "https://github.com/mrzroot/gosast",
+  "fa": "گسست"
+ },
+ "hamyad": {
+  "name": "hamyad",
+  "kicker": [
+   "Shared memory for every AI",
+   "حافظهٔ مشترک برای همهٔ هوش‌های مصنوعی"
+  ],
+  "intro": [
+   "Carry project notes, decisions and session context between coding sessions through a Git-backed workspace and MCP.",
+   "یادداشت‌ها، تصمیم‌ها و زمینهٔ کار را بین جلسه‌های کدنویسی از طریق فضای کاری Git و MCP منتقل کنید."
+  ],
+  "hint": [
+   "Use a throwaway workspace with non-sensitive notes and verify that a second session can retrieve one decision.",
+   "در فضای کاری آزمایشی یک یادداشت غیرمحرمانه ثبت کنید و ببینید نشست دوم همان تصمیم را پیدا می‌کند یا نه."
+  ],
+  "site": "/hamyad/",
+  "source": "https://github.com/mrzroot/hamyad",
+  "fa": "هم‌یاد"
+ },
+ "image-boutique-papeterie": {
+  "name": "Image Boutique",
+  "kicker": [
+   "Storefront prototype",
+   "نمونهٔ فروشگاه"
+  ],
+  "intro": [
+   "A bilingual stationery and print storefront prototype, built for reviewing browsing and presentation rather than taking live orders.",
+   "نمونهٔ فروشگاه دوزبانهٔ لوازم‌التحریر و چاپ؛ برای بررسی تجربهٔ مرور و نمایش است، نه ثبت سفارش واقعی."
+  ],
+  "hint": [
+   "Compare the same browsing flow in Persian and English, using demo products and no real customer data.",
+   "مسیر مرور یکسان را با محصولات آزمایشی و بدون دادهٔ واقعی مشتری، در فارسی و انگلیسی مقایسه کنید."
+  ],
+  "site": "/image-boutique-papeterie/",
+  "source": "https://github.com/mrzroot/image-boutique-papeterie",
+  "fa": "ایمیج بوتیک"
+ },
+ "jenkins": {
+  "name": "Jenkins Pipeline Examples",
+  "kicker": [
+   "CI/CD",
+   "CI/CD"
+  ],
+  "intro": [
+   "Read small declarative Jenkins pipelines to see how stages and SCM polling fit together.",
+   "پایپ‌لاین‌های کوچک declarative جنکینز را ببینید تا رابطهٔ مراحل و بررسی تغییرات مخزن روشن شود."
+  ],
+  "hint": [
+   "Read the checkout and build stages in one sample first. Use a test pipeline before adapting it for your team.",
+   "اول مراحل دریافت کد و ساخت را در یک نمونه بخوانید. قبل از استفاده برای تیم، در پایپ‌لاین آزمایشی امتحان کنید."
+  ],
+  "site": "/jenkins/",
+  "source": "https://github.com/mrzroot/jenkins"
+ },
+ "kare-badi": {
+  "name": "Kare Badi",
+  "kicker": [
+   "Persian notice to reminder",
+   "کارِ بعدی"
+  ],
+  "intro": [
+   "Extracts actionable tasks, Jalali deadlines, and required documents from everyday Persian messages with source-line highlighting—100% in the browser.",
+   "تبدیل پیامک و اطلاعیه‌های روزمره فارسی به کار روشن، مهلت شمسی و فهرست مدارک با نمایش جملهٔ منبع؛ کاملاً داخل مرورگر."
+  ],
+  "hint": [
+   "Paste a school or office notice and tap any extracted field to verify its source sentence.",
+   "یک پیامک مدرسه یا اطلاعیه اداری را وارد کنید و با لمس هر بخش، جملهٔ منبعش را ببینید."
+  ],
+  "site": "/kare-badi/",
+  "source": "https://github.com/mrzroot/kare-badi",
+  "fa": "کارِ بعدی"
+ },
+ "marz": {
+  "name": "marz",
+  "kicker": [
+   "Geo-block & sanctions check",
+   "بررسی تحریم و فیلترینگ"
+  ],
+  "intro": [
+   "Review which third-party services your project relies on and where those dependencies may be unavailable.",
+   "ببینید پروژه به چه سرویس‌های بیرونی متکی است و کدام وابستگی‌ها ممکن است در بازارهای هدف در دسترس نباشند."
+  ],
+  "hint": [
+   "Start with your own small project and review the evidence beside one reported external dependency before changing your architecture.",
+   "با پروژهٔ کوچک خودتان شروع کنید. قبل از تغییر معماری، شواهد مربوط به یکی از وابستگی‌های گزارش‌شده را بخوانید."
+  ],
+  "site": "/marz/",
+  "source": "https://github.com/mrzroot/marz",
+  "fa": "مرز"
+ },
+ "mcptape": {
+  "name": "mcptape",
+  "kicker": [
+   "MCP VCR & chaos proxy",
+   "ضبط‌کننده و شبیه‌ساز خطای MCP"
+  ],
+  "intro": [
+   "Record real stdio MCP JSON-RPC traffic into .tape.jsonl cassettes, replay offline in CI, inject chaos faults, and catch tools/list schema regressions.",
+   "ترافیک واقعی stdio MCP را در فایل‌های .tape.jsonl ضبط کنید، در CI آفلاین بازپخش کنید، خطای Chaos تزریق کنید و تغییرات شکننده اسکیما را شکار کنید."
+  ],
+  "hint": [
+   "Run `mcptape record --out api.tape.jsonl -- ` then replay offline with `--chaos error --fail-rate 0.25`.",
+   "با `mcptape record --out api.tape.jsonl -- ` ضبط کنید و سپس آفلاین با `--chaos error --fail-rate 0.25` بازپخش بگیرید."
+  ],
+  "site": "/mcptape/",
+  "source": "https://github.com/mrzroot/mcptape",
+  "thumbnail": "/assets/thumbs/mcptape-preview.webp",
+  "fa": "ام‌سی‌پی‌تیپ"
+ },
+ "mihanstack": {
+  "name": "MihanStack",
+  "kicker": [
+   "Local API emulator",
+   "شبیه‌ساز محلی API"
+  ],
+  "intro": [
+   "Run local substitutes for Iranian payment and SMS APIs. Try scenarios such as a declined payment or delayed response before using a real provider.",
+   "جایگزین محلی API پرداخت و پیامک ایران؛ قبل از اتصال سرویس واقعی، خطای پرداخت یا تأخیر پاسخ را امتحان کنید."
+  ],
+  "hint": [
+   "Run a fake payment success, then a decline. Check whether your app gives useful feedback after both responses.",
+   "یک پرداخت ساختگی موفق و بعد یک پرداخت ناموفق اجرا کنید. ببینید برنامه در هر دو حالت پیام مفیدی نشان می‌دهد یا نه."
+  ],
+  "site": "/mihanstack/",
+  "source": "https://github.com/mrzroot/mihanstack",
+  "fa": "میهن‌استک"
+ },
+ "naghsh-demo": {
+  "name": "Naghsh",
+  "kicker": [
+   "Storefront concept",
+   "طرح فروشگاه"
+  ],
+  "intro": [
+   "Two storefront design directions for one stationery brand, presented as a side-by-side demo.",
+   "دو مسیر طراحی برای یک برند لوازم‌التحریر، در قالب دموی قابل مقایسه."
+  ],
+  "hint": [
+   "Compare the two design directions on a phone-sized viewport. Focus on how quickly the visitor can find a collection.",
+   "هر دو مسیر طراحی را در اندازهٔ موبایل مقایسه کنید و ببینید بازدیدکننده چقدر سریع مجموعه‌ها را پیدا می‌کند."
+  ],
+  "site": "/naghsh-demo/",
+  "source": "https://github.com/mrzroot/naghsh-demo",
+  "fa": "نقش"
+ },
+ "netdoctor-ir": {
+  "name": "netdoctor-ir",
+  "kicker": [
+   "Network diagnostics",
+   "عیب‌یابی شبکه"
+  ],
+  "intro": [
+   "Check where developer-tool connections fail and compare results before changing a local registry mirror.",
+   "اول مشخص کنید اتصال ابزارهای توسعه کجا قطع می‌شود و بعد از مقایسهٔ نتیجه‌ها دربارهٔ تغییر آینهٔ مخزن تصمیم بگیرید."
+  ],
+  "hint": [
+   "Start with diagnosis only. Compare which service is reachable before you consider changing a local tool configuration.",
+   "فقط با عیب‌یابی شروع کنید. قبل از تغییر تنظیمات ابزار محلی، نتیجهٔ دسترسی به سرویس‌ها را مقایسه کنید."
+  ],
+  "site": "/netdoctor-ir/",
+  "source": "https://github.com/mrzroot/netdoctor-ir"
+ },
+ "neveshtar": {
+  "name": "neveshtar",
+  "kicker": [
+   "Persian thesis · written register",
+   "پایان‌نامهٔ فارسی · لحن نوشتاری"
+  ],
+  "intro": [
+   "Review spoken forms and generic academic phrases. On Word copies, proposed edits can be accepted or rejected as tracked changes.",
+   "لحن گفتاری و عبارت‌های کلی را بازبینی کنید؛ در کپی ورد می‌توانید تک‌تک پیشنهادهای ثبت‌شده را بپذیرید یا رد کنید."
+  ],
+  "hint": [
+   "Start with the suggested edits on an invented paragraph, then inspect what the tool leaves as a question rather than rewriting.",
+   "پیشنهادها را روی یک پاراگراف ساختگی ببینید و بررسی کنید کجا ابزار به‌جای بازنویسی، سؤال می‌پرسد."
+  ],
+  "site": "/neveshtar/",
+  "source": "https://github.com/mrzroot/neveshtar",
+  "fa": "نوشتار"
+ },
+ "page-smash": {
+  "name": "Page Smash",
+  "kicker": [
+   "Browser extension",
+   "افزونهٔ مرورگر"
+  ],
+  "intro": [
+   "Fly a small jetpack through a disposable visual layer of a webpage. A browser toy, not an editor for the underlying site.",
+   "با جت‌پک در یک لایهٔ نمایشی از صفحه بازی کنید. یک سرگرمی مرورگری است، نه ویرایشگر سایت اصلی."
+  ],
+  "hint": [
+   "Try it on a disposable page, then reload and confirm that the original page content is unchanged.",
+   "روی یک صفحهٔ آزمایشی امتحان کنید، سپس صفحه را دوباره بار بزنید و ببینید محتوای اصلی عوض نشده است."
+  ],
+  "site": "/page-smash/",
+  "source": "https://github.com/mrzroot/page-smash"
+ },
+ "paknevis": {
+  "name": "paknevis",
+  "kicker": [
+   "Persian text tooling",
+   "ابزار متن فارسی"
+  ],
+  "intro": [
+   "Check and normalize Persian characters, digits, spacing and punctuation in supported text formats.",
+   "حروف فارسی، ارقام، فاصله و نشانه‌گذاری را در قالب‌های متنی پشتیبانی‌شده بررسی و یکدست کنید."
+  ],
+  "hint": [
+   "Try a sample with a missing half-space and mixed digit forms. Preview the proposed changes before auto-fixing a file.",
+   "یک متن نمونه با نیم‌فاصلهٔ جاافتاده و ارقام ناهمسان امتحان کنید؛ قبل از اصلاح خودکار، پیش‌نمایش تغییرات را ببینید."
+  ],
+  "site": "/paknevis/",
+  "source": "https://github.com/mrzroot/paknevis",
+  "fa": "پاک‌نویس"
+ },
+ "parsieval": {
+  "name": "parsieval",
+  "kicker": [
+   "Persian & bilingual LLM eval",
+   "ارزیاب فارسی و دوزبانهٔ LLM"
+  ],
+  "intro": [
+   "Offline Persian and bilingual LLM output evaluator for ZWNJ half-space fidelity, Arabic yeh/kaf leakage, bidi safety, and digit consistency.",
+   "ارزیاب آفلاین کیفیت خروجی فارسیِ مدل‌های هوش مصنوعی: نیم‌فاصله، حروف عربی ي/ك، کاراکترهای Bidi و یکدستی ارقام."
+  ],
+  "hint": [
+   "Run `parsieval score response.txt --strict --json` or `parsieval compare model_a.txt model_b.txt`.",
+   "با `parsieval score response.txt --strict --json` خروجی مدل را امتیازدهی و با `compare` دو مدل را مقایسه کنید."
+  ],
+  "site": "/parsieval/",
+  "source": "https://github.com/mrzroot/parsieval",
+  "fa": "پارسی‌اِوَل"
+ },
+ "payanlint": {
+  "name": "payanlint",
+  "kicker": [
+   "Persian thesis · typing and Word formatting lint",
+   "پایان‌نامهٔ فارسی · لینت تایپ و قالب‌بندی ورد"
+  ],
+  "intro": [
+   "Check half-spaces, character variants and Word’s Persian formatting. Optional text fixes go into a copy.",
+   "نیم‌فاصله، شکل حروف و قالب فارسی ورد را بررسی کنید. اصلاح متنیِ اختیاری روی یک کپی انجام می‌شود."
+  ],
+  "hint": [
+   "Run the demo first. Compare a half-space fix with a formatting warning that still needs a decision in Word.",
+   "اول دمو را اجرا کنید و تفاوت اصلاح نیم‌فاصله را با هشدار قالب‌بندی‌ای ببینید که هنوز در ورد به تصمیم شما نیاز دارد."
+  ],
+  "site": "/payanlint/",
+  "source": "https://github.com/mrzroot/payanlint",
+  "fa": "پایان‌لینت"
+ },
+ "persianprobe": {
+  "name": "persianprobe",
+  "kicker": [
+   "Persian text portability",
+   "سازگاری متن فارسی"
+  ],
+  "intro": [
+   "Run the same Persian-text cases across local runtimes and see where operations such as sorting and digit handling differ.",
+   "نمونه‌های یکسان متن فارسی را در محیط‌های اجرای محلی امتحان کنید و تفاوت‌هایی مثل مرتب‌سازی و رفتار ارقام را ببینید."
+  ],
+  "hint": [
+   "Compare the handling of Persian digits and half-spaces across the runtimes installed on your own machine.",
+   "رفتار ارقام فارسی و نیم‌فاصله را بین محیط‌های اجرای نصب‌شده روی دستگاه خودتان مقایسه کنید."
+  ],
+  "site": "/persianprobe/",
+  "source": "https://github.com/mrzroot/persianprobe",
+  "fa": "پروب فارسی"
+ },
+ "planroom": {
+  "name": "Planroom",
+  "kicker": [
+   "Full-stack portfolio demo",
+   "نمونه‌کار فول‌استک"
+  ],
+  "intro": [
+   "Follow a client from the questionnaire to a reusable savings plan. React, FastAPI and PostgreSQL, packaged with Docker Compose.",
+   "از پرسش‌نامهٔ مشتری تا برنامهٔ پس‌انداز قابل ذخیره؛ با React، FastAPI و PostgreSQL و اجرا با Docker Compose."
+  ],
+  "hint": [
+   "Start with a made-up savings target and follow the questionnaire through to a saved plan. Do not enter financial details about a real client in a demo.",
+   "با هدف پس‌انداز ساختگی شروع کنید و از پرسش‌نامه تا ذخیرهٔ برنامه پیش بروید. در دمو اطلاعات مالی مشتری واقعی وارد نکنید."
+  ],
+  "site": "/planroom/",
+  "source": "https://github.com/mrzroot/planroom",
+  "fa": "پلن‌روم"
+ },
+ "printbridge": {
+  "name": "PrintBridge",
+  "kicker": [
+   "Local agent · fork",
+   "ایجنت محلی · فورک"
+  ],
+  "intro": [
+   "An external fork of AnouarSbia’s local PDF and label printer bridge. Original project credit is retained.",
+   "فورک ابزار چاپ محلی PDF و برچسب از AnouarSbia؛ اعتبار متعلق به پروژهٔ اصلی است."
+  ],
+  "hint": [
+   "Read the original project and choose a trusted local printer. This portfolio entry points to a fork and does not claim authorship.",
+   "مستندات پروژهٔ اصلی را ببینید و یک چاپگر محلی مطمئن انتخاب کنید. این مورد فورک است و به‌عنوان اثر شخصی معرفی نشده."
+  ],
+  "site": "https://github.com/mrzroot/printbridge",
+  "source": "https://github.com/AnouarSbia/printbridge"
+ },
+ "promptbisect": {
+  "name": "promptbisect",
+  "kicker": [
+   "Prompt regression bisector",
+   "جست‌وجوی دودویی خطای پرامپت"
+  ],
+  "intro": [
+   "Deterministic O(log N) binary-search regression finder and unified diff tool for AI system prompts and AGENTS.md revisions.",
+   "یافتن کامیت یا نسخهٔ دقیقِ پرامپت یا AGENTS.md که رفتار مدل را شکسته در O(log N) گام و بدون مصرف توکن."
+  ],
+  "hint": [
+   "Run `promptbisect run --git-file SYSTEM.md --must-include \"strict JSON\" --json` on a repository with prompt commits.",
+   "دستور `promptbisect run --git-file SYSTEM.md --must-include \"strict JSON\" --json` را روی تاریخچهٔ گیت اجرا کنید."
+  ],
+  "site": "/showcase/promptbisect/",
+  "source": "https://github.com/mrzroot/promptbisect",
+  "fa": "پرامپت‌بایسکت"
+ },
+ "ragxray": {
+  "name": "ragxray",
+  "kicker": [
+   "RAG chunk-boundary X-ray",
+   "پرتونگاری شکست چانک‌ها در RAG"
+  ],
+  "intro": [
+   "Zero-LLM chunk-boundary diagnostics, fracture detector, and BM25 vs character-trigram retrieval debugger for English and Persian RAG pipelines.",
+   "تشخیص شکستگی جدول‌ها، بلوک‌های کد و جملات فارسی/انگلیسی در چانک‌سازی RAG و دیباگ نقاط کور بازیابی BM25 در برابر تریگرام بدون نیاز به LLM."
+  ],
+  "hint": [
+   "Run `ragxray inspect README.md --chunk-size 500 --html xray.html` or test queries offline with `ragxray probe docs/ --query \"بازپرداخت\"`.",
+   "با `ragxray inspect README.md --chunk-size 500 --html xray.html` یا `ragxray probe docs/ --query \"بازپرداخت\"` شکست چانک‌ها و نقاط کور بازیابی را ببینید."
+  ],
+  "site": "/ragxray/",
+  "source": "https://github.com/mrzroot/ragxray",
+  "thumbnail": "/assets/thumbs/ragxray-preview.webp",
+  "fa": "رگ‌ایکس‌ری"
+ },
+ "routefall": {
+  "name": "routefall",
+  "kicker": [
+   "Resilient LLM failover router",
+   "روتر تاب‌آور LLM"
+  ],
+  "intro": [
+   "Sanction- and outage-resilient OpenAI-compatible LLM failover router with per-provider circuit breakers, TTL response cache, hard budget cap, and shadow evaluation.",
+   "روتر محلی سازگار با OpenAI، مقاوم در برابر قطعی و تحریم با مدارشکن، کش TTL، سقف بودجه قطعی (۴۲۹) و ارزیابی سایه‌ای (Shadow Eval)."
+  ],
+  "hint": [
+   "Start the local proxy with `routefall serve --port 4000` and test zero-dependency circuit breakers with `routefall bench`.",
+   "با `routefall serve --port 4000` پروکسی محلی را بالا بیاورید و با `routefall bench` مدارشکن و Failover را بسنجید."
+  ],
+  "site": "/showcase/routefall/",
+  "source": "https://github.com/mrzroot/routefall",
+  "fa": "روت‌فال"
+ },
+ "sabr": {
+  "name": "sabr",
+  "kicker": [
+   "Resumable downloads",
+   "دانلود قابل ادامه"
+  ],
+  "intro": [
+   "Resume supported downloads and development pulls after an unreliable connection drops, instead of always starting over.",
+   "بعد از قطعی ارتباط، دانلود و دریافت منابعِ پشتیبانی‌شده را ادامه دهید تا همیشه مجبور نباشید از اول شروع کنید."
+  ],
+  "hint": [
+   "Use a disposable download you are allowed to retrieve. Interrupt it once and see whether the supported download resumes.",
+   "با یک فایل آزمایشی که اجازهٔ دریافتش را دارید شروع کنید. یک‌بار قطع کنید و ادامهٔ دانلود را بررسی کنید."
+  ],
+  "site": "/sabr/",
+  "source": "https://github.com/mrzroot/sabr",
+  "fa": "صبر"
+ },
+ "shellparity": {
+  "name": "shellparity",
+  "kicker": [
+   "Agent shell parity",
+   "هم‌ترازی شل ایجنت"
+  ],
+  "intro": [
+   "Compare your interactive shell with the one a coding agent uses. Look for differences in PATH, tool versions and terminal behavior.",
+   "شل تعاملی خودتان را با شل ایجنت مقایسه کنید تا تفاوت مسیر ابزارها، نسخه‌ها یا رفتار ترمینال روشن شود."
+  ],
+  "hint": [
+   "Compare the two terminal contexts in the same checkout. Investigate the first tool whose path or version differs.",
+   "دو محیط ترمینال را در یک نسخهٔ محلی پروژه مقایسه کنید. از اولین ابزاری شروع کنید که مسیر یا نسخه‌اش فرق دارد."
+  ],
+  "site": "/shellparity/",
+  "source": "https://github.com/mrzroot/shellparity",
+  "fa": "هم‌ترازی شل"
+ },
+ "skilltrace": {
+  "name": "skilltrace",
+  "kicker": [
+   "Agent instructions & skills linter",
+   "تحلیل‌گر فایل‌های قواعد ایجنت"
+  ],
+  "intro": [
+   "Static linter, contradiction detector, permission/secret auditor, and token-budget profiler for CLAUDE.md, AGENTS.md, GEMINI.md, Cursor rules, and SKILL.md.",
+   "لینتر ایستا، کشف تعارض دستورات، ممیزی رمز و مجوزهای ناامن و پروفایل بودجه توکن برای فایل‌های راهنمای ایجنت."
+  ],
+  "hint": [
+   "Run `skilltrace scan . --max-tokens 6000 --strict --json` in any repo with agent instructions.",
+   "در هر مخزنی که `CLAUDE.md` یا `AGENTS.md` دارد دستور `skilltrace scan . --json` را اجرا کنید."
+  ],
+  "site": "/showcase/skilltrace/",
+  "source": "https://github.com/mrzroot/skilltrace",
+  "fa": "اسکیل‌تریس"
+ },
+ "slopguard": {
+  "name": "slopguard",
+  "kicker": [
+   "Anti-slopsquatting guard",
+   "نگهبان ضد Slopsquatting"
+  ],
+  "intro": [
+   "Offline-first AST and diff scanner that catches slopsquatted package names, hallucinated Python/JS APIs, and invalid CLI flags before commit.",
+   "اسکنر آفلاین بر پایه AST برای کشف نام پکیج‌های جعلی (Slopsquatting)، متدهای خیالی و فلگ‌های اشتباه CLI پیش از کامیت."
+  ],
+  "hint": [
+   "Run `slopguard scan src/ --json` or `slopguard scan --staged --strict` in pre-commit.",
+   "دستور `slopguard scan src/ --json` یا `slopguard scan --staged --strict` را پیش از کامیت اجرا کنید."
+  ],
+  "site": "/showcase/slopguard/",
+  "source": "https://github.com/mrzroot/slopguard",
+  "fa": "اسلاپ‌گارد"
+ },
+ "tokenxray": {
+  "name": "tokenxray",
+  "kicker": [
+   "Context-window profiler",
+   "پروفایلر پنجره کانتکست"
+  ],
+  "intro": [
+   "Profile Claude Code, Codex, and Gemini CLI transcripts offline to spot duplicate file reads, retry loops, bloated outputs, and context rot.",
+   "فایل‌های لاگ Claude Code، Codex و Gemini CLI را آفلاین تحلیل کنید؛ خواندن تکراری فایل‌ها، حلقه‌های خطا و نقطه شروع Context Rot را پیدا کنید."
+  ],
+  "hint": [
+   "Run `tokenxray analyze session.jsonl --window 200000 --html report.html` and `tokenxray compact-rules session.jsonl`.",
+   "دستور `tokenxray analyze session.jsonl --window 200000 --html report.html` و `tokenxray compact-rules` را اجرا کنید."
+  ],
+  "site": "/showcase/tokenxray/",
+  "source": "https://github.com/mrzroot/tokenxray",
+  "fa": "توکن‌اکس‌ری"
+ },
+ "universal-video-downloader": {
+  "name": "Universal Video Downloader",
+  "kicker": [
+   "Browser extension",
+   "افزونهٔ مرورگر"
+  ],
+  "intro": [
+   "A Chromium extension for reviewing supported media loaded by the page. Direct files and streaming playlists are handled differently.",
+   "افزونهٔ Chromium برای دیدن رسانهٔ پشتیبانی‌شده‌ای که صفحه بارگیری کرده؛ فایل مستقیم با فهرست پخش استریم فرق دارد."
+  ],
+  "hint": [
+   "Try your own short test video to see the difference between a direct file and a streaming playlist.",
+   "با یک ویدئوی کوتاه متعلق به خودتان، تفاوت فایل مستقیم و فهرست پخش استریم را ببینید."
+  ],
+  "site": "/universal-video-downloader/",
+  "source": "https://github.com/mrzroot/universal-video-downloader"
+ },
+ "vazhgun": {
+  "name": "vazhgun",
+  "kicker": [
+   "Persian thesis · bidi audit",
+   "پایان‌نامهٔ فارسی · ممیزی جهت متن"
+  ],
+  "intro": [
+   "Open a Persian Word thesis and find numbers, minus signs or table directions that render differently from what was typed.",
+   "در پایان‌نامهٔ ورد پیدا کنید کدام شماره، علامت منفی یا جهت جدول با چیزی که تایپ کرده‌اید متفاوت نمایش داده می‌شود."
+  ],
+  "hint": [
+   "Begin with the sample document. Compare one flagged caption in the original and in the corrected copy in Word.",
+   "با سند نمونه شروع کنید. یکی از کپشن‌های علامت‌خورده را در نسخهٔ اصلی و کپی اصلاح‌شده در ورد مقایسه کنید."
+  ],
+  "site": "/vazhgun/",
+  "source": "https://github.com/mrzroot/vazhgun",
+  "fa": "واژگون"
+ },
+ "website-portfolio-demos": {
+  "name": "Portfolio Lab",
+  "kicker": [
+   "Portfolio demos",
+   "دموی نمونه‌کار"
+  ],
+  "intro": [
+   "A separate terminal-themed portfolio lab. The review branch adds browser-only retrieval, CSV profiling and JSON mapping demos.",
+   "آزمایشگاه جداگانه با ظاهر ترمینال؛ شاخهٔ بازبینی سه دموی مرورگریِ جست‌وجوی متن، بررسی CSV و نگاشت JSON دارد."
+  ],
+  "hint": [
+   "Open the terminal-style portfolio. For the browser-only labs, follow the source link to find the separately reviewed demos.",
+   "نمونه‌کارِ ترمینالی را باز کنید. برای آزمایش‌های مرورگری، از پیوند مخزن به دموهای جداگانهٔ بازبینی‌شده بروید."
+  ],
+  "site": "/website-portfolio-demos/",
+  "source": "https://github.com/mrzroot/website-portfolio-demos/tree/review/project-refresh-20261125",
+  "fa": "آزمایشگاه نمونه‌کار"
+ },
+ "whycached": {
+  "name": "whycached",
+  "kicker": [
+   "Cache diagnosis",
+   "تشخیص کش"
+  ],
+  "intro": [
+   "For a deployed URL, distinguish CDN, browser, service worker and asset naming as possible sources of stale content.",
+   "وقتی نشانیِ منتشرشده هنوز نسخهٔ قدیمی را نشان می‌دهد، شواهد مربوط به CDN، مرورگر، سرویس‌ورکر و نام فایل را جدا بررسی کنید."
+  ],
+  "hint": [
+   "Use a URL you maintain and compare the report with the network response your browser actually receives.",
+   "نشانی‌ای را که خودتان نگهداری می‌کنید بررسی کنید و گزارش را با پاسخی که مرورگر واقعاً می‌گیرد مقایسه کنید."
+  ],
+  "site": "/whycached/",
+  "source": "https://github.com/mrzroot/whycached",
+  "fa": "چرا کش شده"
+ },
+ "whyenv": {
+  "name": "whyenv",
+  "kicker": [
+   "Environment variables",
+   "متغیرهای محیطی"
+  ],
+  "intro": [
+   "See which configuration source supplies an environment variable in Vite, Next.js, dotenv or Compose before changing another file.",
+   "پیش از ویرایش یک فایل دیگر، مشخص کنید Vite، Next.js، dotenv یا Compose مقدار متغیر محیطی را از کجا می‌خواند."
+  ],
+  "hint": [
+   "In a scratch project, set the same harmless variable in two supported sources and see which value wins. Never paste real secret values into a report.",
+   "در پروژهٔ آزمایشی یک متغیر بی‌خطر را در دو منبع پشتیبانی‌شده بگذارید و ببینید کدام برنده است. مقدار محرمانه را در گزارش منتشر نکنید."
+  ],
+  "site": "/whyenv/",
+  "source": "https://github.com/mrzroot/whyenv",
+  "fa": "چرا این مقدار"
+ },
+ "whystale": {
+  "name": "whystale",
+  "kicker": [
+   "Stale-state detection",
+   "تشخیص وضعیت کهنه"
+  ],
+  "intro": [
+   "Find a process or artifact that predates a configuration, source or lockfile change, before restarting everything.",
+   "پیش از اینکه همه‌چیز را دوباره راه بیندازید، ببینید کدام فرایند، بیلد یا نصب از تغییر تنظیمات، کد یا فایل قفل قدیمی‌تر است."
+  ],
+  "hint": [
+   "Use a scratch app, start it and edit its configuration. Read the time and path evidence before deciding what to restart.",
+   "یک برنامهٔ آزمایشی اجرا کنید و تنظیماتش را تغییر دهید. قبل از راه‌اندازی دوباره، زمان و مسیرهای گزارش را بخوانید."
+  ],
+  "site": "/whystale/",
+  "source": "https://github.com/mrzroot/whystale",
+  "fa": "چرا کهنه است"
+ },
+ "whystuck": {
+  "name": "whystuck",
+  "kicker": [
+   "Hung-command diagnosis",
+   "تشخیص دستور گیرکرده"
+  ],
+  "intro": [
+   "Run a command with an idle watchdog. The report distinguishes a prompt, pager or editor from a process that is still working.",
+   "دستور را با ناظر بی‌حرکتی اجرا کنید. گزارش فرقِ انتظار برای ورودی، pager یا ویرایشگر را با فرایندِ هنوز فعال نشان می‌دهد."
+  ],
+  "hint": [
+   "Use a harmless local command that waits for input and compare its report with an intentionally busy command.",
+   "یک دستور محلیِ بی‌خطر که منتظر ورودی می‌ماند امتحان کنید و گزارشش را با یک دستورِ عمداً پرکار مقایسه کنید."
+  ],
+  "site": "/whystuck/",
+  "source": "https://github.com/mrzroot/whystuck",
+  "fa": "چرا گیر کرد"
+ },
+ "rtlguard": {
+  "name": "RTLGuard",
+  "kicker": [
+   "Persian RTL visual QA engine",
+   "تضمین کیفیت چیدمان راست‌به‌چپ"
+  ],
+  "intro": [
+   "Browser-measured Persian RTL layout, bidi, shaping and CSS logical property regression engine with Playwright checks and autofix rules.",
+   "موتور تست رگرسیون چیدمان راست‌به‌چپ، خطای Bidi و ویژگی‌های منطقی CSS در مرورگر با Playwright و اصلاح خودکار."
+  ],
+  "hint": [
+   "Check the same viewport in RTL",
+   "همان اندازهٔ صفحه را در حالت راست‌به‌چپ بررسی کن"
+  ],
+  "site": "https://mrzroot.github.io/rtlguard/",
+  "source": "https://github.com/mrzroot/rtlguard",
+  "thumbnail": "/assets/thumbs/rtlguard-preview.webp",
+  "fa": "آرتی‌ال‌گارد"
+ },
+ "dadesaz": {
+  "name": "DadeSaz",
+  "kicker": [
+   "Persian synthetic data factory",
+   "کارخانه داده مصنوعی فارسی"
+  ],
+  "intro": [
+   "Deterministic, relational Persian synthetic data generator with valid National IDs, Sheba IBANs, Jalali timestamps, FastAPI server & SQLite/JSONL export.",
+   "مولد قطعی و رابطه‌ای داده مصنوعی فارسی با کد ملی، شبا و تاریخ شمسی معتبر، سرویس FastAPI و خروجی SQLite/JSONL."
+  ],
+  "hint": [
+   "Fix the seed and compare exports",
+   "بذر را ثابت کن و خروجی‌ها را مقایسه کن"
+  ],
+  "site": "https://mrzroot.github.io/dadesaz/",
+  "source": "https://github.com/mrzroot/dadesaz",
+  "thumbnail": "/assets/thumbs/dadesaz-preview.webp",
+  "fa": "داده‌ساز"
+ },
+ "hamcache": {
+  "name": "HamCache",
+  "kicker": [
+   "Local-first package cache proxy",
+   "کش و بانکر محلی بسته‌ها"
+  ],
+  "intro": [
+   "Single-binary air-gapped caching proxy for npm, PyPI, Go & Docker V2 with SHA-256 content-addressed storage and portable .hcb sneakernet bundles.",
+   "پروکسی کش محلی تک‌فایلی برای npm، PyPI، Go و Docker V2 با ذخیره‌سازی SHA-256 و بسته‌های انتقال آفلاین .hcb."
+  ],
+  "hint": [
+   "Try the previously cached version",
+   "نسخهٔ ذخیره‌شده را امتحان کن"
+  ],
+  "site": "https://mrzroot.github.io/hamcache/",
+  "source": "https://github.com/mrzroot/hamcache",
+  "thumbnail": "/assets/thumbs/hamcache-preview.webp",
+  "fa": "هم‌کش"
+ },
+ "faktoryar": {
+  "name": "FaktorYar",
+  "kicker": [
+   "Offline business & invoice ledger",
+   "حسابداری و فاکتور آفلاین"
+  ],
+  "intro": [
+   "Persian-first offline business, inventory, printable Jalali invoice, expense & P&L ledger with Rial/Toman support and IndexedDB backup.",
+   "مجموعه آفلاین مدیریت کالا، مشتری، صدور فاکتور چاپی با تاریخ شمسی، ریال/تومان و گزارش سود و زیان در IndexedDB."
+  ],
+  "hint": [
+   "Check the unit and preview",
+   "واحد و پیش‌نمایش را بررسی کن"
+  ],
+  "site": "https://mrzroot.github.io/faktoryar/",
+  "source": "https://github.com/mrzroot/faktoryar",
+  "thumbnail": "/assets/thumbs/faktoryar-preview.webp",
+  "fa": "فاکتوریار"
+ },
+ "madarekban": {
+  "name": "MadarekBan",
+  "kicker": [
+   "Encrypted expiry & document vault",
+   "گاوصندوق اسناد و سررسیدها"
+  ],
+  "intro": [
+   "Offline vault for Iranian vehicle policies, IDs, warranties & contracts with Jalali expiry radar, RFC 5545 .ics export & AES-GCM backups.",
+   "مدیریت آفلاین بیمه‌نامه، خودرو، گارانتی و قرارداد با تقویم شمسی، خروجی تقویم .ics و پشتیبان رمزنگاری‌شده AES-GCM."
+  ],
+  "hint": [
+   "Export a generic renewal reminder",
+   "یادآور تمدید بدون جزئیات صادر کن"
+  ],
+  "site": "https://mrzroot.github.io/madarekban/",
+  "source": "https://github.com/mrzroot/madarekban",
+  "thumbnail": "/assets/thumbs/madarekban-preview.webp",
+  "fa": "مدارک‌بان"
+ },
+ "datapak": {
+  "name": "DataPak",
+  "kicker": [
+   "In-browser CSV/JSON & PII lab",
+   "آزمایشگاه پاک‌سازی و سانسور داده"
+  ],
+  "intro": [
+   "Client-side CSV/JSON cleaner, Persian text normalizer, algorithmic Iranian PII redactor (National ID, Sheba, cards), diff & profiler.",
+   "پاک‌سازی CSV/JSON، استانداردسازی متن فارسی، سانسور کدملی، شبا و کارت بانکی، مقایسه فایل و نمودار کاملاً داخل مرورگر."
+  ],
+  "hint": [
+   "Inspect the changed rows before export",
+   "قبل از خروجی ردیف‌های تغییرکرده را بررسی کن"
+  ],
+  "site": "https://mrzroot.github.io/datapak/",
+  "source": "https://github.com/mrzroot/datapak",
+  "thumbnail": "/assets/thumbs/datapak-preview.webp",
+  "fa": "دیتاپاک"
+ }
+}

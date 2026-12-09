@@ -16,7 +16,7 @@
   <a href="https://mrzroot.github.io/">
     <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/pill-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/pill-portfolio-light.svg"><img alt="Portfolio" src="./assets/gen/pill-portfolio-light.svg"></picture>
   </a>
-  <a href="https://mrzroot.github.io/?lang=fa">
+  <a href="https://mrzroot.github.io/fa/">
     <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/pill-fa-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/pill-fa-light.svg"><img alt="نسخه فارسی" src="./assets/gen/pill-fa-light.svg"></picture>
   </a>
   <a href="https://mrzroot.github.io/resume/">
@@ -25,7 +25,7 @@
   <a href="https://t.me/mrzroot">
     <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/pill-telegram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/pill-telegram-light.svg"><img alt="Telegram" src="./assets/gen/pill-telegram-light.svg"></picture>
   </a>
-  <a href="https://linkedin.com/in/mrzroot">
+  <a href="https://www.linkedin.com/in/mrzroot">
     <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gen/pill-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gen/pill-linkedin-light.svg"><img alt="LinkedIn" src="./assets/gen/pill-linkedin-light.svg"></picture>
   </a>
 </p>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title desc">
+<title id="title">Mohammadreza Zare · @mrzroot</title>
+<desc id="desc">Software engineer in Mashhad, Iran. A twelvefold Persian sun drawn on a polar grid.</desc>
+<defs>
+  <radialGradient id="sky" cx="80%" cy="45%" r="76%">
+    <stop stop-color="#67321d"/><stop offset=".42" stop-color="#321d18"/><stop offset="1" stop-color="#151213"/>
+  </radialGradient>
+  <linearGradient id="dusk"><stop stop-color="#e8793a" stop-opacity=".48"/><stop offset=".37" stop-color="#cc6631" stop-opacity=".12"/><stop offset="1" stop-color="#ffc365" stop-opacity=".56"/></linearGradient>
+  <clipPath id="frame"><rect width="1080" height="300" rx="18"/></clipPath>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#fbcd88" stroke-width=".8" opacity=".115" fill="none"/></pattern>
+  <path id="spark" d="M0-7Q.8-.8 7 0Q.8.8 0 7Q-.8.8-7 0Q-.8-.8 0-7" fill="#ffdd98"/>
+  <g id="petal">
+    <path fill="#8c3921" stroke="#ffc36a" stroke-width="1.4" d="M-16.05 -59.89 -24.59 -91.76 0 -125 24.59 -91.76 16.05 -59.89 0 -81Z"/>
+    <path fill="#f88338" stroke="none" stroke-width="1" d="M0 -82 -18.51 -95.22 0 -118 18.51 -95.22Z"/>
+    <path fill="#d85421" stroke="none" stroke-width="1" d="M0 -82 0 -118 18.51 -95.22Z"/>
+    <path fill="#ffce74" stroke="none" stroke-width="1" d="M-8.45 -96.63 0 -107 8.45 -96.63 0 -89Z"/>
+    <path fill="#ffce74" stroke="#ffce74" stroke-width="0.85" d="M16.31 -60.85 24.59 -91.76 14.23 -108.07 25.88 -96.59 41.71 -100.7 24.59 -91.76Z"/>
+    <path fill="#f8b94f" stroke="#ffde95" stroke-width="1.4" d="M0 -32 -16.05 -59.89 0 -81 16.05 -59.89Z"/>
+    <path fill="#eb742b" stroke="none" stroke-width="1" d="M0 -32 16.05 -59.89 0 -81Z"/>
+    <path fill="#7e301b" stroke="none" stroke-width="1" d="M0 -44 -8.49 -60.41 0 -71 8.49 -60.41Z"/>
+    <path fill="#ffcd74" stroke="none" stroke-width="1" d="M0 -52 -4.19 -59.85 0 -65 4.19 -59.85Z"/>
+    <path d="M0-126V-151M0-162V-196" stroke="#ffc362" stroke-width="1" opacity=".66"/>
+    <circle cy="-144" r="3.2" fill="#ffbc64"/>
+    <g transform="rotate(15)"><path d="M0-103V-136" stroke="#ffd389" opacity=".6"/><use xlink:href="#spark" y="-116"/></g>
+  </g>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="100%" height="100%" fill="url(#sky)"/>
+  <rect width="100%" height="100%" fill="url(#grid)"/>
+  <g fill="#ffdb98"><circle cx="981.7" cy="124.6" r="0.85" opacity="0.21"/><circle cx="839.3" cy="257.8" r="0.85" opacity="0.42"/><circle cx="525.8" cy="262.3" r="1.45" opacity="0.82"/><circle cx="710.6" cy="286.3" r="0.85" opacity="0.28"/><circle cx="959" cy="45.4" r="1.45" opacity="0.29"/><circle cx="836.5" cy="85.6" r="0.85" opacity="0.23"/><circle cx="173.1" cy="12.7" r="1.45" opacity="0.67"/><circle cx="826.9" cy="287.8" r="0.85" opacity="0.55"/><circle cx="993.9" cy="179.8" r="1.45" opacity="0.26"/><circle cx="652.6" cy="270" r="0.85" opacity="0.65"/><circle cx="479.8" cy="270.5" r="1.45" opacity="0.69"/><circle cx="559.6" cy="274.4" r="0.85" opacity="0.39"/><circle cx="841.5" cy="291.4" r="0.85" opacity="0.50"/><circle cx="208.1" cy="293" r="0.85" opacity="0.34"/><circle cx="101.1" cy="21.2" r="0.85" opacity="0.47"/><circle cx="930.9" cy="31.2" r="0.85" opacity="0.28"/><circle cx="1059.9" cy="130.4" r="0.85" opacity="0.25"/><circle cx="190.7" cy="254.1" r="0.85" opacity="0.40"/><circle cx="938" cy="62.3" r="1.45" opacity="0.77"/><circle cx="657" cy="273.8" r="0.85" opacity="0.72"/><circle cx="840.8" cy="196.3" r="0.85" opacity="0.29"/><circle cx="726" cy="146.7" r="0.85" opacity="0.42"/><circle cx="404.6" cy="24.8" r="0.85" opacity="0.79"/><circle cx="623.1" cy="29.5" r="0.85" opacity="0.39"/><circle cx="908.8" cy="1.8" r="0.85" opacity="0.82"/><circle cx="798.9" cy="66" r="0.85" opacity="0.70"/><circle cx="801.3" cy="193" r="0.85" opacity="0.62"/><circle cx="89.5" cy="289" r="1.45" opacity="0.83"/><circle cx="952" cy="242.9" r="0.85" opacity="0.64"/><circle cx="624.5" cy="8.9" r="0.85" opacity="0.49"/><circle cx="847.4" cy="18.6" r="1.45" opacity="0.21"/><circle cx="816.6" cy="245.1" r="1.45" opacity="0.30"/><circle cx="541.4" cy="263" r="0.85" opacity="0.79"/></g>
+  <g fill="none" stroke="url(#dusk)" stroke-width=".9"><path d="M0 292 Q172.8 314 388.8 311 T691.2 289 S972 299 1080 230"/><path d="M0 289 Q172.8 311 388.8 308 T691.2 287.3 S972 296.85 1080 229.4"/><path d="M0 286 Q172.8 308 388.8 305 T691.2 285.6 S972 294.7 1080 228.8"/><path d="M0 283 Q172.8 305 388.8 302 T691.2 283.9 S972 292.55 1080 228.2"/><path d="M0 280 Q172.8 302 388.8 299 T691.2 282.2 S972 290.4 1080 227.6"/><path d="M0 277 Q172.8 299 388.8 296 T691.2 280.5 S972 288.25 1080 227"/><path d="M0 274 Q172.8 296 388.8 293 T691.2 278.8 S972 286.1 1080 226.4"/><path d="M0 271 Q172.8 293 388.8 290 T691.2 277.1 S972 283.95 1080 225.8"/><path d="M0 268 Q172.8 290 388.8 287 T691.2 275.4 S972 281.8 1080 225.2"/><path d="M0 265 Q172.8 287 388.8 284 T691.2 273.7 S972 279.65 1080 224.6"/><path d="M0 262 Q172.8 284 388.8 281 T691.2 272 S972 277.5 1080 224"/><path d="M0 259 Q172.8 281 388.8 278 T691.2 270.3 S972 275.35 1080 223.4"/><path d="M0 256 Q172.8 278 388.8 275 T691.2 268.6 S972 273.2 1080 222.8"/><path d="M0 253 Q172.8 275 388.8 272 T691.2 266.9 S972 271.05 1080 222.2"/><path d="M0 250 Q172.8 272 388.8 269 T691.2 265.2 S972 268.9 1080 221.6"/><path d="M0 247 Q172.8 269 388.8 266 T691.2 263.5 S972 266.75 1080 221"/><path d="M0 244 Q172.8 266 388.8 263 T691.2 261.8 S972 264.6 1080 220.4"/></g>
+  <g transform="translate(873 147) scale(1)">
+    <g fill="none" stroke="#ffc369">
+      <circle r="214" opacity=".28"/><circle r="177" stroke-dasharray="2 7.27" opacity=".54"/>
+      <circle r="144" opacity=".54"/><circle r="134" stroke-width="4" stroke-dasharray="1 6.016" opacity=".8"/>
+      <circle r="126" opacity=".44"/>
+      <path d="M-183 0H239 M-175-175L175 175 M-175 175L175-175" opacity=".29"/>
+    </g>
+    <use xlink:href="#petal" transform="rotate(0)"/><use xlink:href="#petal" transform="rotate(30)"/><use xlink:href="#petal" transform="rotate(60)"/><use xlink:href="#petal" transform="rotate(90)"/><use xlink:href="#petal" transform="rotate(120)"/><use xlink:href="#petal" transform="rotate(150)"/><use xlink:href="#petal" transform="rotate(180)"/><use xlink:href="#petal" transform="rotate(210)"/><use xlink:href="#petal" transform="rotate(240)"/><use xlink:href="#petal" transform="rotate(270)"/><use xlink:href="#petal" transform="rotate(300)"/><use xlink:href="#petal" transform="rotate(330)"/>
+    <path d="M0 -63 8.54 -31.88 31.5 -54.56 23.33 -23.33 54.56 -31.5 31.88 -8.54 63 0 31.88 8.54 54.56 31.5 23.33 23.33 31.5 54.56 8.54 31.88 0 63 -8.54 31.88 -31.5 54.56 -23.33 23.33 -54.56 31.5 -31.88 8.54 -63 0 -31.88 -8.54 -54.56 -31.5 -23.33 -23.33 -31.5 -54.56 -8.54 -31.88 Z" fill="#502219" stroke="#ffe19b" stroke-width="1.7" transform="rotate(15)"/>
+    <path d="M0 -49 6.99 -26.08 24.5 -42.44 19.09 -19.09 42.44 -24.5 26.08 -6.99 49 0 26.08 6.99 42.44 24.5 19.09 19.09 24.5 42.44 6.99 26.08 0 49 -6.99 26.08 -24.5 42.44 -19.09 19.09 -42.44 24.5 -26.08 6.99 -49 0 -26.08 -6.99 -42.44 -24.5 -19.09 -19.09 -24.5 -42.44 -6.99 -26.08 Z" fill="#ffad40" transform="rotate(15)"/>
+    <path d="M0 -32 4.92 -18.35 16 -27.71 13.44 -13.44 27.71 -16 18.35 -4.92 32 0 18.35 4.92 27.71 16 13.44 13.44 16 27.71 4.92 18.35 0 32 -4.92 18.35 -16 27.71 -13.44 13.44 -27.71 16 -18.35 4.92 -32 0 -18.35 -4.92 -27.71 -16 -13.44 -13.44 -16 -27.71 -4.92 -18.35 Z" fill="#fff1ba"/>
+    <circle r="10" fill="#f27725"/>
+    <use xlink:href="#spark" x="-177"/><use xlink:href="#spark" x="177"/>
+    <circle cx="-185.33" cy="-107" r="3" fill="#ffac59"/>
+  </g>
+  <g transform="translate(58 80)">
+    <path d="M0-13L11-4 0 5M17 5H31" fill="none" stroke="#ffad52" stroke-width="4" stroke-linejoin="round"/>
+    <text x="46" y="3" fill="#ffbd71" font-family="Consolas,monospace" font-size="22" letter-spacing="2">mrzroot</text>
+    <text x="-3" y="81" fill="#fff2d9" font-family="Georgia,'Times New Roman',serif" font-size="62" letter-spacing="-1.5">Mohammadreza <tspan font-style="italic" fill="#ffd18b">Zare</tspan></text>
+    <text x="0" y="136" fill="#eddcca" font-family="'Segoe UI',Arial,sans-serif" font-size="25">Software Engineer<tspan dx="12" fill="#ffac56">·</tspan><tspan dx="12">Mashhad, Iran</tspan></text>
+  </g>
+</g>
+</svg>

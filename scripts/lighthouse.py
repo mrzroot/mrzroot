@@ -1,8 +1,124 @@
 """Photo-based coastal cover. All media is embedded for GitHub's image proxy."""
 import base64
 import math
+from datetime import datetime, timezone
 import random
 from pathlib import Path
+
+
+def life_styles():
+    return """
+@keyframes patrol{
+ 0%,5%,77%,100%{opacity:0;transform:translate(1217px,666px)}
+ 6%{opacity:1;transform:translate(1217px,666px)}
+ 18%{transform:translate(1098px,655px)}
+ 29%,49%{transform:translate(989px,652px);opacity:1}
+ 60%{transform:translate(1098px,655px)}
+ 72%,76%{opacity:1;transform:translate(1217px,666px)}}
+@keyframes walk{0%,5%,29%,49%,72%,100%{opacity:0}6%,28%,50%,71%{opacity:1}}
+@keyframes stand{0%,5%,29%,49%,72%,100%{opacity:1}6%,28%,50%,71%{opacity:0}}
+@keyframes face{0%,44%{transform:scaleX(1)}46%,100%{transform:scaleX(-1)}}
+@keyframes stride{from{transform:rotate(-27deg)}to{transform:rotate(27deg)}}
+@keyframes bend{0%,44%,100%{transform:rotate(0)}72%{transform:rotate(-35deg)}}
+@keyframes bob{50%{transform:translateY(-1px)}}
+@keyframes door{0%,3%,9%,69%,78%,100%{opacity:0}4%,7%,71%,76%{opacity:.86}}
+.patrol{animation:patrol 34s linear infinite}
+.walk{animation:walk 34s linear infinite}
+.stand{animation:stand 34s linear infinite}
+.facing{animation:face 34s linear infinite}
+.door{animation:door 34s linear infinite}
+.leg,.arm{animation:stride .52s ease-in-out infinite alternate}
+.knee{animation:bend 1.04s infinite}
+.reverse{animation-delay:-.52s}
+.step{animation:bob .52s infinite}
+@keyframes orbit{from{transform:translate(-32px,43px)}50%{transform:translate(50px,-49px)}to{transform:translate(134px,8px)}}
+.orbit{animation:orbit 220s linear infinite alternate}
+@keyframes swell{0%,100%{opacity:0}10%,83%{opacity:.36}45%{opacity:.93}}
+@keyframes breaker{0%{opacity:0;transform:translate(-44px,25px)}45%{opacity:.7}78%{opacity:.84;transform:translate(10px,0)}100%{opacity:0;transform:translate(23px,5px)}}
+@keyframes spray{0%,61%,100%{opacity:0;transform:translate(0,0)}66%{opacity:.9}76%{opacity:.73;transform:translate(var(--x),var(--y))}93%{opacity:0;transform:translate(var(--end),7px)}}
+@keyframes spindrift{0%,58%,100%{opacity:0;transform:scale(.1)}72%{opacity:.65;transform:scale(1)}92%{opacity:0;transform:translate(28px,8px) scale(1.5,.45)}}
+@keyframes fogbank{to{transform:translate(122px,-9px);opacity:.22}}
+@keyframes fall{to{transform:translate(-98px,530px)}}
+@keyframes tide{0%,65%,100%{opacity:.16}19%,38%{opacity:.96}}
+.mist{animation:fogbank 23s ease-in-out infinite alternate}
+.snow{animation:fall 13s linear infinite}
+.squall{animation:tide 39s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){
+ .coastal *{animation:none!important}.patrol,.door,.squall,.foam{display:none}
+ .coastal .lens,.coastal .surf{opacity:.24}.coastal .ray{opacity:.5}
+}
+"""
+
+
+def keeper():
+    # Articulated gait follows the grade from the cottage to the fence.
+    legs = ''
+    for offset in ('', ' reverse'):
+        legs += f'''<g class="leg{offset}"><path d="M0 0V7"/>
+<g transform="translate(0 7)"><path class="knee{offset}" d="M0 0V7H-2"/></g></g>'''
+    return f'''<g class="door"><path fill="#ffd796" d="M1208 636h11v28h-11z"/>
+<path fill="#ffcf75" opacity=".42" d="M1208 663h12l-36 6h-16z"/></g>
+<g class="patrol"><g class="facing">
+<ellipse rx="13" ry="2.2" opacity=".55"/>
+<g transform="translate(0 -15)" fill="none" stroke="#101725" stroke-width="3.6" stroke-linecap="round">
+<g class="stand"><path d="M-1 0l-2 14h-2M1 0l2 14h-1"/></g>
+<g class="walk">{legs}</g></g>
+<g class="step">
+<circle cx="-.8" cy="-29" r="3.5" fill="#ba8362"/>
+<path fill="#18212c" d="M-5 -30q1-6 7-2l1 5-3-2v-1z"/>
+<path fill="#ce791c" stroke="#422817" d="M-3 -27q5-2 7 2l1 13h-10z"/>
+<path stroke="#ffda85" d="M-4 -18h8"/>
+<g transform="translate(0 -24)" stroke-width="3" stroke-linecap="round" fill="none">
+<path class="arm" stroke="#673812" d="M0 0l1 5-2 5"/>
+<g transform="translate(-1 10)"><circle r="9" fill="url(#keeperLight)"/><rect x="-1.6" width="3.2" height="4" fill="#fff1b5"/></g></g></g></g></g>'''
+
+
+def breakers():
+    rng = random.Random(24)
+    layers = []
+    for i, (x, y, period) in enumerate(((550,790,5.7),(879,801,7.3),(1117,818,8.9),(632,795,6.6))):
+        parts = []
+        for j in range(3):
+            foam = []
+            for k in range(38):
+                u = rng.randrange(-132, 47)
+                v = rng.uniform(-3,3) + math.sin(u/19)*3 + u*u*.00055
+                foam.append(f'M{u} {v:.1f}q4 -2 {rng.randrange(4,19)} 0l-6 1z')
+            parts.append(f'<path opacity="{.3+j*.16:.2f}" d="{"".join(foam)}" style="animation:breaker {period}s linear {-j*.19}s infinite"/>')
+        for j in range(7):
+            dx, dy = rng.randint(-34,19), -rng.randint(15,84 if i==0 else 62)
+            drops = ''.join(f'M{rng.randint(-19,18)} {rng.randint(-13,12)}l1 -2 1 2z' for _ in range(16))
+            parts.append(f'<path d="{drops}" style="--x:{dx}px;--y:{dy}px;--end:{dx*2}px;animation:spray {period}s ease-in-out {-j*.048}s infinite"/>')
+        parts.append(f'<ellipse cy="-22" rx="46" ry="27" fill="url(#sprayMist)" style="animation:spindrift {period}s ease-out infinite"/>')
+        layers.append(f'<g transform="translate({x} {y})" class="foam" fill="#effaff">{"".join(parts)}</g>')
+    return '<g class="squall">' + ''.join(layers) + '</g>'
+
+
+def atmosphere(dark, month):
+    season = (month % 12) // 3
+    tint = ['#97caff','#8cc6b3','#ffc066','#e98147'][season]
+    rng = random.Random(73)
+    snow = []
+    for j in range(3):
+        flakes = ''.join(f'M{rng.randrange(1550)} {rng.randrange(-530,990)}l1 -1 1 2 -2 1z' for _ in range(105))
+        snow.append(f'<path class="snow" opacity="{.32+.16*j}" fill="#fff" style="animation-duration:{16-3*j}s" d="{flakes}"/>')
+    moon = ''
+    if dark:
+        moon = """<defs><clipPath id="disc"><circle cx="601" cy="198" r="44.6"/></clipPath>
+<radialGradient id="skyPatch"><stop offset=".6" stop-color="#13263e"/><stop offset="1" stop-opacity="0" stop-color="#14273f"/></radialGradient></defs>
+<circle cx="601" cy="198" r="92" fill="url(#skyPatch)"/>
+<g class="moon"><g class="orbit"><use href="#shore" clip-path="url(#disc)"/></g></g>"""
+    return f'''<defs>
+<radialGradient id="keeperLight"><stop stop-color="#fffcca"/><stop offset="1" stop-color="#ffb62f" stop-opacity="0"/></radialGradient>
+<radialGradient id="sprayMist"><stop stop-color="#fff"/><stop offset="1" stop-color="#dbedff" stop-opacity="0"/></radialGradient>
+<radialGradient id="sunset"><stop stop-color="#ffb257"/><stop offset=".46" stop-color="#ff7d44" stop-opacity=".64"/><stop offset="1" stop-color="#f45b52" stop-opacity="0"/></radialGradient>
+</defs>{moon}
+<rect class="season" width="1536" height="1024" fill="{tint}" opacity=".065"/>
+<ellipse class="mist" cx="541" cy="654" rx="415" ry="38" fill="url(#sprayMist)" opacity=".04"/>
+<g class="twilight" opacity="0"><rect width="1536" height="1024" fill="#48203e" opacity=".42"/><ellipse cx="344" cy="610" rx="783" ry="435" fill="url(#sunset)"/></g>
+{keeper()}{breakers()}
+<g class="winter" opacity="{.67 if season==0 else 0}">{''.join(snow)}</g>'''
+
 
 
 def motion():
@@ -12,7 +128,7 @@ def motion():
         depth = math.sin(angle)
         length = math.cos(angle) / (1 - .16 * depth)
         frames.append(f'{i*100/64:.3f}%{{transform:scaleX({length:.4f});opacity:{.65+.30*depth:.3f}}}')
-    return '@keyframes sweep{' + ''.join(frames) + '}' + """
+    return life_styles() + '@keyframes sweep{' + ''.join(frames) + '}' + """
 .ray{animation:sweep 10s linear infinite}
 .lens{animation:focus 10s linear infinite}
 @keyframes focus{0%,19%,31%,100%{opacity:.17}22%,28%{opacity:.35}25%{opacity:.94}75%{opacity:.06}}
@@ -25,7 +141,8 @@ def motion():
 def plate(dark, path):
     data = base64.b64encode(path.read_bytes()).decode()
     rng = random.Random(132)
-    parts = [f'<image width="1536" height="1024" href="data:image/webp;base64,{data}"/>']
+    parts = [f'<image id="shore" width="1536" height="1024" href="data:image/webp;base64,{data}"/>']
+    parts.append(atmosphere(dark, datetime.now(timezone.utc).month))
     if dark:
         parts.append("""<defs>
 <linearGradient id="cone"><stop stop-color="#fff6c9" stop-opacity=".76"/><stop offset=".32" stop-color="#ffdc9a" stop-opacity=".32"/><stop offset="1" stop-color="#ffe3b8" stop-opacity="0"/></linearGradient>
@@ -43,7 +160,7 @@ def plate(dark, path):
             length = rng.uniform(5, 25)*(y-675)/230
             lines.append(f'M{x:.1f} {y}q{length/2:.1f} -2 {length:.1f} 0q{-length/2:.1f} 2 {-length:.1f} 0')
         parts.append(f'<path class="surf" style="animation-duration:{2.6+i*.29:.2f}s;animation-delay:-{i*.71:.2f}s" fill="#fff0cc" d="{"".join(lines)}"/>')
-    return ''.join(parts)
+    return '<g class="coastal">' + ''.join(parts) + '</g>'
 
 
 def seascape(dark, mobile):

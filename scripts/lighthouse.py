@@ -19,7 +19,7 @@ def life_styles():
 @keyframes stand{0%,5%,29%,49%,72%,100%{opacity:1}6%,28%,50%,71%{opacity:0}}
 @keyframes face{0%,44%{transform:scaleX(1)}46%,100%{transform:scaleX(-1)}}
 @keyframes stride{from{transform:rotate(-27deg)}to{transform:rotate(27deg)}}
-@keyframes bend{0%,44%,100%{transform:rotate(0)}72%{transform:rotate(-35deg)}}
+@keyframes bend{0%,44%,100%{transform:rotate(0)}72%{transform:rotate(-24deg)}}
 @keyframes bob{50%{transform:translateY(-1px)}}
 @keyframes door{0%,3%,9%,69%,78%,100%{opacity:0}4%,7%,71%,76%{opacity:.86}}
 .patrol{animation:patrol 34s linear infinite}
@@ -32,7 +32,20 @@ def life_styles():
 .reverse{animation-delay:-.52s}
 .step{animation:bob .52s infinite}
 @keyframes orbit{from{transform:translate(-32px,43px)}50%{transform:translate(50px,-49px)}to{transform:translate(134px,8px)}}
-.orbit{animation:orbit 220s linear infinite alternate}
+.orbit{animation:orbit 480s ease-in-out infinite alternate}
+.wake .orbit{animation-name:track}
+@keyframes track{from{transform:translateX(-32px)}50%{transform:translateX(50px)}to{transform:translateX(134px)}}
+@keyframes surge{0%{transform:translate(-20px,14px);opacity:0}38%{opacity:.12}63%{opacity:.42}100%{transform:translate(21px,-14px);opacity:0}}
+.foamline{animation:surge 7s linear infinite}
+.rolling{animation:tide 39s ease-in-out infinite}
+@keyframes still{0%,27%,51%,100%{opacity:0}29%,49%{opacity:1}}
+@keyframes carry{0%,27%,51%,100%{opacity:1}29%,49%{opacity:0}}
+.rest{animation:still 34s linear infinite}
+.carry{animation:carry 34s linear infinite}
+@keyframes pendulum{from{transform:rotate(-19deg)}to{transform:rotate(19deg)}}
+.swing{animation:pendulum .52s ease-in-out infinite alternate}
+@keyframes lantern{0%,100%{opacity:.74}41%{opacity:1}69%{opacity:.84}}
+.wick{animation:lantern 2.7s ease-in-out infinite}
 @keyframes swell{0%,100%{opacity:0}10%,83%{opacity:.36}45%{opacity:.93}}
 @keyframes breaker{0%{opacity:0;transform:translate(-44px,25px)}45%{opacity:.7}78%{opacity:.84;transform:translate(10px,0)}100%{opacity:0;transform:translate(23px,5px)}}
 @keyframes spray{0%,61%,100%{opacity:0;transform:translate(0,0)}66%{opacity:.9}76%{opacity:.73;transform:translate(var(--x),var(--y))}93%{opacity:0;transform:translate(var(--end),7px)}}
@@ -44,7 +57,7 @@ def life_styles():
 .snow{animation:fall 13s linear infinite}
 .squall{animation:tide 39s ease-in-out infinite}
 @media(prefers-reduced-motion:reduce){
- .coastal *{animation:none!important}.patrol,.door,.squall,.foam{display:none}
+ .coastal *{animation:none!important}.patrol,.door,.squall,.foam,.rolling{display:none}
  .coastal .lens,.coastal .surf{opacity:.24}.coastal .ray{opacity:.5}
 }
 """
@@ -56,6 +69,7 @@ def keeper():
     for offset in ('', ' reverse'):
         legs += f'''<g class="leg{offset}"><path d="M0 0V7"/>
 <g transform="translate(0 7)"><path class="knee{offset}" d="M0 0V7H-2"/></g></g>'''
+    hand = '<path stroke="#663713" d="M0 0l1 5-2 5"/><g transform="translate(-1 10)" class="wick"><circle r="11" fill="url(#keeperLight)"/><rect x="-1.6" width="3.2" height="4" fill="#fff1b5"/></g>'
     return f'''<g class="door"><path fill="#ffd796" d="M1208 636h11v28h-11z"/>
 <path fill="#ffcf75" opacity=".42" d="M1208 663h12l-36 6h-16z"/></g>
 <g class="patrol"><g class="facing">
@@ -66,11 +80,10 @@ def keeper():
 <g class="step">
 <circle cx="-.8" cy="-29" r="3.5" fill="#ba8362"/>
 <path fill="#18212c" d="M-5 -30q1-6 7-2l1 5-3-2v-1z"/>
-<path fill="#ce791c" stroke="#422817" d="M-3 -27q5-2 7 2l1 13h-10z"/>
+<path fill="#b96819" stroke="#422817" d="M-3 -27q5-2 7 2l1 13h-10z"/>
 <path stroke="#ffda85" d="M-4 -18h8"/>
 <g transform="translate(0 -24)" stroke-width="3" stroke-linecap="round" fill="none">
-<path class="arm" stroke="#673812" d="M0 0l1 5-2 5"/>
-<g transform="translate(-1 10)"><circle r="9" fill="url(#keeperLight)"/><rect x="-1.6" width="3.2" height="4" fill="#fff1b5"/></g></g></g></g></g>'''
+<g class="carry"><g class="swing">{hand}</g></g><g class="rest">{hand}</g></g></g></g></g>'''
 
 
 def breakers():
@@ -94,6 +107,48 @@ def breakers():
     return '<g class="squall">' + ''.join(layers) + '</g>'
 
 
+def lunar_details(now):
+    # Mean lunation since the Jan 2000 new moon, no external requests.
+    elapsed = (now - datetime(2000, 1, 6, 18, 14, tzinfo=timezone.utc)).total_seconds()
+    phase = elapsed / (86400 * 29.530589) % 1
+    c = math.cos(math.tau * phase)
+    radius = max(.001, abs(44.7*c))
+    shade = f'M601 153.3A44.7 44.7 0 0 0 601 242.7A{radius:.3f} 44.7 0 0 {int(c<0)} 601 153.3Z'
+    flip = 'translate(1202 0) scale(-1 1)' if phase > .5 else ''
+    return f'<path class="terminator" d="{shade}" transform="{flip}" fill="#10233c" opacity=".91"/>'
+
+
+def moonwake():
+    rng = random.Random(478)
+    bands = []
+    for i in range(7):
+        streaks = []
+        for _ in range(15):
+            y = rng.randint(827,1018)
+            x = round(rng.gauss(601,(y-710)*.25))
+            length = rng.randint(5,17)*(y-700)//130
+            streaks.append(f'M{x} {y}q{length//2} -2 {length} 0q-{length//2} 2 -{length} 0')
+        bands.append(f'<path class="surf" fill="#ffedc6" style="animation-duration:{2.3+i*.37:.2f}s;animation-delay:-{i*.53:.2f}s" d="{"".join(streaks)}"/>')
+    return '<g class="wake"><g class="orbit">' + ''.join(bands) + '</g></g>'
+
+
+def swell_lines():
+    # Independent foam fronts. Shorter, fainter lines vanish towards the horizon.
+    rng = random.Random(127)
+    groups = []
+    for i in range(11):
+        y = 832 + i * 17
+        x = rng.randint(180,1250)
+        fronts = []
+        for j in range(24):
+            u = rng.randrange(-195,195)
+            v = round(math.sin(u*.033+i)*2.8 + u*u*.00028 + rng.uniform(-1.8,1.8),1)
+            length = rng.randint(6,42)
+            fronts.append(f'M{u} {v}q{length//2} -2 {length} 0l-7 1z')
+        groups.append(f'<g transform="translate({x} {y})"><path class="foamline" style="animation-duration:{5+i*.32:.2f}s;animation-delay:-{rng.random()*7:.2f}s" d="{"".join(fronts)}"/></g>')
+    return '<g class="rolling" fill="#dfedf5">' + ''.join(groups) + '</g>'
+
+
 def atmosphere(dark, month):
     season = (month % 12) // 3
     tint = ['#97caff','#8cc6b3','#ffc066','#e98147'][season]
@@ -108,6 +163,10 @@ def atmosphere(dark, month):
 <radialGradient id="skyPatch"><stop offset=".6" stop-color="#13263e"/><stop offset="1" stop-opacity="0" stop-color="#14273f"/></radialGradient></defs>
 <circle cx="601" cy="198" r="92" fill="url(#skyPatch)"/>
 <g class="moon"><g class="orbit"><use href="#shore" clip-path="url(#disc)"/></g></g>"""
+        now = datetime.now(timezone.utc)
+        c = math.cos(math.tau * ((now.timestamp()-947182440) / (86400*29.530589)))
+        moon = moon.replace('</g></g>', lunar_details(now) + '</g></g>')
+        moon += moonwake().replace('class="wake"', f'class="wake" opacity="{.5-.5*c:.3f}"')
     return f'''<defs>
 <radialGradient id="keeperLight"><stop stop-color="#fffcca"/><stop offset="1" stop-color="#ffb62f" stop-opacity="0"/></radialGradient>
 <radialGradient id="sprayMist"><stop stop-color="#fff"/><stop offset="1" stop-color="#dbedff" stop-opacity="0"/></radialGradient>
@@ -116,7 +175,7 @@ def atmosphere(dark, month):
 <rect class="season" width="1536" height="1024" fill="{tint}" opacity=".065"/>
 <ellipse class="mist" cx="541" cy="654" rx="415" ry="38" fill="url(#sprayMist)" opacity=".04"/>
 <g class="twilight" opacity="0"><rect width="1536" height="1024" fill="#48203e" opacity=".42"/><ellipse cx="344" cy="610" rx="783" ry="435" fill="url(#sunset)"/></g>
-{keeper()}{breakers()}
+{keeper()}{swell_lines()}{breakers()}
 <g class="winter" opacity="{.67 if season==0 else 0}">{''.join(snow)}</g>'''
 
 

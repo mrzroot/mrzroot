@@ -1,11 +1,11 @@
 <p align="center">
   <a href="https://mrzroot.github.io/">
     <picture>
-      <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/gen/lighthouse-m-dark.svg">
-      <source media="(max-width: 700px)" srcset="./assets/gen/lighthouse-m-light.svg">
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/gen/lighthouse-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/gen/lighthouse-light.svg">
-      <img alt="Mohammadreza Zare (محمدرضا زارع): a lighthouse sweeping its beam over the sea" src="./assets/gen/lighthouse-light.svg" width="100%">
+      <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/gen/lighthouse-m-dark.svg?v=coast1">
+      <source media="(max-width: 700px)" srcset="./assets/gen/lighthouse-m-light.svg?v=coast1">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/gen/lighthouse-dark.svg?v=coast1">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/gen/lighthouse-light.svg?v=coast1">
+      <img alt="Mohammadreza Zare (محمدرضا زارع): a lighthouse sweeping its beam over the sea" src="./assets/gen/lighthouse-light.svg?v=coast1" width="100%">
     </picture>
   </a>
 </p>

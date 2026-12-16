@@ -9,16 +9,16 @@ from pathlib import Path
 def life_styles():
     return """
 @keyframes patrol{
- 0%,5%,77%,100%{opacity:0;transform:translate(1217px,666px)}
- 6%{opacity:1;transform:translate(1217px,666px)}
- 18%{transform:translate(1098px,655px)}
- 29%,49%{transform:translate(989px,652px);opacity:1}
- 60%{transform:translate(1098px,655px)}
- 72%,76%{opacity:1;transform:translate(1217px,666px)}}
+ 0%,4%,74%,100%{opacity:0;transform:translate(1265px,673px) scale(.82)}
+ 5%{opacity:1;transform:translate(1265px,675px) scale(.94)}
+ 6%,72%{opacity:1;transform:translate(1263px,677px)}
+ 20%,58%{transform:translate(1098px,662px)}
+ 29%,49%{transform:translate(991px,656px);opacity:1}
+ 73%{opacity:1;transform:translate(1265px,675px) scale(.94)}}
 @keyframes walk{0%,5%,29%,49%,72%,100%{opacity:0}6%,28%,50%,71%{opacity:1}}
 @keyframes stand{0%,5%,29%,49%,72%,100%{opacity:1}6%,28%,50%,71%{opacity:0}}
 @keyframes face{0%,44%{transform:scaleX(1)}46%,100%{transform:scaleX(-1)}}
-@keyframes stride{from{transform:rotate(-27deg)}to{transform:rotate(27deg)}}
+@keyframes stride{from{transform:rotate(-22deg)}to{transform:rotate(22deg)}}
 @keyframes bend{0%,44%,100%{transform:rotate(0)}72%{transform:rotate(-24deg)}}
 @keyframes bob{50%{transform:translateY(-1px)}}
 @keyframes door{0%,3%,9%,69%,78%,100%{opacity:0}4%,7%,71%,76%{opacity:.86}}
@@ -27,15 +27,15 @@ def life_styles():
 .stand{animation:stand 34s linear infinite}
 .facing{animation:face 34s linear infinite}
 .door{animation:door 34s linear infinite}
-.leg,.arm{animation:stride .52s ease-in-out infinite alternate}
-.knee{animation:bend 1.04s infinite}
-.reverse{animation-delay:-.52s}
-.step{animation:bob .52s infinite}
+.leg,.arm{animation:stride .39s ease-in-out infinite alternate}
+.knee{animation:bend .78s infinite}
+.reverse{animation-delay:-.39s}
+.step{animation:bob .39s infinite}
 @keyframes orbit{from{transform:translate(-32px,43px)}50%{transform:translate(50px,-49px)}to{transform:translate(134px,8px)}}
 .orbit{animation:orbit 480s ease-in-out infinite alternate}
 .wake .orbit{animation-name:track}
 @keyframes track{from{transform:translateX(-32px)}50%{transform:translateX(50px)}to{transform:translateX(134px)}}
-@keyframes surge{0%{transform:translate(-20px,14px);opacity:0}38%{opacity:.12}63%{opacity:.42}100%{transform:translate(21px,-14px);opacity:0}}
+@keyframes surge{0%{transform:translate(var(--drift),9px);opacity:0}38%{opacity:.09}63%{opacity:.23}100%{transform:translate(0,-7px);opacity:0}}
 .foamline{animation:surge 7s linear infinite}
 .rolling{animation:tide 39s ease-in-out infinite}
 @keyframes still{0%,27%,51%,100%{opacity:0}29%,49%{opacity:1}}
@@ -43,7 +43,7 @@ def life_styles():
 .rest{animation:still 34s linear infinite}
 .carry{animation:carry 34s linear infinite}
 @keyframes pendulum{from{transform:rotate(-19deg)}to{transform:rotate(19deg)}}
-.swing{animation:pendulum .52s ease-in-out infinite alternate}
+.swing{animation:pendulum .39s ease-in-out infinite alternate}
 @keyframes lantern{0%,100%{opacity:.74}41%{opacity:1}69%{opacity:.84}}
 .wick{animation:lantern 2.7s ease-in-out infinite}
 @keyframes swell{0%,100%{opacity:0}10%,83%{opacity:.36}45%{opacity:.93}}
@@ -70,8 +70,8 @@ def keeper():
         legs += f'''<g class="leg{offset}"><path d="M0 0V7"/>
 <g transform="translate(0 7)"><path class="knee{offset}" d="M0 0V7H-2"/></g></g>'''
     hand = '<path stroke="#663713" d="M0 0l1 5-2 5"/><g transform="translate(-1 10)" class="wick"><circle r="11" fill="url(#keeperLight)"/><rect x="-1.6" width="3.2" height="4" fill="#fff1b5"/></g>'
-    return f'''<g class="door"><path fill="#ffd796" d="M1208 636h11v28h-11z"/>
-<path fill="#ffcf75" opacity=".42" d="M1208 663h12l-36 6h-16z"/></g>
+    return f'''<g class="door"><path fill="#ffd796" d="M1259 634h12v39h-12z"/>
+<path fill="#ffcf75" opacity=".42" d="M1259 673h12l-36 6h-16z"/></g>
 <g class="patrol"><g class="facing">
 <ellipse rx="13" ry="2.2" opacity=".55"/>
 <g transform="translate(0 -15)" fill="none" stroke="#101725" stroke-width="3.6" stroke-linecap="round">
@@ -143,9 +143,9 @@ def swell_lines():
         for j in range(24):
             u = rng.randrange(-195,195)
             v = round(math.sin(u*.033+i)*2.8 + u*u*.00028 + rng.uniform(-1.8,1.8),1)
-            length = rng.randint(6,42)
+            length = rng.randint(4,25)
             fronts.append(f'M{u} {v}q{length//2} -2 {length} 0l-7 1z')
-        groups.append(f'<g transform="translate({x} {y})"><path class="foamline" style="animation-duration:{5+i*.32:.2f}s;animation-delay:-{rng.random()*7:.2f}s" d="{"".join(fronts)}"/></g>')
+        groups.append(f'<g transform="translate({x} {y})"><path class="foamline" style="--drift:{rng.randint(-23,19)}px;animation-duration:{rng.uniform(3.8,7.8):.2f}s;animation-delay:-{rng.random()*7:.2f}s" d="{"".join(fronts)}"/></g>')
     return '<g class="rolling" fill="#dfedf5">' + ''.join(groups) + '</g>'
 
 

@@ -40,13 +40,13 @@
   </picture>
 </p>
 
-I’m a software engineer in Mashhad, Iran, with an M.Sc. in Computer Engineering. I build **open-source tools for AI coding agents**, local development environments for Iranian services, and software for the Persian web.
+I’m a software engineer in Mashhad, Iran, with an M.Sc. in Computer Engineering. I build open-source tools for developers working with AI assistants, Iranian APIs and Persian text. [Hamyad](https://mrzroot.github.io/projects/guide/hamyad/) carries project decisions between AI assistants, [MihanStack](https://mrzroot.github.io/projects/guide/mihanstack/) lets you test Iranian payment and SMS APIs locally, and [Paknevis](https://mrzroot.github.io/projects/guide/paknevis/) fixes spacing and punctuation in Persian text.
 
-<p dir="rtl">من <b>محمدرضا زارع</b>، مهندس نرم‌افزار ساکن مشهد هستم. ابزارهای متن‌باز می‌سازم تا برنامه‌نویس‌ها بتوانند با دستیارهای هوش مصنوعی کار کنند، سرویس‌های ایرانی را روی سیستم خودشان آزمایش کنند و برای کاربران فارسی‌زبان نرم‌افزار بسازند.</p>
+<p dir="rtl">من <b>محمدرضا زارع</b>، مهندس نرم‌افزار در مشهد هستم. با <a href="https://mrzroot.github.io/projects/guide/hamyad/?lang=fa">هم‌یاد</a> می‌توانید تصمیم‌های پروژه را بین دستیارهای برنامه‌نویسی به اشتراک بگذارید. با <a href="https://mrzroot.github.io/projects/guide/mihanstack/?lang=fa">میهن‌استک</a> می‌توانید پرداخت و ارسال پیامک را روی سیستم خودتان آزمایش کنید و با <a href="https://mrzroot.github.io/projects/guide/paknevis/?lang=fa">پاک‌نویس</a> فاصله‌گذاری و نشانه‌گذاری متن فارسی را یکدست کنید.</p>
 
 ## Featured projects · پروژه‌های شاخص
 
-> [**Lighthouse Atlas ↗**](https://mrzroot.github.io/#project-signal) · [**اطلس فانوس دریایی ↗**](https://mrzroot.github.io/fa/#project-signal) · [**All projects ↗**](https://mrzroot.github.io/projects/)
+> [**Lighthouse Atlas ↗**](https://mrzroot.github.io/#project-signal) · [**اطلس فانوس دریایی ↗**](https://mrzroot.github.io/?lang=fa#project-signal) · [**All projects ↗**](https://mrzroot.github.io/projects/)
 
 <table>
   <tr>

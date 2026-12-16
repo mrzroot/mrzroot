@@ -7,123 +7,231 @@ Text is outlined with the repo fonts (bp.T), so it renders the same everywhere. 
 import math
 import random
 
-BEAM_S = 9          # seconds per lamp turn
+def seascape(dark, mobile):
+    """Layered coastal landscape in the profile's native coordinate system."""
+    W, H = (600, 660) if mobile else (1000, 420)
+    horizon = H - (102 if mobile else 85)
+    x, size = (504, 1.16) if mobile else (840, 1.04)
+    y = horizon - 30 * size
+    sun = 330 if mobile else 693
+    rng = random.Random(1984)
+    pick = rng.uniform
+    out = []
+    add = out.append
+
+    def gradient(name, palette, direction="vertical"):
+        radial = direction == "radial"
+        tag = "radialGradient" if radial else "linearGradient"
+        attr = ' x2="0" y2="1"' if direction == "vertical" else ""
+        add(f'<{tag} id="{name}"{attr}>')
+        for i, value in enumerate(palette.split()):
+            col, _, opacity = value.partition("/")
+            add(f'<stop offset="{i/(len(palette.split())-1):.3f}" stop-color="#{col}" stop-opacity="{opacity or 1}"/>')
+        add(f'</{tag}>')
+
+    def path(d, color, opacity=1, extra=""):
+        add(f'<path d="{d}" fill="{color}" opacity="{opacity}" {extra}/>')
+
+    def circle(cx, cy, r, color, opacity=1):
+        add(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{color}" opacity="{opacity}"/>')
+
+    add('<defs>')
+    gradient("sky", "050918 101b35 233655 52506a d38862" if dark else "f7c98f ffd4a6 ffdcaf ffb47c ff9960")
+    gradient("sea", "514965 243754 172540 071321" if dark else "e59a6a d79b75 b28269 685762")
+    gradient("mist", "090c17 0c101e/.97 11182a/.93 152338/.76 283248/.06 152338/0" if dark else
+             "fff5df fff3dc/.98 fff0d7/.94 fff0d4/.81 ffe4bb/.12 ffe4bb/0", "horizontal")
+    gradient("aura", "ffe8ac/.68 ffd695/.23 ffc171/0" if dark else "fffde3 fff7ac/.85 ffd78d/.52 ffd684/0", "radial")
+    gradient("halo", "ffffff fff4bd/.87 ffc356/.32 ffa02b/.09 ff9e21/0", "radial")
+    gradient("beam", "fff4bb/.93 ffdd87/.32 ffd57d/0" if dark else "fffbce/.88 fff4b4/.48 ffec9e/0", "horizontal")
+    gradient("shade", "ecbd85/.1 242342/.38 111633/.85 080e20/.88 7481aa/.48" if dark else
+             "ffcc71/.05 c28c61/.08 97482a/.28 713932/.58 351f29/.7", "horizontal")
+    gradient("glass", "ffae39 fffcd2 ffffff ffcd54 b14f13", "horizontal")
+    gradient("roof", "e09c51 915044 492b32 241c29", "horizontal")
+    gradient("wake", "fff9ba/.58 ffcd72/0", "radial")
+    add('</defs>')
+    add(f'<rect width="{W}" height="{horizon}" fill="url(#sky)"/>')
+    if dark:
+        for i in range(108):
+            u, v = round(pick(W*.22, W)), round(pick(0, horizon*.72))
+            circle(u, v, round(pick(.35,1.25),2), "#fff6d3", round(pick(.35,.98),2))
+            if i % 14 == 0:
+                path(f"M{u} {v-4}l.7 3.3 3.3 .7-3.3 .7-.7 3.3-.7-3.3-3.3-.7 3.3-.7Z", "#fff6da", .9, 'class="spark"')
+        mx, my = (478, 155) if mobile else (710, 86)
+        circle(mx, my, 93, "url(#aura)", .38)
+        path(f"M{mx} {my-22}a22 22 0 1 0 22 30A26 26 0 0 1 {mx} {my-22}", "#fff2ca")
+    else:
+        sy = horizon - (16 if mobile else 44)
+        circle(sun, sy, 179, "url(#aura)")
+        circle(sun, sy, 25 if mobile else 34, "#fffee2")
+    # Long bands of high cloud move more slowly than the low coastal haze.
+    for layer in range(2):
+        add(f'<g class="drift" style="animation-duration:{32-layer*11}s">')
+        for i in range(12):
+            u, v = int(pick(W*.4,W+60)), int(pick(.1,.97)*horizon)
+            length, thick = int(pick(35,168)), int(pick(2,11))
+            path(f"M{u-length} {v}q{length//2} -2 {length} -{thick}t{length} {thick}q-{length} 4 -{2*length} 0",
+                 "#ffba98" if dark else "#fff7d9", round(pick(.03,.12) if dark else pick(.09,.34),2))
+        add('</g>')
+    for j, col in enumerate(["#77596a","#473e57","#272c42"] if dark else ["#de9261","#bd7356","#844e43"]):
+        for right in (False,True):
+            start, end = (sun+28+j*72, W+20) if right else (-10,sun-32-j*58)
+            if start >= end:
+                continue
+            d = f"M{start} {horizon}"
+            bump = 0
+            for u in range(start,end+1,5):
+                factor = (u-start)/(end-start)
+                bump = .77*bump+pick(-2.5,2.5)
+                height = (factor if right else 1-factor)*((70-j*15)+16*math.sin(u*.042+j)+7*math.sin(u*.113))+bump
+                d += f"L{u} {horizon-max(0,round(height))}"
+            path(d+f"V{horizon}Z", col, .76)
+    add(f'<rect width="{W}" height="{horizon}" fill="url(#mist)"/>')
+    if not dark:
+        for i, (bx, by, k) in enumerate([(0,0,1),(38,-19,.78),(66,-10,.56),(97,9,.46)]):
+            add(f'<g transform="translate({W-311+bx if not mobile else 405+bx} {72+by}) scale({k})"><g class="soar" style="animation-delay:-{i*3}s">')
+            path("M-13-4Q-5-6 0-1Q6-7 14-4Q5-4 0 2Q-6-4-13-4", "#603e31", .85, f'class="wing" style="animation-delay:-{i*.7}s"')
+            add('</g></g>')
+    # Small distant lights follow the coast, well behind the tower.
+    if dark:
+        for i in range(38):
+            u = rng.choice([rng.randrange(12,sun-38),rng.randrange(x+45,W)])
+            circle(u,horizon-rng.randint(1,4),round(pick(.45,1.1),1),"#ffe6a5",.8)
+    add(f'<rect y="{horizon}" width="{W}" height="{H-horizon}" fill="url(#sea)"/>')
+    if not dark:
+        add(f'<ellipse cx="{sun}" cy="{horizon+30}" rx="82" ry="82" fill="url(#wake)"/>')
+    # Short distant ripples merge at the horizon. Crests widen toward the viewer.
+    for row in range(22):
+        z = row/22
+        depth = (H-horizon)*z**1.65
+        width = int(9+50*z)
+        for layer in range(2):
+            segments = []
+            for i in range(-45, W+45, width):
+                u = i + rng.randint(0,width)
+                v = horizon + depth + pick(0,1+3*z)
+                length = int(width*pick(.3,1.6))
+                a = round(pick(-1,1)*(.3+2*z),1)
+                segments.append(f"M{u} {v:.1f}q{length//2} {a} {length} 0q-{length//2} {a+round(.8+z*3,1):.1f} -{length} 0")
+            col = ("#ffc8a1" if dark else "#fff4c5") if layer else ("#060f21" if dark else "#784542")
+            path("".join(segments),col,round(pick(.05,.22),2),f'class="swell" style="animation-duration:{pick(3,7):.1f}s;animation-delay:-{pick(0,6):.1f}s"')
+    for axis in (sun,x):
+        if dark and axis == sun:
+            continue
+        add('<g class="reflection">' if axis == x else '<g>')
+        for j in range(8):
+            d = ""
+            for i in range(13):
+                z = pick(.12 if axis == x else 0,1)
+                u = round(axis+rng.gauss(0, (6+32*z) * (1 if axis == x else 1.5)))
+                v = horizon + round((H-horizon)*z)
+                half = int(pick(2,6+z*12))
+                d += f"M{u-half} {v}l{half} -1 {half} 1 -{half} {1+int(z)}Z"
+            path(d, "#ffdc8e" if axis == x else "#fff9c8",round(pick(.4,.92),2),f'class="glint" style="animation-delay:-{j*.43}s"')
+        add('</g>')
+    # Local coordinates are measured from the foot of the tower.
+    add(f'<g transform="translate({x} {y:.2f}) scale({size})">')
+    stone = "#101423" if dark else "#452c2b"
+    edge = "#283046" if dark else "#995742"
+    trim = "#171522" if dark else "#4a2e28"
+    path("M-145 40L-120 28 -109 27 -88 12 -69 11 -47 1 -33 3 -16-4 17-2 33 4 51 3 71 14 82 12 109 26 121 25 151 39Z",stone)
+    for i in range(38):
+        u = rng.randint(-131,130)
+        v = int(abs(u)*.25)+rng.randint(0,7)
+        r = rng.randint(5,18)
+        path(f"M{u-r} {v+6}l{r} -9 {r} 3 7 11h-{2*r}Z", stone)
+        path(f"M{u-r} {v+6}l{r} -9 {r} 3 -{r} 1Z", edge,round(pick(.3,.9),2))
+    for i in range(3):
+        d = "".join(f"M{rng.randint(-162,150)} {rng.randint(37,46)}q7 -2 {rng.randint(14,35)} 0l-13 1Z" for _ in range(15))
+        path(d,"#fbe7be",.55,f'class="glint" style="animation-delay:-{i}s"')
+    # The keeper's cottage is partly hidden by the rocks.
+    add(f'<g transform="translate(37 0)" fill="{trim}">')
+    path("M0 8V-20L13-32 26-20V14Z","#c88855" if dark else "#ffcf86")
+    path("M26-20H50V18L26 14Z",edge)
+    path("M-4-18L13-35H37L54-18H25L13-30Z",trim)
+    path("M31-30V-40H36V-30M10 8V-10H16V9",trim)
+    for u in (4,18,31,41):
+        path(f"M{u}-14h4v7h-4Z","#ffc16a" if dark else trim)
+    add('</g>')
+    # Curved masonry bands and asymmetric light across the tapered cylinder.
+    add('<defs><clipPath id="shaft"><path d="M-29 0L-18-146H18L29 0Z"/></clipPath></defs>')
+    add('<g clip-path="url(#shaft)">')
+    path("M-30-148H30V1H-30Z","#fff1cf")
+    for v in (-142,-97,-51):
+        path(f"M-31 {v}q31 6 62 0v22q-31 6-62 0Z","#c54724")
+    for i in range(80):
+        u,v = rng.randint(-27,24),rng.randint(-142,-2)
+        path(f"M{u} {v}h{rng.randint(2,8)}v1h-5Z","#512d26",.11)
+    path("M-30-148H30V1H-30Z","url(#shade)")
+    path("M-22-145H22L20-130H-20Z",trim,.35)
+    for v in (-109,-64,-27):
+        path(f"M-6 {v}v-9a5 5 0 0 1 10 0v9Z",trim)
+        path(f"M-4 {v-2}v-7a3 3 0 0 1 6 0v7Z","#ffb558" if dark else "#664638")
+        path(f"M-1 {v-1}v-11m-4 6h8","none",1,f'stroke="{trim}" stroke-width="1.4"')
+        path(f"M-7 {v}h12v2H-7Z","#b58864")
+    add('</g>')
+    path("M-31 0v-6h62v6M-7-5v-13q7-8 14 0v13Z",trim)
+    path("M-31-148h62v5h-62ZM-27-143l10 10h34l10-10Z",trim)
+    path("M-32-149h64v2h-64Z","#ba8053")
+    path("M-18-149v-28h36v28Z","url(#glass)")
+    add(f'<g stroke="{trim}" fill="none" stroke-width="1.5">')
+    for u in (-18,-9,9,18):
+        add(f'<path d="M{u}-149v-29"/>')
+    add('<path d="M-30-149v-10h60v10M-30-154h60M-25-149v-10M25-149v-10M0-193v-16"/>')
+    add('</g>')
+    path("M-22-178Q-18-191 0-196Q18-191 22-178Z","url(#roof)")
+    path("M-23-179h46v3h-46ZM-4-195h8v-3h-8Z",trim)
+    circle(0,-208,2,trim)
+    path("M29 8L44 4 63 10 76 9 100 19 108 30 75 23 56 16Z",stone)
+    path("M44 4L63 10 76 9 100 19 84 16 67 18Z", edge)
+    # Integrate a feathered light cone from overlapping transparent slices.
+    add('<g transform="translate(0 -165)">')
+    for side in (1,-1):
+        add(f'<g transform="scale({side} 1)"><g class="sweep">')
+        for i in range(9):
+            spread = 40+i*9
+            path(f"M0-4L925-{spread}V{spread}L0 4Z","url(#beam)",.083 if dark else .064)
+        add('</g></g>')
+    circle(0,0,40,"url(#halo)",.53)
+    add('<g class="flash">')
+    circle(0,0,94,"url(#halo)",.86)
+    path("M-75 0L0-2 75 0 0 2Z","#fffad5",.78)
+    add('</g>')
+    circle(0,0,5,"#fffef1")
+    add('</g></g>')
+    return "\n".join(out)
 
 
-def _beam_keyframes():
-    steps = 36
-    a, b, f = [], [], []
-    for i in range(steps + 1):
-        th = 2 * math.pi * i / steps
-        p = f"{100 * i / steps:.2f}%"
-        c = math.cos(th)
-        # beam A points left when c > 0; beam B is 180 degrees behind it
-        a.append(f"{p}{{transform:scale({c:.3f},{0.82 + 0.18 * abs(c):.3f});opacity:{0.35 + 0.65 * abs(c):.2f}}}")
-        b.append(f"{p}{{transform:scale({-c:.3f},{0.82 + 0.18 * abs(c):.3f});opacity:{0.35 + 0.65 * abs(c):.2f}}}")
-        f.append(f"{p}{{opacity:{0.25 + 0.75 * abs(math.sin(th)) ** 8:.2f}}}")
-    return ("@keyframes ba{" + "".join(a) + "}@keyframes bb{" + "".join(b) + "}@keyframes fl{" + "".join(f) + "}")
-
-
-def _wave(w, y, amp, period, ph):
-    pts = []
-    x = -period
-    while x <= w + period:
-        pts.append(f"{x:.0f},{y + amp * math.sin(2 * math.pi * x / period + ph):.1f}")
-        x += period / 8
-    return "M" + " L".join(pts)
+def motion():
+    sweep, glow = [], []
+    for i in range(49):
+        c = abs(math.cos(math.pi*i/48))
+        p = f"{100*i/48:.3f}%"
+        sweep.append(f"{p}{{transform:scaleX({c:.4f});opacity:{.18+.82*c:.3f}}}")
+        glow.append(f"{p}{{opacity:{.23+.77*(1-c*c)**10:.3f}}}")
+    return ("@keyframes turn{"+"".join(sweep)+"}@keyframes glimmer{"+"".join(glow)+"""}
+.sweep{animation:turn 6.5s linear infinite;transform-origin:0 0}
+.flash,.reflection{animation:glimmer 6.5s linear infinite}
+.reflection{animation-delay:-.04s}
+.drift{animation:wind 27s ease-in-out infinite alternate}
+@keyframes wind{from{transform:translateX(-24px)}to{transform:translateX(34px)}}
+.soar{animation:glide 15s ease-in-out infinite alternate}
+@keyframes glide{0%{transform:translate(-32px,12px)}46%{transform:translate(8px,-6px)}100%{transform:translate(67px,6px)}}
+.wing{animation:flap 5.1s ease-in-out infinite}
+@keyframes flap{0%,62%,82%,100%{transform:scaleY(1)}68%,77%{transform:scaleY(-.63)}72%{transform:scaleY(1.25)}}
+.swell{animation:roll 5s ease-in-out infinite alternate}
+@keyframes roll{0%{transform:translate(-7px,0)}55%{transform:translate(1px,-1px)}100%{transform:translate(8px,.65px)}}
+.glint{animation:ripple 3.6s ease-in-out infinite}
+@keyframes ripple{0%,100%{opacity:.08;transform:translate(-3px,0)}34%{opacity:.85;transform:translate(0,-1px)}73%{opacity:.26;transform:translate(3px,1px)}}
+.spark,.pulse{animation:twinkle 4s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.32}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.flash{opacity:.24}.reflection{opacity:.64}}
+""")
 
 
 def hero(bp, t, theme, data, mobile=False):
     T, F = bp.T, bp.F
     dark = theme == "dark"
-    rng = random.Random(1405 + mobile)
     W, H = (600, 660) if mobile else (1000, 420)
-    hz = H - (104 if mobile else 92)                      # horizon
-    s = 1.18 if mobile else 1.0                           # lighthouse scale
-    LX = W - (104 if mobile else 154)
-    base = hz - 8 * s
-    LY = base - 165 * s                                   # lamp centre
-
-    if dark:
-        sky = [("#05060a", 0), ("#0d0b10", .55), ("#24170c", 1)]
-        sea = [("#0b0907", 0), ("#050403", 1)]
-        beam, lamp, tower, stripe, rock, wave = "#ffd98a", "#ffe9b8", "#eadcc2", "#c4532a", "#0d0a08", "#f2b84b"
-        metal = "#6b5038"
-        beamA = .26
-    else:
-        sky = [("#f3e2bc", 0), ("#f9efd9", .6), ("#fff7e6", 1)]
-        sea = [("#ead4a6", 0), ("#dcc08a", 1)]
-        beam, lamp, tower, stripe, rock, wave = "#e59a1f", "#fff2c8", "#fffaf0", "#b8470a", "#4a3826", "#8a5a08"
-        metal = rock
-        beamA = .30
-
-    def grad(id_, stops, x2="0", y2="1"):
-        st = "".join(f'<stop offset="{o}" stop-color="{c}"/>' for c, o in stops)
-        return f'<linearGradient id="{id_}" x1="0" y1="0" x2="{x2}" y2="{y2}">{st}</linearGradient>'
-
-    # ---- sky life: stars at night, gulls at dawn
-    life = ""
-    if dark:
-        for g in range(3):
-            cs = "".join(f'<circle cx="{rng.random() * W:.0f}" cy="{rng.random() * (hz - 30):.0f}" r="{0.5 + rng.random() * 1.1:.1f}"/>'
-                         for _ in range(34 if mobile else 46))
-            life += f'<g class="tw{g}" fill="#f6ecd9" fill-opacity="{0.45 + 0.18 * g:.2f}">{cs}</g>'
-        life += f'<path class="shoot" d="M{W * (.62 if mobile else .18):.0f} {28 if mobile else 40} l90 34" stroke="#ffe9b8" stroke-width="1.4" stroke-linecap="round" fill="none"/>'
-    else:
-        life += f'<rect width="{W}" height="{hz}" fill="url(#dots)"/>'
-        for i in range(3):
-            x, y, k = W * ((.78 if mobile else .64) + .06 * i), (236 if mobile else 52) + (20 if mobile else 22) * i, 1 - .18 * i
-            life += (f'<path class="gull g{i}" d="M{x:.0f} {y} q{6 * k:.1f} {-6 * k:.1f} {12 * k:.1f} 0 q{6 * k:.1f} {-6 * k:.1f} {12 * k:.1f} 0" '
-                     f'stroke="{t["text3"]}" stroke-width="1.6" fill="none" stroke-linecap="round"/>')
-
-    # ---- beams (behind the text and the tower)
-    L = W + 200
-    cone = f'<polygon points="0,-5 {-L},-{150 * s:.0f} {-L},{150 * s:.0f} 0,5" fill="url(#bg)"/>'
-    beams = (f'<g transform="translate({LX} {LY:.0f})" style="mix-blend-mode:{"screen" if dark else "multiply"}">'
-             f'<g class="ba">{cone}</g><g class="bb">{cone}</g></g>')
-
-    # ---- sea
-    waves = ""
-    rows = 5
-    for i in range(rows):
-        y = hz + 10 + i * (H - hz - 14) / rows
-        per = 60 + 26 * i
-        waves += (f'<path class="wv" style="animation-duration:{14 - 2 * i}s;--p:{-per}px" d="{_wave(W, y, 1.2 + .5 * i, per, i)}" '
-                  f'stroke="{wave}" stroke-opacity="{.10 + .05 * i:.2f}" stroke-width="{1 + .2 * i:.1f}" fill="none"/>')
-    glint = "".join(
-        f'<line class="gl" style="animation-delay:{-rng.random() * 3:.2f}s" x1="{LX + (rng.random() - .5) * (14 + 9 * k):.0f}" '
-        f'x2="{LX + (rng.random() - .5) * (14 + 9 * k) + 10 + 3 * k:.0f}" y1="{hz + 6 + 7 * k}" y2="{hz + 6 + 7 * k}"/>'
-        for k in range(int((H - hz - 12) / 7)))
-    glint = f'<g stroke="{beam}" stroke-width="2" stroke-linecap="round" stroke-opacity=".55">{glint}</g>'
-
-    # ---- the lighthouse
-    def X(dx): return LX + dx * s
-    def Y(dy): return base - dy * s
-    tw = f"{X(-28):.1f},{Y(0):.1f} {X(28):.1f},{Y(0):.1f} {X(18):.1f},{Y(140):.1f} {X(-18):.1f},{Y(140):.1f}"
-    bands = "".join(f'<rect x="{X(-40):.0f}" y="{Y(y1):.1f}" width="{80 * s:.0f}" height="{(y1 - y0) * s:.1f}" fill="{stripe}"/>'
-                    for y0, y1 in ((22, 44), (70, 92), (116, 132)))
-    rocks = (f'<path d="M{X(-80):.0f} {hz + 3} Q{X(-64):.0f} {Y(14):.0f} {X(-40):.0f} {Y(6):.0f} Q{X(-30):.0f} {Y(16):.0f} {X(-6):.0f} {Y(8):.0f} '
-             f'Q{X(14):.0f} {Y(18):.0f} {X(34):.0f} {Y(6):.0f} Q{X(58):.0f} {Y(12):.0f} {X(84):.0f} {hz + 3} Z" fill="{rock}"/>')
-    house = (
-        f'<clipPath id="tc"><polygon points="{tw}"/></clipPath>'
-        f'{rocks}'
-        f'<polygon points="{tw}" fill="{tower}"/>'
-        f'<g clip-path="url(#tc)">{bands}<rect x="{X(0):.1f}" y="{Y(140):.1f}" width="{30 * s:.0f}" height="{140 * s:.0f}" fill="#000" fill-opacity="{.32 if dark else .10}"/>'
-        f'<rect x="{X(-5):.1f}" y="{Y(58):.1f}" width="{10 * s:.1f}" height="{14 * s:.1f}" rx="{5 * s:.1f}" fill="{rock}" fill-opacity=".75"/></g>'
-        f'<rect x="{X(-30):.1f}" y="{Y(148):.1f}" width="{60 * s:.1f}" height="{8 * s:.1f}" rx="2" fill="{metal}"/>'
-        f'<path d="M{X(-26):.1f} {Y(148):.1f} v{-9 * s:.1f} M{X(26):.1f} {Y(148):.1f} v{-9 * s:.1f} M{X(-26):.1f} {Y(157):.1f} H{X(26):.1f}" stroke="{metal}" stroke-width="1.6"/>'
-        f'<rect x="{X(-16):.1f}" y="{Y(178):.1f}" width="{32 * s:.1f}" height="{30 * s:.1f}" fill="url(#gl)" stroke="{metal}" stroke-width="2"/>'
-        f'<path d="M{X(0):.1f} {Y(178):.1f} v{30 * s:.1f}" stroke="{metal}" stroke-width="1.4" stroke-opacity=".6"/>'
-        f'<polygon points="{X(-22):.1f},{Y(178):.1f} {X(0):.1f},{Y(202):.1f} {X(22):.1f},{Y(178):.1f}" fill="{metal}"/>'
-        f'<path d="M{X(0):.1f} {Y(202):.1f} v{-12 * s:.1f}" stroke="{metal}" stroke-width="2" stroke-linecap="round"/>'
-        f'<circle cx="{X(0):.1f}" cy="{Y(215):.1f}" r="{2.4 * s:.1f}" fill="{metal}"/>'
-    )
-    flare = (f'<g transform="translate({LX} {LY:.0f})"><circle r="{70 * s:.0f}" fill="url(#halo)"/>'
-             f'<g class="fl"><circle r="{120 * s:.0f}" fill="url(#halo)"/>'
-             f'<path d="M-{90 * s:.0f} 0 H{90 * s:.0f} M0 -{48 * s:.0f} V{48 * s:.0f}" stroke="{lamp}" stroke-width="1.2" stroke-opacity=".7" stroke-linecap="round"/></g>'
-             f'<circle r="{5 * s:.1f}" fill="{lamp}"/></g>')
-
-    # ---- text
     acc, n_proj, n_rel = t["accent"], len(data.get("own") or []) or 50, data.get("total_releases") or 0
     x0 = 36 if mobile else 56
     chips_txt = [f"{n_proj} open-source projects", f"{n_rel} releases", "Mashhad · M.Sc.", "mrzroot.github.io"]
@@ -163,48 +271,18 @@ def hero(bp, t, theme, data, mobile=False):
     text = (f'<circle class="pulse" cx="{x0 + 4}" cy="{dot_y:.1f}" r="4" fill="{acc}"/>'
             + "".join(g for g, _ in txt) + chips)
 
-    css = (
-        f".ba,.bb{{animation:ba {BEAM_S}s linear infinite}}.bb{{animation-name:bb}}.fl{{animation:fl {BEAM_S}s linear infinite}}"
-        + _beam_keyframes()
-        + ".wv{animation:wv linear infinite}@keyframes wv{to{transform:translateX(var(--p))}}"
-        ".gl{animation:gl 2.6s ease-in-out infinite alternate}@keyframes gl{from{stroke-opacity:.08}}"
-        ".tw0{animation:tw 3.1s ease-in-out infinite alternate}.tw1{animation:tw 4.3s ease-in-out -1s infinite alternate}"
-        ".tw2{animation:tw 5.7s ease-in-out -2s infinite alternate}@keyframes tw{to{opacity:.25}}"
-        ".shoot{stroke-dasharray:0 200;animation:sh 11s ease-in 4s infinite}"
-        "@keyframes sh{0%{stroke-dasharray:0 200;stroke-dashoffset:0;opacity:1}6%{stroke-dasharray:60 200;stroke-dashoffset:-40;opacity:1}"
-        "10%,100%{stroke-dasharray:0 200;stroke-dashoffset:-100;opacity:0}}"
-        ".gull{animation:gu 7s ease-in-out infinite alternate}.g1{animation-duration:9s}.g2{animation-duration:11s}"
-        "@keyframes gu{to{transform:translate(28px,-8px)}}"
-        ""
-        ".pulse{animation:pu 2.2s ease-in-out infinite}@keyframes pu{50%{opacity:.25}}"
-        "@media (prefers-reduced-motion:reduce){*{animation:none!important}.bb{opacity:.5}}"
-    )
     gdefs = "".join(f'<path id="{i}" d="{d}"/>' for i, d in bp.GLYPHS.values())
     bp.GLYPHS.clear()
     alt = "Mohammadreza Zare (محمدرضا زارع), a lighthouse sweeping its beam over a night sea" if dark else \
           "Mohammadreza Zare (محمدرضا زارع), a lighthouse on a dawn sea"
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{alt}">
 <defs>
-{grad("sky", sky)}{grad("sea", sea)}
-<linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="{-L}" y2="0"><stop offset="0" stop-color="{beam}" stop-opacity="{beamA * 2.4:.2f}"/><stop offset=".35" stop-color="{beam}" stop-opacity="{beamA:.2f}"/><stop offset="1" stop-color="{beam}" stop-opacity="0"/></linearGradient>
-<radialGradient id="halo"><stop offset="0" stop-color="{lamp}" stop-opacity=".9"/><stop offset=".25" stop-color="{beam}" stop-opacity=".35"/><stop offset="1" stop-color="{beam}" stop-opacity="0"/></radialGradient>
-<radialGradient id="hz" cx="{LX / W:.3f}" cy="1" r=".55"><stop offset="0" stop-color="{t['glow']}" stop-opacity="{.26 if dark else .22}"/><stop offset="1" stop-color="{t['glow']}" stop-opacity="0"/></radialGradient>
-<linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{lamp}"/><stop offset="1" stop-color="{beam}"/></linearGradient>
-<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="{t['dot']}" fill-opacity="{t['dotA'] * 1.6:.3f}"/></pattern>
 <clipPath id="clip"><rect width="{W}" height="{H}" rx="22"/></clipPath>
 {gdefs}
 </defs>
-<style>{css}</style>
+<style>{motion()}</style>
 <g clip-path="url(#clip)">
-<rect width="{W}" height="{hz}" fill="url(#sky)"/>
-<rect y="{hz - 240}" width="{W}" height="240" fill="url(#hz)"/>
-{life}
-{beams}
-<rect y="{hz}" width="{W}" height="{H - hz}" fill="url(#sea)"/>
-<path d="M0 {hz} H{W}" stroke="{t['glow']}" stroke-opacity="{.35 if dark else .45}"/>
-{waves}{glint}
-{house}
-{flare}
+{seascape(dark, mobile)}
 {text}
 </g>
 <rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="22" fill="none" stroke="{t['line2']}"/>

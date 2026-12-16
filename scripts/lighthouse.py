@@ -291,5 +291,5 @@ def hero(bp, t, theme, data, mobile=False):
 
 def build(bp, data):
     for theme, t in bp.THEMES.items():
-        (bp.OUT / f"lighthouse-{theme}.svg").write_text(hero(bp, t, theme, data), encoding="utf-8", newline="\n")
-        (bp.OUT / f"lighthouse-m-{theme}.svg").write_text(hero(bp, t, theme, data, mobile=True), encoding="utf-8", newline="\n")
+        (bp.OUT / f"lighthouse-coast-{theme}.svg").write_text(hero(bp, t, theme, data), encoding="utf-8", newline="\n")
+        (bp.OUT / f"lighthouse-coast-m-{theme}.svg").write_text(hero(bp, t, theme, data, mobile=True), encoding="utf-8", newline="\n")

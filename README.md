@@ -1,16 +1,8 @@
 <p align="center">
-  <a href="https://mrzroot.github.io/">
-    <picture>
-      <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/gen/lighthouse-coast-m-dark.svg">
-      <source media="(max-width: 700px)" srcset="./assets/gen/lighthouse-coast-m-light.svg">
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/gen/lighthouse-coast-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/gen/lighthouse-coast-light.svg">
-      <img alt="Mohammadreza Zare (محمدرضا زارع): a lighthouse sweeping its beam over the sea" src="./assets/gen/lighthouse-coast-light.svg" width="100%">
-    </picture>
-  </a>
+  <a href="https://mrzroot.github.io/"><img src="./assets/profile/harbour.webp" width="100%" alt="Mohammadreza Zare’s portfolio · فانوس دریایی در ساحل شب"></a>
 </p>
 
-<h1 align="center">Mohammadreza Zare · محمدرضا زارع (@mrzroot)</h1>
+<h1 align="center">Mohammadreza Zare · محمدرضا زارع</h1>
 
 <p align="center">
   <a href="https://mrzroot.github.io/">
@@ -40,9 +32,9 @@
   </picture>
 </p>
 
-I’m a software engineer in Mashhad, Iran, with an M.Sc. in Computer Engineering. I build open-source tools for developers working with AI assistants, Iranian APIs and Persian text. [Hamyad](https://mrzroot.github.io/projects/guide/hamyad/) carries project decisions between AI assistants, [MihanStack](https://mrzroot.github.io/projects/guide/mihanstack/) lets you test Iranian payment and SMS APIs locally, and [Paknevis](https://mrzroot.github.io/projects/guide/paknevis/) fixes spacing and punctuation in Persian text.
+I’m a software engineer in Mashhad, Iran, with an M.Sc. in Computer Engineering. I build open-source tools for AI coding assistants, local API testing and Persian writing.
 
-<p dir="rtl">من <b>محمدرضا زارع</b>، مهندس نرم‌افزار در مشهد هستم. با <a href="https://mrzroot.github.io/projects/guide/hamyad/?lang=fa">هم‌یاد</a> می‌توانید تصمیم‌های پروژه را بین دستیارهای برنامه‌نویسی به اشتراک بگذارید. با <a href="https://mrzroot.github.io/projects/guide/mihanstack/?lang=fa">میهن‌استک</a> می‌توانید پرداخت و ارسال پیامک را روی سیستم خودتان آزمایش کنید و با <a href="https://mrzroot.github.io/projects/guide/paknevis/?lang=fa">پاک‌نویس</a> فاصله‌گذاری و نشانه‌گذاری متن فارسی را یکدست کنید.</p>
+<p dir="rtl">مهندس نرم‌افزارم و در مشهد زندگی می‌کنم. ابزارهای متن‌باز می‌سازم تا برنامه‌نویس‌ها بتوانند تصمیم‌های پروژه را بین دستیارهای هوش مصنوعی جابه‌جا کنند، سرویس‌های ایرانی را روی سیستم خودشان بیازمایند و متن فارسی را ویرایش کنند.</p>
 
 ## Featured projects · پروژه‌های شاخص
 
@@ -50,19 +42,13 @@ I’m a software engineer in Mashhad, Iran, with an M.Sc. in Computer Engineerin
 
 <table>
   <tr>
-    <td valign="top" width="33%">
+    <td valign="top" width="50%">
       <a href="https://mrzroot.github.io/hamyad/"><img src="https://mrzroot.github.io/assets/thumbs/hamyad.webp" alt="hamyad" width="100%"></a><br>
       <b><a href="https://github.com/mrzroot/hamyad">hamyad · هم‌یاد</a></b> · <a href="https://mrzroot.github.io/hamyad/">Site ↗</a><br>
       Share project decisions and tasks across AI assistants via MCP and REST.
       <p dir="rtl"><sub>تصمیم‌ها و کارهای پروژه را بین دستیارهای هوش مصنوعی به اشتراک بگذارید.</sub></p>
     </td>
-    <td valign="top" width="33%">
-      <a href="https://mrzroot.github.io/dokhaneh/"><img src="https://mrzroot.github.io/assets/thumbs/dokhaneh.webp" alt="dokhaneh" width="100%"></a><br>
-      <b><a href="https://github.com/mrzroot/dokhaneh">dokhaneh · دوخانه</a></b> · <a href="https://mrzroot.github.io/dokhaneh/">Site ↗</a><br>
-      Publish signed releases to GitHub and Iranian mirrors in one step.
-      <p dir="rtl"><sub>نسخه‌های امضاشده را هم‌زمان در گیت‌هاب و میزبان‌های ایرانی منتشر کنید.</sub></p>
-    </td>
-    <td valign="top" width="33%">
+    <td valign="top" width="50%">
       <a href="https://mrzroot.github.io/mihanstack/"><img src="https://mrzroot.github.io/assets/thumbs/mihanstack.webp" alt="MihanStack" width="100%"></a><br>
       <b><a href="https://github.com/mrzroot/mihanstack">MihanStack · میهن‌استک</a></b> · <a href="https://mrzroot.github.io/mihanstack/">Site ↗</a><br>
       Simulate Iranian payment and SMS services locally, including failures.
@@ -70,46 +56,45 @@ I’m a software engineer in Mashhad, Iran, with an M.Sc. in Computer Engineerin
     </td>
   </tr>
   <tr>
-    <td valign="top" width="33%">
-      <a href="https://mrzroot.github.io/sabr/"><img src="https://mrzroot.github.io/assets/thumbs/sabr.webp" alt="sabr" width="100%"></a><br>
-      <b><a href="https://github.com/mrzroot/sabr">sabr · صبر</a></b> · <a href="https://mrzroot.github.io/sabr/">Site ↗</a><br>
-      Resume Git clones, Docker pulls and downloads after a connection drops.
-      <p dir="rtl"><sub>بعد از قطع اینترنت، دریافت مخزن، ایمیج داکر و فایل را از همان‌جا ادامه دهید.</sub></p>
-    </td>
-    <td valign="top" width="33%">
-      <a href="https://mrzroot.github.io/marz/"><img src="https://mrzroot.github.io/assets/thumbs/marz.webp" alt="marz" width="100%"></a><br>
-      <b><a href="https://github.com/mrzroot/marz">marz · مرز</a></b> · <a href="https://mrzroot.github.io/marz/">Site ↗</a><br>
-      Check regional availability of third-party services and compare alternatives.
-      <p dir="rtl"><sub>دسترسی به سرویس‌های خارجی را در کشورهای مختلف بررسی و جایگزین‌ها را مقایسه کنید.</sub></p>
-    </td>
-    <td valign="top" width="33%">
-      <a href="https://mrzroot.github.io/dibs/"><img src="https://mrzroot.github.io/assets/thumbs/dibs.webp" alt="dibs" width="100%"></a><br>
-      <b><a href="https://github.com/mrzroot/dibs">dibs</a></b> · <a href="https://mrzroot.github.io/dibs/">Site ↗</a><br>
-      Keep coding agents from overwriting your manual edits.
-      <p dir="rtl"><sub>از تغییرات دستی کد در برابر بازنویسی ناخواستهٔ دستیارهای هوش مصنوعی محافظت کنید.</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="33%">
-      <a href="https://mrzroot.github.io/ganjineh/"><img src="https://mrzroot.github.io/assets/thumbs/ganjineh.webp" alt="ganjineh" width="100%"></a><br>
-      <b><a href="https://github.com/mrzroot/ganjineh">ganjineh · گنجینه</a></b> · <a href="https://mrzroot.github.io/ganjineh/">Site ↗</a><br>
-      Pass notes between coding sessions with a shared Git notebook.
-      <p dir="rtl"><sub>یادداشت‌های هر جلسهٔ کدنویسی را در دفترچهٔ مشترک گیت به جلسهٔ بعد منتقل کنید.</sub></p>
-    </td>
-    <td valign="top" width="33%">
-      <a href="https://mrzroot.github.io/gosast/"><img src="https://mrzroot.github.io/assets/thumbs/gosast.webp" alt="gosast" width="100%"></a><br>
-      <b><a href="https://github.com/mrzroot/gosast">Gosast · گسست</a></b> · <a href="https://mrzroot.github.io/gosast/">Site ↗</a><br>
-      Turn a web page into paper strips and press <code>Esc</code> to restore it.
-      <p dir="rtl"><sub>صفحهٔ وب را به نوارهای کاغذی تبدیل کنید و با کلید Esc به حالت اول برگردانید.</sub></p>
-    </td>
-    <td valign="top" width="33%">
+    <td valign="top" width="50%">
       <a href="https://mrzroot.github.io/paknevis/"><img src="https://mrzroot.github.io/assets/thumbs/paknevis.webp" alt="paknevis" width="100%"></a><br>
       <b><a href="https://github.com/mrzroot/paknevis">paknevis · پاک‌نویس</a></b> · <a href="https://mrzroot.github.io/paknevis/">Site ↗</a><br>
       Fix Persian half-spaces, punctuation and letter forms without touching code.
       <p dir="rtl"><sub>نیم‌فاصله، نشانه‌گذاری و حروف فارسی را بدون تغییر کدهای داخل متن اصلاح کنید.</sub></p>
     </td>
+    <td valign="top" width="50%">
+      <a href="https://mrzroot.github.io/sabr/"><img src="https://mrzroot.github.io/assets/thumbs/sabr.webp" alt="sabr" width="100%"></a><br>
+      <b><a href="https://github.com/mrzroot/sabr">sabr · صبر</a></b> · <a href="https://mrzroot.github.io/sabr/">Site ↗</a><br>
+      Resume Git clones, Docker pulls and downloads after a connection drops.
+      <p dir="rtl"><sub>بعد از قطع اینترنت، دریافت مخزن، ایمیج داکر و فایل را از همان‌جا ادامه دهید.</sub></p>
+    </td>
   </tr>
 </table>
+
+<details>
+<summary><b>More projects · پروژه‌های دیگر</b></summary>
+
+**[dokhaneh · دوخانه](https://github.com/mrzroot/dokhaneh)** · [Site ↗](https://mrzroot.github.io/dokhaneh/)<br>
+Publish signed releases to GitHub and Iranian mirrors in one step.
+<p dir="rtl"><sub>نسخه‌های امضاشده را هم‌زمان در گیت‌هاب و میزبان‌های ایرانی منتشر کنید.</sub></p>
+
+**[marz · مرز](https://github.com/mrzroot/marz)** · [Site ↗](https://mrzroot.github.io/marz/)<br>
+Check regional availability of third-party services and compare alternatives.
+<p dir="rtl"><sub>دسترسی به سرویس‌های خارجی را در کشورهای مختلف بررسی و جایگزین‌ها را مقایسه کنید.</sub></p>
+
+**[dibs](https://github.com/mrzroot/dibs)** · [Site ↗](https://mrzroot.github.io/dibs/)<br>
+Keep coding agents from overwriting your manual edits.
+<p dir="rtl"><sub>از تغییرات دستی کد در برابر بازنویسی ناخواستهٔ دستیارهای هوش مصنوعی محافظت کنید.</sub></p>
+
+**[ganjineh · گنجینه](https://github.com/mrzroot/ganjineh)** · [Site ↗](https://mrzroot.github.io/ganjineh/)<br>
+Pass notes between coding sessions with a shared Git notebook.
+<p dir="rtl"><sub>یادداشت‌های هر جلسهٔ کدنویسی را در دفترچهٔ مشترک گیت به جلسهٔ بعد منتقل کنید.</sub></p>
+
+**[Gosast · گسست](https://github.com/mrzroot/gosast)** · [Site ↗](https://mrzroot.github.io/gosast/)<br>
+Turn a web page into paper strips and press <code>Esc</code> to restore it.
+<p dir="rtl"><sub>صفحهٔ وب را به نوارهای کاغذی تبدیل کنید و با کلید Esc به حالت اول برگردانید.</sub></p>
+
+</details>
 
 ---
 

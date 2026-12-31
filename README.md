@@ -1,5 +1,13 @@
 <p align="center">
-  <a href="https://mrzroot.github.io/"><img src="./assets/profile/harbour.webp" width="100%" alt="Mohammadreza Zare’s portfolio · فانوس دریایی در ساحل شب"></a>
+  <a href="https://mrzroot.github.io/">
+    <picture>
+      <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/gen/lighthouse-coast-m-dark.svg">
+      <source media="(max-width: 700px)" srcset="./assets/gen/lighthouse-coast-m-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/gen/lighthouse-coast-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/gen/lighthouse-coast-light.svg">
+      <img alt="Mohammadreza Zare (محمدرضا زارع): a lighthouse sweeping its beam over the sea" src="./assets/gen/lighthouse-coast-light.svg" width="100%">
+    </picture>
+  </a>
 </p>
 
 <h1 align="center">Mohammadreza Zare · محمدرضا زارع</h1>
